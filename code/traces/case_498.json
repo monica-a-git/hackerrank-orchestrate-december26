@@ -1,0 +1,200 @@
+{
+  "case_id": "case_498",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "summary": "Red Bull · Get Red Bull into the festive shop"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_498",
+        "as_of": "2026-12-16"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_498",
+        "as_of": "2026-12-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_498",
+        "as_of": "2026-12-16"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_15",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_498",
+        "ad_id": "ad_67"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_498",
+        "ad_id": "ad_68"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7229,
+      "cached_input_tokens": 2020,
+      "output_tokens": 886,
+      "thinking_tokens": 0,
+      "latency_ms": 2465.69,
+      "estimated_standard_cost_usd": 0.0009258,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_498",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_583"
+        },
+        "allocation_usd": 72.0
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_583"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 80
+        },
+        "spend_usd": 111.76,
+        "qualifying_outcomes": null
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_583"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 74
+        },
+        "spend_usd": 111.76,
+        "qualifying_outcomes": 13
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_498",
+        "detail": "Client requested allocation of the remaining $145 budget for fulfilled featured multipack orders."
+      },
+      {
+        "source_id": "scope_583",
+        "detail": "Target scope for Greater London on Facebook Stories."
+      },
+      {
+        "source_id": "ad-limit_115",
+        "detail": "Ad ad_68 has an active approved spend ceiling of $72.0."
+      },
+      {
+        "source_id": "delivery_1201",
+        "detail": "Ad ad_67 has a pending primary outcome status (qualifying outcomes count is null)."
+      },
+      {
+        "source_id": "delivery_1202",
+        "detail": "Ad ad_68 has 13 confirmed qualifying outcomes, satisfying the requirement of at least 11 confirmed outcomes."
+      }
+    ],
+    "rationale": "We can commit $72.0 of the requested $145 today to ad_68, which meets the requirement of at least 11 confirmed qualifying outcomes (13 confirmed outcomes) and a compliant secondary cancellation rate (5.41% <= 8%), respecting its active ad spend ceiling limit of $72.0. Ad ad_67 cannot be funded because its primary qualifying outcome status is pending. The remaining $73.0 is left unallocated."
+  }
+}

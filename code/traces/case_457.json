@@ -1,0 +1,279 @@
+{
+  "case_id": "case_457",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "summary": "Amul · Bring people to a new Amul parlour"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_457",
+        "as_of": "2026-05-22"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_457",
+        "as_of": "2026-05-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_457",
+        "as_of": "2026-05-22"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_16",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_457",
+        "ad_id": "ad_167"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_457",
+        "ad_id": "ad_71"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_457",
+        "ad_id": "ad_72"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10350,
+      "cached_input_tokens": 0,
+      "output_tokens": 1731,
+      "thinking_tokens": 0,
+      "latency_ms": 4185.27,
+      "estimated_standard_cost_usd": 0.0017274,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_457",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_189"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_189"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 321
+        },
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 81
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_189"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 327
+        },
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 48
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_167",
+        "element": "Opening copy line / caption",
+        "proposed_change": "Retain the successful opening line 'Visit the Panchvati parlour in Nashik for this campaign.' before the original copy.",
+        "reference": "Visit the Panchvati parlour in Nashik for this campaign.",
+        "reason": "The A/B test confirms this added opening line improves cost per outcome ($4.35 vs $7.34 for control) while meeting the invalid campaign code rate limit.",
+        "source_id": "ad_167"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_457",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The caption adds 'Visit the Panchvati parlour in Nashik for this campaign.' before the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm 02 (ad_167) achieved 81 qualifying outcomes at a cost per outcome of $4.35 and an invalid campaign code rate of 8.41% (meeting the <=10% limit). Arm 01 (ad_71, control) achieved 48 outcomes at a cost per outcome of $7.34 and an invalid campaign code rate of 9.17%. The independent post-flight roster reconciliation confirmed one eligible assignment per subject across both arms.",
+        "decision_rule": "Select ad_167 due to superior cost per outcome efficiency while satisfying the invalid campaign code rate limit.",
+        "estimated_cost_usd": 352.23,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_457",
+        "detail": "Client request and budget parameters for case_457."
+      },
+      {
+        "source_id": "campaign_16",
+        "detail": "Campaign brief for Amul parlour promotion."
+      },
+      {
+        "source_id": "scope_189",
+        "detail": "Nashik scope details and eligibility."
+      },
+      {
+        "source_id": "ad-limit_705",
+        "detail": "Ad limit and storefront render clearance for ad_71."
+      },
+      {
+        "source_id": "ad-limit_706",
+        "detail": "Ad limit and storefront render clearance for ad_167."
+      },
+      {
+        "source_id": "ab-test_457",
+        "detail": "A/B test comparison between ad_71 and ad_167 in Nashik."
+      },
+      {
+        "source_id": "delivery_617",
+        "detail": "Control delivery metrics for ad_71."
+      },
+      {
+        "source_id": "delivery_618",
+        "detail": "First treatment delivery metrics for ad_167."
+      },
+      {
+        "source_id": "delivery_619",
+        "detail": "Second treatment delivery metrics for ad_167."
+      },
+      {
+        "source_id": "ad_167",
+        "detail": "Winning creative featuring the Panchvati parlour opening line and cleared storefront artwork."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Control creative copy and inspection details."
+      },
+      {
+        "source_id": "secondary-report_710",
+        "detail": "Control invalid campaign code rate report."
+      },
+      {
+        "source_id": "secondary-report_711",
+        "detail": "Treatment invalid campaign code rate report part 1."
+      },
+      {
+        "source_id": "secondary-report_712",
+        "detail": "Treatment invalid campaign code rate report part 2."
+      }
+    ],
+    "rationale": "The assignment audit and post-flight roster reconciliation for the Nashik receipt pilot confirmed clean, disjoint subject assignments across both arms, with one paid receipt-verified purchase counted per eligible campaign code. Arm 02 (ad_167) can be credited with 81 qualifying outcomes at a cost per outcome of $4.35 and an invalid campaign code rate of 8.41% (meeting the <=10% limit), outperforming control ad_71 ($7.34 per outcome). For the signed storefront artwork clearance for the next booking, both ads must display the cleared render showing the top 76% of its height with the supplied Nashik caption and CTA unchanged, while excluding addresses for other stores. Accordingly, the full $150 budget is allocated to ad_167."
+  }
+}

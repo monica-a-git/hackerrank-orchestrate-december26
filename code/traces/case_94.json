@@ -1,0 +1,229 @@
+{
+  "case_id": "case_94",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "summary": "Amul · Bring people to a new Amul parlour"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_94",
+        "as_of": "2026-05-22"
+      },
+      "summary": {
+        "scopes": 4,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_94",
+        "as_of": "2026-05-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_94",
+        "as_of": "2026-05-22"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_16",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_94",
+        "ad_id": "ad_71"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_94",
+        "ad_id": "ad_72"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8169,
+      "cached_input_tokens": 0,
+      "output_tokens": 1011,
+      "thinking_tokens": 0,
+      "latency_ms": 2510.89,
+      "estimated_standard_cost_usd": 0.0012213,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9551,
+      "cached_input_tokens": 0,
+      "output_tokens": 975,
+      "thinking_tokens": 0,
+      "latency_ms": 2443.59,
+      "estimated_standard_cost_usd": 0.0013451,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 5 validation errors for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.meets_limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.numerator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.denominator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_94",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_692"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_690"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 430
+        },
+        "spend_usd": 492.75,
+        "qualifying_outcomes": 40
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_692"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 765
+        },
+        "spend_usd": 492.75,
+        "qualifying_outcomes": 70
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_94",
+        "detail": "Client request for campaign budget allocation and efficiency evaluation."
+      },
+      {
+        "source_id": "campaign_16",
+        "detail": "Campaign brief for Amul parlour visits and in-store purchases."
+      },
+      {
+        "source_id": "scope_692",
+        "detail": "Eligible scope for Nashik desktop/web yielding efficient qualified delivery."
+      },
+      {
+        "source_id": "scope_690",
+        "detail": "Eligible scope for Parbhani desktop/web."
+      },
+      {
+        "source_id": "delivery_1373",
+        "detail": "Delivery metrics for ad_71 in Nashik showing cost per outcome of $7.04."
+      },
+      {
+        "source_id": "delivery_1371",
+        "detail": "Delivery metrics for ad_72 in Parbhani showing cost per outcome of $12.32."
+      },
+      {
+        "source_id": "secondary-report_1442",
+        "detail": "Invalid campaign code rate for Nashik delivery meeting the <=10% limit."
+      }
+    ],
+    "rationale": "The next spend should be backed by scope_692 (Nashik, desktop/web) using ad_71, which achieves the most efficient qualified delivery with a confirmed cost per outcome of $7.04 and an invalid campaign code rate of 7.84% (meeting the <=10% limit). Scope_690 (Parbhani) is less efficient with a cost per outcome of $12.32. The $150 budget is fully allocated to scope_692 in accordance with its maximum spend cap."
+  }
+}

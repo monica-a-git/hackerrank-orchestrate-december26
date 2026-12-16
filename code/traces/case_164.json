@@ -1,0 +1,312 @@
+{
+  "case_id": "case_164",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "summary": "IKEA · Get the free wall-anchoring kit"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_164",
+        "as_of": "2026-01-29"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_164",
+        "as_of": "2026-01-29",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_164",
+        "as_of": "2026-01-29"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_01",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_164",
+        "ad_id": "ad_01"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_164",
+        "ad_id": "ad_02"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_164",
+        "ad_id": "ad_03"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_164",
+        "ad_id": "ad_04"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_164",
+        "ad_id": "ad_05"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_164",
+        "ad_id": "ad_143"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_164",
+        "ad_id": "ad_144"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_164",
+        "ad_id": "ad_212"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_164",
+        "ad_id": "ad_213"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9891,
+      "cached_input_tokens": 0,
+      "output_tokens": 945,
+      "thinking_tokens": 0,
+      "latency_ms": 2650.38,
+      "estimated_standard_cost_usd": 0.0013671,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11043,
+      "cached_input_tokens": 0,
+      "output_tokens": 945,
+      "thinking_tokens": 0,
+      "latency_ms": 2447.7,
+      "estimated_standard_cost_usd": 0.0014823,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 2 validation errors for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value={'name': 'kit_eligibility... 10, 'denominator': 104}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.secondary\n  Field required [type=missing, input_value={'ad_variant_id': 'ad_05'...0, 'denominator': 104}}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_164",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 129
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 27
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 104
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 17
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_164",
+        "detail": "Client request specifies $120 budget for NYC anchoring kit requests and reconciliation context."
+      },
+      {
+        "source_id": "delivery_923",
+        "detail": "Ad_01 achieved 27 confirmed qualifying outcomes at $4.14 cost per outcome with a 9.3% rejection rate."
+      },
+      {
+        "source_id": "delivery_924",
+        "detail": "Ad_05 achieved 17 confirmed qualifying outcomes at $6.58 cost per outcome with a 9.62% rejection rate."
+      },
+      {
+        "source_id": "outcome-report_5212",
+        "detail": "Operational dashboard export confirming 27 kit requests for ad_01."
+      },
+      {
+        "source_id": "outcome-report_1881",
+        "detail": "Signed seven-day reconciliation confirming 17 kit requests for ad_05."
+      }
+    ],
+    "rationale": "Ad_01 receives the remaining $120 budget because it delivered a superior primary cost per outcome ($4.14 vs $6.58 for ad_05) while comfortably meeting the secondary kit eligibility rejection rate limit (9.3% vs 12% max). Although the operational dashboard export and signed seven-day reconciliations provide differing snapshots for demand and counts, ad_01 consistently outperforms ad_05 on cost efficiency within the eligible New York City scope (scope_400). Each eligible wall-anchoring kit request is counted once after fulfillment confirmation."
+  }
+}

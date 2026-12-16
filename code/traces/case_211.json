@@ -1,0 +1,271 @@
+{
+  "case_id": "case_211",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "summary": "Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_211",
+        "as_of": "2026-12-19"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_211",
+        "as_of": "2026-12-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 6,
+        "scope_ad_pairs": 6,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_211",
+        "as_of": "2026-12-19"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_11",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_211",
+        "ad_id": "ad_50"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_211",
+        "ad_id": "ad_51"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 12242,
+      "cached_input_tokens": 0,
+      "output_tokens": 1394,
+      "thinking_tokens": 0,
+      "latency_ms": 3155.88,
+      "estimated_standard_cost_usd": 0.0017818,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 13711,
+      "cached_input_tokens": 0,
+      "output_tokens": 1394,
+      "thinking_tokens": 0,
+      "latency_ms": 3170.4,
+      "estimated_standard_cost_usd": 0.0019287,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "decision_metrics (ad_51, scope_770) primary.value=3161.62 != computed 7893.62"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_211",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_770"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_769"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 6437.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 3.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 728
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 308
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_769"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3525.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 714
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 196
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_770"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3161.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 120,
+          "denominator": 1992
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 182
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_770"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 7893.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 924
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 364
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_211",
+        "detail": "Client budget is $125 with net_value objective for retained eligible playsets."
+      },
+      {
+        "source_id": "scope_769",
+        "detail": "Scope 769 (Facebook feed, mobile, iOS, US Northeast) has an effective max spend cap of $0.00."
+      },
+      {
+        "source_id": "scope_770",
+        "detail": "Scope 770 (Facebook feed, desktop, web, US Northeast) has an effective max spend cap of $125.00 and is fully eligible."
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Ad 51 achieved the highest net value per spend ($5.03) in scope_770 with a compliant late gift delivery rate of 4.55%."
+      },
+      {
+        "source_id": "delivery_1493",
+        "detail": "Historical delivery record for ad_51 in scope_770 confirming 364 qualifying outcomes and valid secondary metric status."
+      }
+    ],
+    "rationale": "Spend is allocated entirely to ad_51 within scope_770 because scope_769 has a max spend cap of $0.00 and scope_771 is ineligible. Ad_51 in scope_770 yielded the highest net value per dollar ($5.03) with a confirmed late gift delivery rate of 4.55%, comfortably meeting the 8% limit. Paid, fulfilled orders for eligible playsets retained through the return window determine qualified delivery."
+  }
+}

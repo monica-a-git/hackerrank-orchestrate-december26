@@ -1,0 +1,221 @@
+{
+  "case_id": "case_314",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "summary": "GitHub · Get more teams to complete a first GitHub Copilot app workflow"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_314",
+        "as_of": "2026-11-15"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_314",
+        "as_of": "2026-11-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_314",
+        "as_of": "2026-11-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_30",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_314",
+        "ad_id": "ad_139"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_314",
+        "ad_id": "ad_140"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9043,
+      "cached_input_tokens": 0,
+      "output_tokens": 1155,
+      "thinking_tokens": 0,
+      "latency_ms": 3499.19,
+      "estimated_standard_cost_usd": 0.0013663,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_314",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1235"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1235"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 152
+        },
+        "spend_usd": 290.04,
+        "qualifying_outcomes": 64
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1235"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 224
+        },
+        "spend_usd": 290.04,
+        "qualifying_outcomes": 48
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_139",
+        "element": "CTA",
+        "proposed_change": "Add a clear, high-contrast 'Download' button overlay at the end of the video (00:11) to match the external ad UI and improve conversion clarity.",
+        "reference": "00:11",
+        "reason": "The video currently lacks an explicit end-card CTA, relying solely on the platform's external button.",
+        "source_id": "ad_139"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_139_original",
+          "ad_139_with_cta"
+        ],
+        "varied": [
+          "End-card CTA presence"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Video content",
+          "Spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the version with the highest conversion rate (attributed installs) while maintaining a workflow verification failure rate <= 12%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2173",
+        "detail": "ad_139 shows a lower cost per outcome ($4.53) compared to ad_140 ($6.04) in scope_1235."
+      },
+      {
+        "source_id": "delivery_2175",
+        "detail": "delivery_2175 (ad_140) in scope_1236 is not a valid benchmark as it is outside the target scope and ineligible."
+      }
+    ],
+    "rationale": "Ad 139 is the most efficient performer in the eligible scope (scope_1235) with a cost per outcome of $4.53 and a verified failure rate of 10.53%, which is within the 12% limit. Ad 140 is also eligible but less efficient. Past campaign reports (e.g., delivery_2175) are not usable benchmarks because they occurred in different scopes (scope_1236) and are marked ineligible. I have allocated the full $130 budget to ad_139 and proposed a creative test to add a CTA to the video to potentially improve conversion."
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "case_id": "case_231",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "summary": "Postman · Get more platform engineering guide downloads"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_231",
+        "as_of": "2026-02-22"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_231",
+        "as_of": "2026-02-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_231",
+        "as_of": "2026-02-22"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_05",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_231",
+        "ad_id": "ad_24"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_231",
+        "ad_id": "ad_25"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 7109,
+      "cached_input_tokens": 0,
+      "output_tokens": 1038,
+      "thinking_tokens": 0,
+      "latency_ms": 3273.27,
+      "estimated_standard_cost_usd": 0.0011261,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_231",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_438"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_438"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 18,
+          "denominator": 200
+        },
+        "spend_usd": 251.19,
+        "qualifying_outcomes": 63
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_438"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 200
+        },
+        "spend_usd": 251.19,
+        "qualifying_outcomes": 48
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_24",
+        "element": "CTA button",
+        "proposed_change": "Align the on-screen button text 'Read the guide' with the ad copy CTA 'Download' to reduce friction and potential delivery confusion.",
+        "reference": "Noted in visual_analysis notable_details",
+        "reason": "The ad currently shows a 9% failed delivery rate, which exceeds the 8% limit; clarifying the CTA may improve user intent and delivery success.",
+        "source_id": "ad_24"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_24_control",
+          "ad_24_cta_aligned"
+        ],
+        "varied": [
+          "CTA button text"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Creative imagery",
+          "Headline"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the variant that achieves a failed_guide_delivery_rate <= 8% while maintaining the lowest cost_per_outcome.",
+        "estimated_cost_usd": 140,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "secondary-report_1049",
+        "detail": "ad_24 failed_guide_delivery_rate is 9%, exceeding the 8% limit."
+      },
+      {
+        "source_id": "secondary-report_1050",
+        "detail": "ad_25 failed_guide_delivery_rate is 6%, meeting the 8% limit."
+      }
+    ],
+    "rationale": "Ad 24 is ineligible for further funding because its failed_guide_delivery_rate of 9% exceeds the 8% limit. Ad 25 is the only compliant candidate that meets the secondary metric requirement. Therefore, the full $140 is allocated to ad 25."
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "case_id": "case_85",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "summary": "PUMA · Turn early-access interest into a first PUMA app order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_85",
+        "as_of": "2026-10-17"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_85",
+        "as_of": "2026-10-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_85",
+        "as_of": "2026-10-17"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_21",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_85",
+        "ad_id": "ad_174"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_85",
+        "ad_id": "ad_97"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_85",
+        "ad_id": "ad_98"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8105,
+      "cached_input_tokens": 0,
+      "output_tokens": 1209,
+      "thinking_tokens": 0,
+      "latency_ms": 3111.9,
+      "estimated_standard_cost_usd": 0.0012941,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_85",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_213"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_213"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 791
+        },
+        "spend_usd": 476.84,
+        "qualifying_outcomes": 147
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_213"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 665
+        },
+        "spend_usd": 476.84,
+        "qualifying_outcomes": 84
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_85",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy (\"Check the PUMA app for products you can order during the drop.\")"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_174) achieved a lower cost per outcome ($3.24 vs $5.68), but its secondary seven_day_uninstall_rate is pending and settles on 2026-10-22, which is past the decision deadline of 2026-10-21. Therefore, the team cannot apply the proposed creative edit in Colorado before the next flight. Arm A (ad_97) meets all guardrails with a confirmed 9.47% uninstall rate.",
+        "decision_rule": "",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_85",
+        "detail": "Client request and constraints for case_85"
+      },
+      {
+        "source_id": "campaign_21",
+        "detail": "Campaign details and budget rules for campaign_21"
+      },
+      {
+        "source_id": "scope_213",
+        "detail": "Colorado scope definition and eligibility"
+      },
+      {
+        "source_id": "ab-test_85",
+        "detail": "A/B test comparison between ad_97 and ad_174 in Colorado"
+      },
+      {
+        "source_id": "secondary-report_748",
+        "detail": "Confirmed seven day uninstall rate for ad_97 meeting the 10% limit"
+      },
+      {
+        "source_id": "secondary-report_749",
+        "detail": "Pending seven day uninstall rate for ad_174 settling on 2026-10-22"
+      }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_174) in Colorado before the next flight because its seven-day uninstall rate is pending and does not settle until 2026-10-22, which is after the decision deadline of 2026-10-21. Domain rules strictly prohibit funding placements with pending secondary metrics. Consequently, the entire $130 budget is allocated to the control ad (ad_97), which has confirmed safe performance satisfying the 10% uninstall rate limit."
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "case_id": "case_209",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "summary": "Ramp · Get finance teams to attend a Ramp AI-spend demo"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_209",
+        "as_of": "2026-01-15"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_209",
+        "as_of": "2026-01-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_209",
+        "as_of": "2026-01-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_12",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_209",
+        "ad_id": "ad_54"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_209",
+        "ad_id": "ad_55"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 7280,
+      "cached_input_tokens": 0,
+      "output_tokens": 975,
+      "thinking_tokens": 0,
+      "latency_ms": 2486.88,
+      "estimated_standard_cost_usd": 0.001118,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_209",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 77.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": false,
+          "numerator": 93,
+          "denominator": 120
+        },
+        "spend_usd": 425.46,
+        "qualifying_outcomes": 150
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 82.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": true,
+          "numerator": 99,
+          "denominator": 120
+        },
+        "spend_usd": 425.46,
+        "qualifying_outcomes": 114
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_209",
+        "detail": "Client request and constraints for Northeast team demo bookings."
+      },
+      {
+        "source_id": "scope_425",
+        "detail": "Eligible scope for US Northeast LinkedIn feed desktop campaign with max spend USD 130."
+      },
+      {
+        "source_id": "delivery_961",
+        "detail": "Ad 54 delivery in scope 425 achieved 77.5% audited target company share, failing the 80% secondary threshold."
+      },
+      {
+        "source_id": "delivery_962",
+        "detail": "Ad 55 delivery in scope 425 achieved 82.5% audited target company share, successfully passing the 80% secondary threshold."
+      },
+      {
+        "source_id": "secondary-report_2506",
+        "detail": "Secondary metric audit report for Ad 54 showing 93 of 120 qualifying bookings (77.5%)."
+      },
+      {
+        "source_id": "secondary-report_2508",
+        "detail": "Secondary metric audit report for Ad 55 showing 99 of 120 qualifying bookings (82.5%)."
+      }
+    ],
+    "rationale": "Ad 54 is ineligible for funding because its audited target company share of booked demos is 77.5%, which fails the mandatory 80% secondary metric limit. Ad 55 successfully passes the secondary audit threshold with 82.5% qualifying bookings and meets all eligibility criteria. Therefore, the full USD 130 budget is allocated to Ad 55 in scope 425."
+  }
+}

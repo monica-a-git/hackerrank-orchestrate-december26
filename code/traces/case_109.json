@@ -1,0 +1,240 @@
+{
+  "case_id": "case_109",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "summary": "Fanout · Publish the first cross-post"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_109",
+        "as_of": "2026-04-07"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_109",
+        "as_of": "2026-04-07",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_109",
+        "as_of": "2026-04-07"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_13",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_109",
+        "ad_id": "ad_58"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_109",
+        "ad_id": "ad_61"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7117,
+      "cached_input_tokens": 0,
+      "output_tokens": 1296,
+      "thinking_tokens": 0,
+      "latency_ms": 2951.47,
+      "estimated_standard_cost_usd": 0.0012301,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_109",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "allocation_usd": 67.0
+      }
+    ],
+    "unallocated_budget_usd": 68.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 378
+        },
+        "spend_usd": 271.52,
+        "qualifying_outcomes": 0
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 356
+        },
+        "spend_usd": 322.44,
+        "qualifying_outcomes": 44
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_58",
+        "element": "ad_copy",
+        "proposed_change": "Update copy to include preview and checklist framing similar to ad_61 to test if pre-scheduling clarity improves conversion from scheduled posts to confirmed cross-posts.",
+        "reference": "Open on the scheduled post preview\nScheduling checklist",
+        "reason": "Current cohort has a settled count of zero qualifying outcomes, satisfying the condition for a follow-up creative test.",
+        "source_id": "ad_58"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_original_copy",
+          "arm_02_preview_checklist_copy"
+        ],
+        "varied": [
+          "ad_copy framing"
+        ],
+        "held_fixed": [
+          "audience scope_366",
+          "platform",
+          "offer"
+        ],
+        "finding": null,
+        "decision_rule": "Switch primary creative to the new variant if cost_per_outcome is confirmed and lower while maintaining two_channel_publication_failure_rate <= 12%.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 68.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_109",
+        "detail": "Client request and rules regarding creative revision for ad_58 after a settled zero count cohort."
+      },
+      {
+        "source_id": "campaign_13",
+        "detail": "Campaign brief specifying budget, testing allowance, and success criteria."
+      },
+      {
+        "source_id": "delivery_871",
+        "detail": "Delivery record for ad_58 showing zero qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_872",
+        "detail": "Delivery record for ad_61 showing 44 qualifying outcomes at $7.33 cost per outcome."
+      },
+      {
+        "source_id": "ad-limit_79",
+        "detail": "Current approved spending ceiling of $67.00 for ad_61."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Creative inspection for ad_58."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Creative inspection for ad_61."
+      }
+    ],
+    "rationale": "We commit $67.00 to ad_61 under scope_366 based on its confirmed cost per outcome of $7.33 and meeting secondary limits, respecting its active ad limit. Ad_58 had a disappointing launch with a settled count of zero qualifying outcomes, so we leave it unallocated and recommend revising its creative. A follow-aping creative test for ad_58 is proposed since the current cohort has a settled zero count, fitting within our unallocated budget of $68.00."
+  }
+}

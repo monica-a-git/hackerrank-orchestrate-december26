@@ -1,0 +1,266 @@
+{
+  "case_id": "case_229",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-13",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "summary": "Cadbury · Secret Santa Postal Service"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_229",
+        "as_of": "2026-12-13"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_229",
+        "as_of": "2026-12-13",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_229",
+        "as_of": "2026-12-13"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_04",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_229",
+        "ad_id": "ad_20"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_229",
+        "ad_id": "ad_21"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_229",
+        "ad_id": "ad_23"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10428,
+      "cached_input_tokens": 0,
+      "output_tokens": 1096,
+      "thinking_tokens": 0,
+      "latency_ms": 3771.63,
+      "estimated_standard_cost_usd": 0.0014812,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 2,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 11582,
+      "cached_input_tokens": 8124,
+      "output_tokens": 1109,
+      "thinking_tokens": 0,
+      "latency_ms": 2870.17,
+      "estimated_standard_cost_usd": 0.0009925,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Proposed comparison fits_budget (False) inconsistent with available (0) vs cost (0)"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_229",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 400
+        },
+        "spend_usd": 1011.24,
+        "qualifying_outcomes": 126
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 468
+        },
+        "spend_usd": 1011.24,
+        "qualifying_outcomes": 90
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "visual_framing",
+        "proposed_change": "Test a static image variant featuring a high-contrast, festive product-focused hero shot similar to the Lindt peer ad, replacing the video teaser format.",
+        "reference": "ad_20 visual_analysis: 'Warm glowing fairy lights illuminating the Christmas tree'",
+        "reason": "Peer ad_20 demonstrates high engagement with traditional holiday color palettes and warm lighting; testing this against the current video format may improve click-through rates.",
+        "source_id": "ad_20"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "video_teaser",
+          "static_hero_shot"
+        ],
+        "varied": [
+          "media_format"
+        ],
+        "held_fixed": [
+          "audience",
+          "offer",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to static hero shot if cost_per_outcome is lower and rejected_eligible_area_claim_rate <= 8%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2096",
+        "detail": "Reference extract for peer engagement interaction metrics."
+      },
+      {
+        "source_id": "ad_20",
+        "detail": "Peer creative detail regarding festive lighting and color palette."
+      },
+      {
+        "source_id": "secondary-report_2143",
+        "detail": "Confirmed secondary metric for ad_21."
+      }
+    ],
+    "rationale": "Ad_21 is the most efficient performer with a cost per outcome of $8.03, outperforming ad_23 ($11.24). Both ads meet the secondary metric limit of 8%. The full budget of $135 is allocated to ad_21 to maximize confirmed gift claims. Lindt's ad_20 provides a strong creative benchmark for festive lighting and traditional holiday imagery, which is recommended for a future creative test. The proposed test is budget-neutral as it is a creative design recommendation."
+  }
+}

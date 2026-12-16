@@ -1,0 +1,252 @@
+{
+  "case_id": "case_282",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "summary": "DailyObjects · Sell the Stack Leatherette case"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_282",
+        "as_of": "2026-05-15"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_282",
+        "as_of": "2026-05-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_282",
+        "as_of": "2026-05-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_07",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_282",
+        "ad_id": "ad_153"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_282",
+        "ad_id": "ad_32"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_282",
+        "ad_id": "ad_33"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_282",
+        "ad_id": "ad_34"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_282",
+        "ad_id": "ad_35"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_282",
+        "ad_id": "ad_36"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 14826,
+      "cached_input_tokens": 0,
+      "output_tokens": 1054,
+      "thinking_tokens": 0,
+      "latency_ms": 2714.29,
+      "estimated_standard_cost_usd": 0.0019042,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_282",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 826
+        },
+        "spend_usd": 904.12,
+        "qualifying_outcomes": 196
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 483
+        },
+        "spend_usd": 904.12,
+        "qualifying_outcomes": 154
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_282",
+        "detail": "Client question requesting comparison of ad_33 and ad_34 reservations for Mumbai under net value and return ceiling criteria."
+      },
+      {
+        "source_id": "ad-limit_746",
+        "detail": "Signed account terms for ad_33 with $6.00 contribution per qualifying order before incentive."
+      },
+      {
+        "source_id": "ad-limit_748",
+        "detail": "Signed account terms for ad_34 with $9.40 contribution per qualifying order before incentive."
+      },
+      {
+        "source_id": "secondary-report_1100",
+        "detail": "Confirmed return rate for ad_33 is 7.63% (meeting the <=10% limit)."
+      },
+      {
+        "source_id": "secondary-report_1101",
+        "detail": "Confirmed return rate for ad_34 is 7.25% (meeting the <=10% limit)."
+      }
+    ],
+    "rationale": "Both ad_33 and ad_34 meet the secondary return rate ceiling of <=10% in Mumbai (scope_471). Following the mutually exclusive full-budget reservation rules, ad_33 yields a projected net value of $21.20 (floor(150 * 0.216785) = 32 outcomes; total contribution = 32 * ($6.00 - $0.65) = $171.20; net value = $171.20 - $150 = $21.20), whereas ad_34 yields a higher projected net value of $68.75 (floor(150 * 0.170331) = 25 outcomes; total contribution = 25 * ($9.40 - $0.65) = $218.75; net value = $218.75 - $150 = $68.75). Therefore, the entire $150 budget is allocated to ad_34 to maximize net contribution."
+  }
+}

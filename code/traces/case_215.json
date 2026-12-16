@@ -1,0 +1,217 @@
+{
+  "case_id": "case_215",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "summary": "Amazon · Win the first Amazon Grocery basket"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_215",
+        "as_of": "2026-07-04"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_215",
+        "as_of": "2026-07-04",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 6,
+        "scope_ad_pairs": 6,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_215",
+        "as_of": "2026-07-04"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_18",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_215",
+        "ad_id": "ad_81"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_215",
+        "ad_id": "ad_82"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 10371,
+      "cached_input_tokens": 0,
+      "output_tokens": 854,
+      "thinking_tokens": 0,
+      "latency_ms": 2468.06,
+      "estimated_standard_cost_usd": 0.0013787,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 11431,
+      "cached_input_tokens": 2030,
+      "output_tokens": 854,
+      "thinking_tokens": 0,
+      "latency_ms": 2339.62,
+      "estimated_standard_cost_usd": 0.00133245,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 2 validation errors for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value={'name': 'substitution_ra... 20, 'denominator': 265}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.secondary\n  Field required [type=missing, input_value={'ad_variant_id': 'ad_82'...0, 'denominator': 265}}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_215",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_781"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_781"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 205
+        },
+        "spend_usd": 479.75,
+        "qualifying_outcomes": 50
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_781"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 265
+        },
+        "spend_usd": 479.75,
+        "qualifying_outcomes": 115
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_215",
+        "detail": "Client request and budget constraints for case_215."
+      },
+      {
+        "source_id": "scope_781",
+        "detail": "Eligible scope in Atlanta desktop web for campaign_18."
+      },
+      {
+        "source_id": "delivery_1514",
+        "detail": "Performance delivery for ad_82 in scope_781 achieving 4.17 USD cost per outcome."
+      },
+      {
+        "source_id": "secondary-report_1583",
+        "detail": "Confirmed secondary substitution rate for ad_82 in scope_781."
+      }
+    ],
+    "rationale": "The next spend should be backed by ad_82 in scope_781 (Atlanta, desktop web), which delivers the most efficient qualified cost per fulfilled first grocery order at $4.17 per outcome while comfortably meeting the substitution rate limit of 10%. The regional and device breakdown matters because only scope_781 is currently eligible (eligible=1) with active capacity under the $160 budget cap, whereas Atlanta mobile (scope_780) and Chicago (scope_782) are ineligible for the current spend rollout."
+  }
+}

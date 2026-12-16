@@ -1,0 +1,279 @@
+{
+  "case_id": "case_302",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "summary": "JBL · Sell Soundgear Clips for everyday plans"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_302",
+        "as_of": "2026-07-17"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_302",
+        "as_of": "2026-07-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_302",
+        "as_of": "2026-07-17"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_25",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_302",
+        "ad_id": "ad_117"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_302",
+        "ad_id": "ad_118"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_302",
+        "ad_id": "ad_119"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_302",
+        "ad_id": "ad_122"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_302",
+        "ad_id": "ad_181"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 15015,
+      "cached_input_tokens": 0,
+      "output_tokens": 1339,
+      "thinking_tokens": 0,
+      "latency_ms": 3495.63,
+      "estimated_standard_cost_usd": 0.0020371,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_302",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_229"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_229"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 9.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 590
+        },
+        "spend_usd": 896.07,
+        "qualifying_outcomes": 84
+      },
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_229"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": null
+        },
+        "spend_usd": 896.07,
+        "qualifying_outcomes": 147
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_302",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy (\"See how the clip sits around your ear before choosing a pair.\")"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm A (ad_117) achieved confirmed primary cost per outcome of $10.67 and confirmed secondary return rate of 9.32% (meeting the <=10% limit). Arm B (ad_181) achieved a lower primary cost per outcome of $6.10 with 147 qualifying outcomes, but its secondary return rate is pending (settles on 2026-07-21, past the 2026-07-20 decision deadline).",
+        "decision_rule": "",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_302",
+        "detail": "Client request and parameters for reviewing A/B report for Soundgear Clips in California."
+      },
+      {
+        "source_id": "campaign_25",
+        "detail": "Campaign brief for JBL Soundgear Clips."
+      },
+      {
+        "source_id": "ab-test_302",
+        "detail": "A/B test report comparing control ad_117 and treatment ad_181 in California."
+      },
+      {
+        "source_id": "secondary-report_773",
+        "detail": "Confirmed return rate for ad_117 of 9.32%."
+      },
+      {
+        "source_id": "secondary-report_774",
+        "detail": "Pending return rate for ad_181 settling on 2026-07-21."
+      },
+      {
+        "source_id": "scope_229",
+        "detail": "California scope with max spend of $150."
+      },
+      {
+        "source_id": "delivery_678",
+        "detail": "Delivery metrics and qualifying outcomes for ad_117."
+      },
+      {
+        "source_id": "delivery_679",
+        "detail": "Delivery metrics and qualifying outcomes for ad_181."
+      }
+    ],
+    "rationale": "The team cannot fully apply and fund the proposed creative edit (ad_181) in California before the next flight because its secondary return rate metric is currently pending and will not settle until 2026-07-21, which falls after the 2026-07-20 decision deadline. Under strict cutoff and domain rules, placements with pending secondary metrics cannot receive budget funding. Therefore, the full $150 budget for California (scope_229) is allocated to the compliant control ad (ad_117), which has confirmed metrics meeting the <=10% return rate limit."
+  }
+}

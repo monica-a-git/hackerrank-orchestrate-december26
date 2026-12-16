@@ -1,0 +1,200 @@
+{
+  "case_id": "case_277",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "summary": "GitHub · Get more teams to complete a first GitHub Copilot app workflow"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_277",
+        "as_of": "2026-11-15"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_277",
+        "as_of": "2026-11-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_277",
+        "as_of": "2026-11-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_30",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_277",
+        "ad_id": "ad_139"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_277",
+        "ad_id": "ad_140"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8941,
+      "cached_input_tokens": 0,
+      "output_tokens": 904,
+      "thinking_tokens": 0,
+      "latency_ms": 2572.8,
+      "estimated_standard_cost_usd": 0.0012557,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_277",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1207"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1207"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 228
+        },
+        "spend_usd": 432.9,
+        "qualifying_outcomes": 96
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1207"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 384
+        },
+        "spend_usd": 432.9,
+        "qualifying_outcomes": 72
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_277",
+        "detail": "Client request and parameters for case_277."
+      },
+      {
+        "source_id": "delivery_2139",
+        "detail": "Reference extract delivery_2139 reviewed for benchmark comparison."
+      },
+      {
+        "source_id": "delivery_2136",
+        "detail": "Ad 139 performance in scope_1207 showing cost per outcome of $4.51."
+      },
+      {
+        "source_id": "delivery_2137",
+        "detail": "Ad 140 performance in scope_1207 showing cost per outcome of $6.01."
+      },
+      {
+        "source_id": "scope_1207",
+        "detail": "Active eligible scope in US Northeast with max spend limit of $130."
+      }
+    ],
+    "rationale": "Reference extract delivery_2139 shows unverified or incomplete outcomes and cannot serve as a reliable performance benchmark for this client. Based on confirmed past delivery metrics in scope_1207, ad_139 outperforms ad_140 with a lower cost per qualifying outcome ($4.51 vs $6.01) while meeting the secondary failure rate limit. Therefore, the full $130 budget is allocated to ad_139 in scope_1207."
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "case_id": "case_569",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "summary": "Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_569",
+        "as_of": "2026-12-16"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_569",
+        "as_of": "2026-12-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_569",
+        "as_of": "2026-12-16"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_11",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_569",
+        "ad_id": "ad_50"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_569",
+        "ad_id": "ad_51"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 7808,
+      "cached_input_tokens": 2022,
+      "output_tokens": 1057,
+      "thinking_tokens": 0,
+      "latency_ms": 2871.0,
+      "estimated_standard_cost_usd": 0.00105195,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8929,
+      "cached_input_tokens": 2025,
+      "output_tokens": 1062,
+      "thinking_tokens": 0,
+      "latency_ms": 2361.87,
+      "estimated_standard_cost_usd": 0.00116583,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Invalid JSON output: Expecting ',' delimiter: line 47 column 28 (char 1027)"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_569",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1444"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1444"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 840
+        },
+        "spend_usd": 921.05,
+        "qualifying_outcomes": 260
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1444"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 806
+        },
+        "spend_usd": 921.05,
+        "qualifying_outcomes": 208
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_569",
+        "detail": "Client request to allocate a $125 block for Barnes & Noble maximizing net value using signed contributions of $18 for ad_50 and $25 for ad_51."
+      },
+      {
+        "source_id": "delivery_2454",
+        "detail": "Ad ad_50 historical performance: 260 qualifying outcomes on $921.05 spend, achieving an outcome efficiency of 0.282287 outcomes per spend dollar."
+      },
+      {
+        "source_id": "delivery_2455",
+        "detail": "Ad ad_51 historical performance: 208 qualifying outcomes on $921.05 spend, achieving an outcome efficiency of 0.225829 outcomes per spend dollar."
+      },
+      {
+        "source_id": "secondary-report_2465",
+        "detail": "Ad ad_50 late gift delivery rate is confirmed at 4.29% (meeting the <=8% limit)."
+      },
+      {
+        "source_id": "secondary-report_2466",
+        "detail": "Ad ad_51 late gift delivery rate is confirmed at 4.84% (meeting the <=8% limit)."
+      }
+    ],
+    "rationale": "To maximize net contribution from the $125 block, we calculate the expected net value per ad dollar using historical outcome efficiencies and the published signed contributions ($18 per unit for ad_50 and $25 for ad_51). Ad ad_50 yields an expected net contribution of $4.090 ($0.282287 * $18 - $1) per spend dollar, whereas ad_51 yields $4.646 ($0.225829 * $25 - $1) per spend dollar. Because ad_51 generates a higher net contribution per dollar ($4.646 > $4.090) and safely meets the late gift delivery rate limit (4.84% <= 8%), the entire $125 budget block is allocated to ad_51."
+  }
+}

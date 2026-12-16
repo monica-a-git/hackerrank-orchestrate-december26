@@ -1,0 +1,217 @@
+{
+  "case_id": "case_147",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "summary": "Ramp · Get finance teams to attend a Ramp AI-spend demo"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_147",
+        "as_of": "2026-01-17"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_147",
+        "as_of": "2026-01-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_147",
+        "as_of": "2026-01-17"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_12",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_147",
+        "ad_id": "ad_54"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_147",
+        "ad_id": "ad_55"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7129,
+      "cached_input_tokens": 2019,
+      "output_tokens": 961,
+      "thinking_tokens": 0,
+      "latency_ms": 2406.36,
+      "estimated_standard_cost_usd": 0.00094588,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.6-flash",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 8224,
+      "cached_input_tokens": 0,
+      "output_tokens": 868,
+      "thinking_tokens": 402,
+      "latency_ms": 9379.36,
+      "estimated_standard_cost_usd": 0.0056422,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value={'name': 'qualified_demo_... 18, 'denominator': 100}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_147",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_391"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_391"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": false,
+          "numerator": 42,
+          "denominator": 200
+        },
+        "spend_usd": 307.44,
+        "qualifying_outcomes": 76
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_391"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 100
+        },
+        "spend_usd": 307.44,
+        "qualifying_outcomes": 56
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_147",
+        "detail": "Client requests allocation of the next $130 budget optimizing for attended qualified demos with a maximum no-show rate of 20%."
+      },
+      {
+        "source_id": "scope_391",
+        "detail": "Scope 391 covers US Northeast finance leads on LinkedIn with a scope max spend of $130.0."
+      },
+      {
+        "source_id": "delivery_909",
+        "detail": "Ad 54 in scope 391 failed the secondary guardrail with a 21% no-show rate against a 20% limit."
+      },
+      {
+        "source_id": "delivery_910",
+        "detail": "Ad 55 in scope 391 passed the secondary guardrail with an 18% no-show rate and confirmed qualifying outcomes."
+      }
+    ],
+    "rationale": "Ad 54 is disqualified from receiving the $130 budget allocation because its qualified demo no-show rate of 21% exceeds the strict 20% guardrail limit. Therefore, the full $130 budget is allocated to Ad 55 within scope 391, which successfully meets the secondary guardrail requirement with an 18% no-show rate."
+  }
+}

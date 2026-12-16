@@ -1,0 +1,232 @@
+{
+  "case_id": "case_65",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "summary": "Fanout · Publish the first cross-post"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_65",
+        "as_of": "2026-04-09"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_65",
+        "as_of": "2026-04-09",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_65",
+        "as_of": "2026-04-09"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_13",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_65",
+        "ad_id": "ad_58"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_65",
+        "ad_id": "ad_61"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-4-hydrogen",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        }
+      ],
+      "input_tokens": 6597,
+      "cached_input_tokens": 0,
+      "output_tokens": 1289,
+      "thinking_tokens": 726,
+      "latency_ms": 10147.04,
+      "estimated_standard_cost_usd": 0.0070166,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_65",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_347"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_347"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 288
+        },
+        "spend_usd": 300.72,
+        "qualifying_outcomes": 69
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_347"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 258
+        },
+        "spend_usd": 300.72,
+        "qualifying_outcomes": 51
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_65",
+        "detail": "Request parameters: $135 budget, cost_per_outcome objective, <=12% two_channel_publication_failure_rate limit."
+      },
+      {
+        "source_id": "scope_347",
+        "detail": "US Eastern scope is eligible with a $135.00 max spend cap."
+      },
+      {
+        "source_id": "scope_348",
+        "detail": "Sydney (AU) scope is ineligible (eligible=0) and excluded from allocation."
+      },
+      {
+        "source_id": "delivery_840",
+        "detail": "ad_58 in scope_347 achieved $4.36 cost per outcome (69 outcomes on $300.72 spend)."
+      },
+      {
+        "source_id": "outcome-report_1685",
+        "detail": "ad_58 recorded 288 announcement_scheduled funnel events."
+      },
+      {
+        "source_id": "outcome-report_1686",
+        "detail": "ad_58 recorded 69 confirmed first_confirmed_two_channel_cross_post outcomes."
+      },
+      {
+        "source_id": "secondary-report_909",
+        "detail": "ad_58 had a 9.38% two_channel_publication_failure_rate (27/288), meeting the <=12% limit."
+      },
+      {
+        "source_id": "delivery_841",
+        "detail": "ad_61 in scope_347 achieved $5.90 cost per outcome (51 outcomes on $300.72 spend)."
+      },
+      {
+        "source_id": "outcome-report_1687",
+        "detail": "ad_61 recorded 258 announcement_scheduled funnel events."
+      },
+      {
+        "source_id": "outcome-report_1688",
+        "detail": "ad_61 recorded 51 confirmed first_confirmed_two_channel_cross_post outcomes."
+      },
+      {
+        "source_id": "secondary-report_910",
+        "detail": "ad_61 had a 9.3% two_channel_publication_failure_rate (24/258), meeting the <=12% limit."
+      }
+    ],
+    "rationale": "Announcements scheduled (288 for ad_58, 258 for ad_61) are an upper-funnel event, whereas the final result (69 and 51) only counts each eligible workspace once its first announcement is confirmed live on both assigned channels, and some scheduled posts fail publication (9.38% and 9.3% failure rates). The next $135 should go to ad_58 in eligible scope_347, which has the lowest confirmed cost per outcome ($4.36 vs. $5.90 for ad_61) while meeting the <=12% failure rate limit; scope_348 is ineligible."
+  }
+}

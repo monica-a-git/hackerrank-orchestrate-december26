@@ -1,0 +1,301 @@
+{
+  "case_id": "case_319",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-04",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "summary": "Apple · Get more shoppers to price a phone trade-in"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_319",
+        "as_of": "2026-11-04"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_319",
+        "as_of": "2026-11-04",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_319",
+        "as_of": "2026-11-04"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_08",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_319",
+        "ad_id": "ad_154"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_319",
+        "ad_id": "ad_37"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_319",
+        "ad_id": "ad_38"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9030,
+      "cached_input_tokens": 0,
+      "output_tokens": 1917,
+      "thinking_tokens": 0,
+      "latency_ms": 4501.74,
+      "estimated_standard_cost_usd": 0.0016698,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_319",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1405"
+        },
+        "allocation_usd": 92
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1406"
+        },
+        "allocation_usd": 63
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_154",
+        "scope": {
+          "scope_id": "scope_1405"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 13.4,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 91,
+          "denominator": 679
+        },
+        "spend_usd": 1084.09,
+        "qualifying_outcomes": 189
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1405"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 448
+        },
+        "spend_usd": 1084.09,
+        "qualifying_outcomes": 133
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1406"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 1127
+        },
+        "spend_usd": 1084.09,
+        "qualifying_outcomes": 84
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_37",
+        "element": "Ad copy and model check framing",
+        "proposed_change": "Incorporate a more explicit model check prompt in the copy to test whether filtering low-quality starts reduces invalid estimates.",
+        "reference": "Check whether your Android model qualifies before starting an estimate.",
+        "reason": "Ad_154 achieved a lower cost per outcome ($5.74) but failed the invalid estimate rate limit at 13.4% (limit <= 8.0%), whereas ad_37 met the secondary limit at 6.25% with an 8.15 USD cost per outcome.",
+        "source_id": "ad_154"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Standard ad_37 copy)",
+          "Variant (Explicit model check prompt copy from ad_154)"
+        ],
+        "varied": [
+          "Explicit model check pre-screening copy"
+        ],
+        "held_fixed": [
+          "Audience scope (California mobile iOS)",
+          "Visual creative asset",
+          "CTA and placement"
+        ],
+        "finding": null,
+        "decision_rule": "If the variant maintains an invalid estimate rate <= 8.0% while lowering cost per outcome closer to ad_154's $5.74 benchmark, adopt the explicit model check framing for future spend.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_319",
+        "detail": "Client question and budget parameters for splitting $155 across approved markets."
+      },
+      {
+        "source_id": "scope_1405",
+        "detail": "California scope (scope_1405) with ad_37 and ad_154."
+      },
+      {
+        "source_id": "scope_1406",
+        "detail": "New York scope (scope_1406) with ad_38."
+      },
+      {
+        "source_id": "ad-limit_534",
+        "detail": "Current signed spend clearance of $92 for ad_37 in scope_1405."
+      },
+      {
+        "source_id": "ad-limit_535",
+        "detail": "Current signed spend clearance of $88 for ad_38 in scope_1406."
+      },
+      {
+        "source_id": "secondary-report_2418",
+        "detail": "ad_37 invalid estimate rate of 6.25% (28/448), meeting the 8% limit."
+      },
+      {
+        "source_id": "secondary-report_2419",
+        "detail": "ad_38 invalid estimate rate of 5.59% (63/1127), meeting the 8% limit."
+      },
+      {
+        "source_id": "secondary-report_2420",
+        "detail": "ad_154 invalid estimate rate of 13.4% (91/679), failing the 8% limit."
+      },
+      {
+        "source_id": "ad_37",
+        "detail": "Compliant campaign ad for California meeting secondary guardrails."
+      },
+      {
+        "source_id": "ad_38",
+        "detail": "Compliant campaign ad for New York meeting secondary guardrails."
+      },
+      {
+        "source_id": "ad_154",
+        "detail": "Higher performing cost per outcome ad that failed the secondary invalid estimate rate threshold."
+      }
+    ],
+    "rationale": "To allocate the $155 budget across the two approved markets, we fund compliant ads meeting the secondary invalid estimate rate limit of <= 8.0%. In California (scope_1405), ad_154 is excluded because its invalid estimate rate reached 13.4% (failing the threshold), leaving ad_37 funded up to its active spend clearance limit of $92. In New York (scope_1406), ad_38 meets the secondary limit (5.59%) and receives the remaining $63 of the budget (capped by its $88 limit). The proposed creative comparison asking whether a more explicit model check avoids low-quality starts should not affect today's spend because the test is currently awaiting approval and ad_154's unconstrained version violated quality guardrails."
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "case_id": "case_425",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "summary": "PUMA · Turn early-access interest into a first PUMA app order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_425",
+        "as_of": "2026-10-18"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_425",
+        "as_of": "2026-10-18",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_425",
+        "as_of": "2026-10-18"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_21",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_425",
+        "ad_id": "ad_97"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_425",
+        "ad_id": "ad_98"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 7868,
+      "cached_input_tokens": 0,
+      "output_tokens": 981,
+      "thinking_tokens": 0,
+      "latency_ms": 2439.87,
+      "estimated_standard_cost_usd": 0.0011792,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_425",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 564
+        },
+        "spend_usd": 951.36,
+        "qualifying_outcomes": 168
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 612
+        },
+        "spend_usd": 951.36,
+        "qualifying_outcomes": 120
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_425",
+        "detail": "Client request and parameters for budget allocation in Colorado."
+      },
+      {
+        "source_id": "delivery_2248",
+        "detail": "Past campaign reference extract from delivery_2248 showing unavailable metrics and partial reporting windows."
+      },
+      {
+        "source_id": "delivery_2245",
+        "detail": "Ad_97 performance in scope_1287 with confirmed cost per outcome of $5.66 and 8.51% uninstall rate."
+      },
+      {
+        "source_id": "delivery_2246",
+        "detail": "Ad_98 performance in scope_1287 with confirmed cost per outcome of $7.93 and 7.84% uninstall rate."
+      },
+      {
+        "source_id": "scope_1287",
+        "detail": "Eligible scope for Colorado mobile iOS users with a max spend of $130.00."
+      }
+    ],
+    "rationale": "Reference extract delivery_2248 is from an ineligible scope (scope_1286) with unavailable primary and secondary metrics and a partial reporting window, meaning it does not provide a reliable benchmark for this client review. For fulfilled first app orders in the eligible Colorado mobile iOS scope (scope_1287), ad_97 outperforms ad_98 with a lower cost per outcome ($5.66 vs $7.93) while maintaining a safe 7-day uninstall rate below the 10% limit (8.51%). Therefore, the full $130.00 budget is allocated entirely to ad_97 in scope_1287."
+  }
+}

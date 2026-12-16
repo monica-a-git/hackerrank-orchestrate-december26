@@ -1,0 +1,221 @@
+{
+  "case_id": "case_582",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "summary": "Amul · Bring people to a new Amul parlour"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_582",
+        "as_of": "2026-05-23"
+      },
+      "summary": {
+        "scopes": 4,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_582",
+        "as_of": "2026-05-23",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_582",
+        "as_of": "2026-05-23"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_16",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_582",
+        "ad_id": "ad_71"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_582",
+        "ad_id": "ad_72"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 7977,
+      "cached_input_tokens": 2022,
+      "output_tokens": 911,
+      "thinking_tokens": 0,
+      "latency_ms": 2759.63,
+      "estimated_standard_cost_usd": 0.00101045,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 9005,
+      "cached_input_tokens": 2025,
+      "output_tokens": 905,
+      "thinking_tokens": 0,
+      "latency_ms": 2262.96,
+      "estimated_standard_cost_usd": 0.00111063,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_582",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1347"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1347"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 160
+        },
+        "spend_usd": 337.76,
+        "qualifying_outcomes": 60
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1348"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 260
+        },
+        "spend_usd": 337.76,
+        "qualifying_outcomes": 44
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_582",
+        "detail": "Client request and parameters for case_582."
+      },
+      {
+        "source_id": "campaign_16",
+        "detail": "Campaign brief for Amul parlour drive."
+      },
+      {
+        "source_id": "delivery_2331",
+        "detail": "Reference extract delivery_2331 showing unavailable metrics for scope_1346."
+      },
+      {
+        "source_id": "delivery_2328",
+        "detail": "Delivery and performance metrics for ad_72 in scope_1347."
+      },
+      {
+        "source_id": "delivery_2329",
+        "detail": "Delivery and performance metrics for ad_71 in scope_1348."
+      }
+    ],
+    "rationale": "Reference extract delivery_2331 shows unavailable outcomes and cannot serve as a reliable benchmark due to missing conversion data. However, past campaign deliveries (such as delivery_2330 and delivery_2328) provide usable performance history. For receipt-verified eligible in-store purchases, budget should be allocated to the most efficient eligible placement, scope_1347 (ad_72 in Parbhani), which achieved a confirmed lower cost per outcome ($5.63) than scope_1348 ($7.68) while comfortably meeting the invalid campaign code rate limit."
+  }
+}

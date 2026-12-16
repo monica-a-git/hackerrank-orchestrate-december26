@@ -1,0 +1,217 @@
+{
+  "case_id": "case_604",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "summary": "Amul · Bring people to a new Amul parlour"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_604",
+        "as_of": "2026-05-21"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_604",
+        "as_of": "2026-05-21",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_604",
+        "as_of": "2026-05-21"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_16",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_604",
+        "ad_id": "ad_71"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_604",
+        "ad_id": "ad_72"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 7282,
+      "cached_input_tokens": 2020,
+      "output_tokens": 965,
+      "thinking_tokens": 0,
+      "latency_ms": 2706.46,
+      "estimated_standard_cost_usd": 0.0009627,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8382,
+      "cached_input_tokens": 0,
+      "output_tokens": 870,
+      "thinking_tokens": 0,
+      "latency_ms": 2007.44,
+      "estimated_standard_cost_usd": 0.0011862,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value={'name': 'invalid_campaig... 15, 'denominator': 225}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_604",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_644"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_643"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 200
+        },
+        "spend_usd": 165.21,
+        "qualifying_outcomes": 30
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_644"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 225
+        },
+        "spend_usd": 165.21,
+        "qualifying_outcomes": 42
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_604",
+        "detail": "Client question addressing discrepancy between parlour directions taps and final verified store purchases."
+      },
+      {
+        "source_id": "delivery_1295",
+        "detail": "Ad 72 in Parbhani yielded 200 directions taps but only 30 verified purchases due to strict receipt and code verification."
+      },
+      {
+        "source_id": "delivery_1296",
+        "detail": "Ad 71 in Nashik yielded 225 directions taps and 42 verified purchases at a superior cost per outcome of $3.93."
+      },
+      {
+        "source_id": "scope_644",
+        "detail": "Eligible scope for Ad 71 with unconstrained max spend, making it the optimal destination for the next $150."
+      }
+    ],
+    "rationale": "Parlour directions taps and final verified results disagree because taps represent top-of-funnel intent, whereas final results require strict verification via store receipts and single-use campaign codes. The next $150 should be allocated entirely to Ad 71 in Nashik (scope_644), which demonstrates a superior cost per verified outcome ($3.93 vs. $5.51) and meets all invalid campaign code guardrails."
+  }
+}

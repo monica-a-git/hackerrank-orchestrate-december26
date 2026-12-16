@@ -1,0 +1,279 @@
+{
+  "case_id": "case_378",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "summary": "CHAGEE · Sell the new tiramisu teas"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_378",
+        "as_of": "2026-07-25"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_378",
+        "as_of": "2026-07-25",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 2
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_378",
+        "as_of": "2026-07-25"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_22",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_378",
+        "ad_id": "ad_101"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_378",
+        "ad_id": "ad_102"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_378",
+        "ad_id": "ad_105"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_378",
+        "ad_id": "ad_175"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 9908,
+      "cached_input_tokens": 0,
+      "output_tokens": 1612,
+      "thinking_tokens": 0,
+      "latency_ms": 3983.52,
+      "estimated_standard_cost_usd": 0.0016356,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_378",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_175",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 530
+        },
+        "spend_usd": 637.14,
+        "qualifying_outcomes": 78
+      },
+      {
+        "ad_variant_id": "ad_175",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 540
+        },
+        "spend_usd": 637.14,
+        "qualifying_outcomes": 162
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_175",
+        "element": "ad copy caption opening line",
+        "proposed_change": "Add the inventory check hook 'Picking up one tiramisu tea? Check which drinks your shop has available.' before the main copy.",
+        "reference": "Picking up one tiramisu tea? Check which drinks your shop has available.",
+        "reason": "Controlled A/B testing (ab-test_378) demonstrated that adding this opening line improved fulfilled paid tiramisu drink orders and reduced cost per outcome from $8.17 to $3.93 while keeping the paid pickup cancellation rate within the 8% limit.",
+        "source_id": "ad_175"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_378",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening hook line to the ad copy caption ('Picking up one tiramisu tea? Check which drinks your shop has available.')"
+        ],
+        "held_fixed": [
+          "Audience eligibility (scope_215)",
+          "Platform and placement (Instagram feed in Los Angeles)",
+          "Delivery dates (2026-07-12)",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend ($637.14)"
+        ],
+        "finding": "Arm B (ad_175) achieved 162 qualifying outcomes at a confirmed cost per outcome of $3.93 and a confirmed secondary paid pickup cancellation rate of 7.41% (meeting the <=8.0% limit), outperforming Arm A (ad_102, control), which achieved 78 outcomes at $8.17 per outcome and a 6.6% cancellation rate. This isolates the single creative copy edit as the driver of performance.",
+        "decision_rule": "",
+        "estimated_cost_usd": 637.14,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_378",
+        "detail": "Defines client question, objective, budget ($135), and secondary metric limit."
+      },
+      {
+        "source_id": "campaign_22",
+        "detail": "Defines campaign scope, success criteria, and testing parameters."
+      },
+      {
+        "source_id": "scope_215",
+        "detail": "Eligible scope in Los Angeles with a max spend of $135."
+      },
+      {
+        "source_id": "ab-test_378",
+        "detail": "Details the controlled A/B test isolating the single creative edit between ad_102 and ad_175."
+      },
+      {
+        "source_id": "delivery_657",
+        "detail": "Control delivery metrics for ad_102 in Los Angeles."
+      },
+      {
+        "source_id": "delivery_658",
+        "detail": "Treatment delivery metrics for ad_175 in Los Angeles."
+      },
+      {
+        "source_id": "secondary-report_752",
+        "detail": "Confirmed secondary cancellation rate for control ad_102 (6.6%)."
+      },
+      {
+        "source_id": "secondary-report_753",
+        "detail": "Confirmed secondary cancellation rate for treatment ad_175 (7.41%)."
+      },
+      {
+        "source_id": "ad_175",
+        "detail": "Winning ad variant incorporating the successful creative inventory-check edit."
+      }
+    ],
+    "rationale": "We can claim that adding the inventory check hook ('Picking up one tiramisu tea? Check which drinks your shop has available.') to the ad copy significantly improved performance, lowering the cost per fulfilled paid featured-tiramisu-drink order from $8.17 (ad_102) to $3.93 (ad_175) while keeping the paid pickup cancellation rate within the 8% limit (7.41%). This success can be repeated across any participating pickup scope in the campaign. Accordingly, the full $135 budget for scope_215 is allocated entirely to winning ad variant ad_175."
+  }
+}

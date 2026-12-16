@@ -1,0 +1,278 @@
+{
+  "case_id": "case_184",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "summary": "Renault · Get small fleets to a Kangoo test drive"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_184",
+        "as_of": "2026-04-25"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_184",
+        "as_of": "2026-04-25",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 5
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_184",
+        "as_of": "2026-04-25"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_17",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_184",
+        "ad_id": "ad_169"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_184",
+        "ad_id": "ad_75"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_184",
+        "ad_id": "ad_76"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_184",
+        "ad_id": "ad_77"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_184",
+        "ad_id": "ad_78"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 11409,
+      "cached_input_tokens": 2030,
+      "output_tokens": 1483,
+      "thinking_tokens": 0,
+      "latency_ms": 3679.84,
+      "estimated_standard_cost_usd": 0.00158185,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_184",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_196"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_196"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 105,
+          "denominator": 605
+        },
+        "spend_usd": 734.34,
+        "qualifying_outcomes": 156
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_196"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 480
+        },
+        "spend_usd": 734.34,
+        "qualifying_outcomes": 72
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_169",
+        "element": "Opening hook copy & CTA button",
+        "proposed_change": "Test incorporating a dealer-action directive opening line (\"Ask a participating dealer to book a Kangoo E-Tech electric test drive.\") alongside a transactional CTA (\"See Details\"), which successfully drove 156 outcomes compared to 72 for the control.",
+        "reference": "Ad copy opening line and CTA button 'See Details'",
+        "reason": "A/B test ab-test_184 proved that adding the dealer direction copy and changing CTA to 'See Details' more than doubled qualifying test drive volume and lowered cost per outcome from $10.20 to $4.71 while keeping the dealer no-show rate within the 18% limit.",
+        "source_id": "ad_169"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_184",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening ad copy line ('Ask a participating dealer to book a Kangoo E-Tech electric test drive.') and CTA button ('See Details' vs 'Learn More')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_169) achieved 156 qualifying outcomes at a cost per outcome of $4.71 and a confirmed secondary dealer no-show rate of 17.36% (meeting the <=18% limit), outperforming Arm A (ad_75), which yielded 72 outcomes at $10.20 per outcome with a 16.67% no-show rate.",
+        "decision_rule": "Select ad variant with the lowest cost per qualifying outcome among candidates meeting the <=18% dealer no-show rate limit.",
+        "estimated_cost_usd": 1468.68,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_184",
+        "detail": "Identifies client question, budget of $155, and success criteria."
+      },
+      {
+        "source_id": "campaign_17",
+        "detail": "Campaign brief specifying target audience in Greater London and success criteria."
+      },
+      {
+        "source_id": "scope_196",
+        "detail": "Eligible scope for Greater London Instagram feed with a $155 max spend."
+      },
+      {
+        "source_id": "ab-test_184",
+        "detail": "A/B test isolating the creative edit between control ad_75 and treatment ad_169."
+      },
+      {
+        "source_id": "delivery_629",
+        "detail": "Delivery metrics and outcome report for winning ad ad_169."
+      },
+      {
+        "source_id": "secondary-report_722",
+        "detail": "Confirmed dealer no-show rate of 17.36% for ad_169."
+      }
+    ],
+    "rationale": "We can claim that adding the specific dealer-action opening line and updating the CTA to 'See Details' significantly improved campaign performance, doubling attended eligible Kangoo E-Tech test drives and lowering cost per outcome to $4.71 while keeping the dealer no-show rate at 17.36% (within the 18% limit). This creative edit can be repeated across regional small fleet campaigns targeting van replacements on Instagram feeds. Entire budget ($155) is allocated to ad_169 within scope_196."
+  }
+}

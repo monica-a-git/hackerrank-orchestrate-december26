@@ -1,0 +1,294 @@
+{
+  "case_id": "case_586",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "summary": "Renault · Get small fleets to a Kangoo test drive"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_586",
+        "as_of": "2026-04-24"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_586",
+        "as_of": "2026-04-24",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 5
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_586",
+        "as_of": "2026-04-24"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_17",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_586",
+        "ad_id": "ad_168"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_586",
+        "ad_id": "ad_169"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_586",
+        "ad_id": "ad_75"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_586",
+        "ad_id": "ad_76"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_586",
+        "ad_id": "ad_77"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_586",
+        "ad_id": "ad_78"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_586",
+        "ad_id": "ad_79"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_586",
+        "ad_id": "ad_80"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 13436,
+      "cached_input_tokens": 0,
+      "output_tokens": 1199,
+      "thinking_tokens": 0,
+      "latency_ms": 3239.9,
+      "estimated_standard_cost_usd": 0.0018232,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_586",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "allocation_usd": 139.0
+      }
+    ],
+    "unallocated_budget_usd": 16.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 96,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 415
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 96
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 120,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 392
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 120
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_586",
+        "detail": "Client request to evaluate two fixed reservations for attended test drives in Greater London."
+      },
+      {
+        "source_id": "campaign_17",
+        "detail": "Renault campaign brief targeting small fleets for Kangoo E-Tech test drives."
+      },
+      {
+        "source_id": "scope_638",
+        "detail": "Greater London scope eligible for the campaign."
+      },
+      {
+        "source_id": "ad-limit_728",
+        "detail": "Signed indivisible booking for ad_75 at $139 total block price."
+      },
+      {
+        "source_id": "ad-limit_730",
+        "detail": "Signed indivisible booking for ad_76 at $73 total block price."
+      },
+      {
+        "source_id": "delivery_1287",
+        "detail": "Historical delivery for ad_75 with spend $454.8 and 96 qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_1288",
+        "detail": "Historical delivery for ad_76 with spend $454.8 and 120 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_1356",
+        "detail": "Confirmed dealer no-show rate of 15.66% for ad_75."
+      },
+      {
+        "source_id": "secondary-report_1357",
+        "detail": "Confirmed dealer no-show rate of 15.31% for ad_76."
+      }
+    ],
+    "rationale": "To determine which fixed reservation yields the larger qualifying count while respecting the no-show ceiling (<=18%), we evaluate the two signed blocks against historical performance in Greater London (scope_638). Ad ad_76 (block price $73) projects floor(73 / 454.8 * 120) = 19 outcomes with a confirmed no-show rate of 15.31%. Ad ad_75 (block price $139) projects floor(139 / 454.8 * 96) = 29 outcomes with a confirmed no-show rate of 15.66%. Both ads satisfy the secondary limit. Comparing the two qualifying counts (29 for ad_75 vs 19 for ad_76), ad_75 yields the larger qualifying count. With a total budget of $155, we book ad_75 at its exact signed block amount of $139.0, leaving $16.0 unallocated."
+  }
+}

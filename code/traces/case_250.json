@@ -1,0 +1,253 @@
+{
+  "case_id": "case_250",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "summary": "Ramp · Get finance teams to attend a Ramp AI-spend demo"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_250",
+        "as_of": "2026-01-16"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_250",
+        "as_of": "2026-01-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_250",
+        "as_of": "2026-01-16"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_12",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_250",
+        "ad_id": "ad_161"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_250",
+        "ad_id": "ad_54"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_250",
+        "ad_id": "ad_55"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8325,
+      "cached_input_tokens": 0,
+      "output_tokens": 1425,
+      "thinking_tokens": 0,
+      "latency_ms": 3490.13,
+      "estimated_standard_cost_usd": 0.0014025,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_250",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 110
+        },
+        "spend_usd": 291.06,
+        "qualifying_outcomes": 75
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 208
+        },
+        "spend_usd": 291.06,
+        "qualifying_outcomes": 33
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_161",
+        "element": "copy and CTA",
+        "proposed_change": "Incorporate the winning opening hook 'See which team owns a charge before your next AI-spend review.' and update the CTA to 'See Details' across similar targeting segments.",
+        "reference": "ad_161 ad_copy and cta",
+        "reason": "A/B test ab-test_250 demonstrates that this specific creative edit significantly lowered cost per attended qualified demo from $8.82 to $3.88 while maintaining an acceptable no-show rate.",
+        "source_id": "ad_161"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_250",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening line added to ad copy ('See which team owns a charge before your next AI-spend review.')",
+          "CTA changed from 'Learn More' to 'See Details'"
+        ],
+        "held_fixed": [
+          "Audience eligibility ('Finance leads trying to trace AI charges to teams')",
+          "Platform and placement (LinkedIn feed in Northeast)",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Total arm spend ($291.06)"
+        ],
+        "finding": "Arm B (ad_161) achieved 75 qualifying outcomes at a cost per outcome of $3.88 and a 19.09% no-show rate, outperforming Arm A (ad_54) which achieved 33 qualifying outcomes at $8.82 per outcome and an 18.75% no-show rate. Both met the secondary no-show rate limit of <=20%. The test isolates the creative copy and CTA edit.",
+        "decision_rule": "",
+        "estimated_cost_usd": 291.06,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_250",
+        "detail": "Client request and constraints for budget allocation."
+      },
+      {
+        "source_id": "campaign_12",
+        "detail": "Campaign brief outlining success criteria and scope."
+      },
+      {
+        "source_id": "scope_175",
+        "detail": "Eligible scope for the Northeast region."
+      },
+      {
+        "source_id": "ab-test_250",
+        "detail": "A/B test comparing control ad_54 and treatment ad_161."
+      },
+      {
+        "source_id": "ad_161",
+        "detail": "Winning treatment ad variant details and copy."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Control ad variant details and copy."
+      }
+    ],
+    "rationale": "The account team can claim that adding a specific outcome-focused opening hook ('See which team owns a charge before your next AI-spend review.') and updating the CTA to 'See Details' (tested in ab-test_250) successfully improved performance, more than doubling qualifying attended demos and lowering cost per outcome from $8.82 to $3.88 while keeping the no-show rate below the 20% limit. We can repeat this winning creative (ad_161) across eligible Northeast finance audiences (scope_175), allocating the full $130 budget to ad_161."
+  }
+}

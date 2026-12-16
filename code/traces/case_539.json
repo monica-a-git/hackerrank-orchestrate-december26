@@ -1,0 +1,271 @@
+{
+  "case_id": "case_539",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "summary": "IKEA · Get the free wall-anchoring kit"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_539",
+        "as_of": "2026-01-30"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_539",
+        "as_of": "2026-01-30",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_539",
+        "as_of": "2026-01-30"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_01",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_539",
+        "ad_id": "ad_01"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_539",
+        "ad_id": "ad_05"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_539",
+        "ad_id": "ad_143"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8233,
+      "cached_input_tokens": 0,
+      "output_tokens": 1566,
+      "thinking_tokens": 0,
+      "latency_ms": 4217.64,
+      "estimated_standard_cost_usd": 0.0014497,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 9933,
+      "cached_input_tokens": 0,
+      "output_tokens": 1468,
+      "thinking_tokens": 0,
+      "latency_ms": 3403.47,
+      "estimated_standard_cost_usd": 0.0015805,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value={'name': 'kit_eligibility... 78, 'denominator': 708}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_539",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_143",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 588
+        },
+        "spend_usd": 668.01,
+        "qualifying_outcomes": 84
+      },
+      {
+        "ad_variant_id": "ad_143",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 11.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 78,
+          "denominator": 708
+        },
+        "spend_usd": 668.01,
+        "qualifying_outcomes": 182
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_143",
+        "element": "copy",
+        "proposed_change": "Add the qualifying check opening line ('Check your dresser model before requesting the free anchoring kit.') to existing ad copy to set proper user expectations and improve conversion efficiency.",
+        "reference": "Check your dresser model before requesting the free anchoring kit.",
+        "reason": "A/B test ab-test_539 isolates this copy edit, proving it significantly lowered the cost per confirmed eligible kit request from $7.95 (ad_01) to $3.67 (ad_143) while maintaining a rejection rate of 11.02% (below the 12% limit).",
+        "source_id": "ad_143"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_539",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening copy line: 'Check your dresser model before requesting the free anchoring kit.'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_143) achieved 182 confirmed eligible kit requests at a cost per outcome of $3.67 with a rejection rate of 11.02% (passing the <=12% secondary limit), outperforming Arm A (ad_01) which yielded 84 outcomes at $7.95 with a 10.71% rejection rate. The single creative copy edit successfully halved the cost per outcome while keeping eligibility rejections within guardrails.",
+        "decision_rule": "Select the variant that achieves the lowest cost per confirmed eligible kit request while keeping kit_eligibility_rejection_rate <= 12%.",
+        "estimated_cost_usd": 1336.02,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_539",
+        "detail": "Client question and budget constraints for campaign_01."
+      },
+      {
+        "source_id": "ab-test_539",
+        "detail": "Controlled test proving the single creative copy edit effectiveness between ad_01 and ad_143."
+      },
+      {
+        "source_id": "delivery_523",
+        "detail": "Control delivery metrics for ad_01 showing $7.95 cost per outcome and 10.71% rejection rate."
+      },
+      {
+        "source_id": "delivery_524",
+        "detail": "Treatment delivery metrics for ad_143 showing $3.67 cost per outcome and 11.02% rejection rate."
+      },
+      {
+        "source_id": "ad_143",
+        "detail": "Winning creative variant incorporating the successful copy edit."
+      }
+    ],
+    "rationale": "The account team can claim that adding the specific qualifying check opening line ('Check your dresser model before requesting the free anchoring kit.') successfully improved verified eligible kit requests, lowering the cost per outcome from $7.95 to $3.67 while safely maintaining the eligibility rejection rate at 11.02% (below the 12% limit). This winning edit can be repeated across all identical or similar dresser safety campaigns and geo-market placements. Following the greedy allocation baseline, the full $120 budget for scope_127 is allocated to the top-performing ad variant ad_143."
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "case_id": "case_190",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "summary": "CHAGEE · Sell the new tiramisu teas"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_190",
+        "as_of": "2026-07-26"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_190",
+        "as_of": "2026-07-26",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 2
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_190",
+        "as_of": "2026-07-26"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_22",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_190",
+        "ad_id": "ad_101"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_190",
+        "ad_id": "ad_102"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_190",
+        "ad_id": "ad_105"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9458,
+      "cached_input_tokens": 0,
+      "output_tokens": 1425,
+      "thinking_tokens": 0,
+      "latency_ms": 3584.32,
+      "estimated_standard_cost_usd": 0.0015158,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_190",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 432
+        },
+        "spend_usd": 657.76,
+        "qualifying_outcomes": 120
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 230
+        },
+        "spend_usd": 657.76,
+        "qualifying_outcomes": 152
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "visuals and hook framing",
+        "proposed_change": "Incorporate a seasonal holiday color accent and festive product arrangement inspired by Gong cha Vietnam's Mint Series promotional framing while retaining the polaroid breakdown layout.",
+        "reference": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+        "reason": "Peer creative uses high-angle seasonal styling and vibrant holiday accessories that successfully drive high engagement, which can be tested against the current CHAGEE polaroid layout.",
+        "source_id": "ad_105"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_current_polaroid",
+          "arm_02_holiday_seasonal_styling"
+        ],
+        "varied": [
+          "visual holiday styling and seasonal accessory framing inspired by peer creative"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to holiday-styled creative if cost_per_outcome decreases by at least 5% and paid_pickup_cancellation_rate remains <= 8.0%.",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_190",
+        "detail": "Client question and constraints specifying budget of USD 135 and decision deadline."
+      },
+      {
+        "source_id": "campaign_22",
+        "detail": "Campaign brief outlining primary and secondary success criteria."
+      },
+      {
+        "source_id": "scope_1159",
+        "detail": "Eligible Facebook feed scope in Los Angeles with max spend limit of USD 135."
+      },
+      {
+        "source_id": "delivery_2071",
+        "detail": "Reference extract delivery showing unavailable metrics for scope_1158."
+      },
+      {
+        "source_id": "delivery_2068",
+        "detail": "Delivery metrics for ad_102 showing superior cost per outcome of USD 4.33."
+      },
+      {
+        "source_id": "delivery_2069",
+        "detail": "Delivery metrics for ad_101 showing cost per outcome of USD 5.48."
+      },
+      {
+        "source_id": "ad_105",
+        "detail": "Peer creative from Gong cha Vietnam inspiring the seasonal holiday styling recommendation."
+      }
+    ],
+    "rationale": "Gong cha Vietnam cannot be used to set a direct engagement target for CHAGEE due to differing offers, audience flights, and bundled discount structures, but its holiday visual framing can inspire a creative test. For fulfilled paid featured-drink orders, ad_102 in scope_1159 is the optimal client spend choice, capturing the full USD 135 budget with a confirmed cost per outcome of USD 4.33 and a cancellation rate of 4.35% (meeting the <= 8% limit). Delivery_2071 is referenced to confirm that scope_1158 remains ineligible and unavailable. A proposed creative test combining ad_102's polaroid layout with Gong cha's seasonal styling is formulated, though deferred as budget is fully allocated."
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "case_id": "case_525",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-21",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "summary": "Stripe · Get merchants to complete their first Payment Link checkout"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_525",
+        "as_of": "2026-10-21",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_525",
+        "as_of": "2026-10-21"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_23",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 11
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_525",
+        "ad_id": "ad_107"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_525",
+        "ad_id": "ad_108"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_525",
+        "ad_id": "ad_109"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_525",
+        "ad_id": "ad_110"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 12906,
+      "cached_input_tokens": 0,
+      "output_tokens": 1350,
+      "thinking_tokens": 0,
+      "latency_ms": 3932.53,
+      "estimated_standard_cost_usd": 0.0018306,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_525",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_601"
+        },
+        "allocation_usd": 70.0
+      }
+    ],
+    "unallocated_budget_usd": 70.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_601"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 564
+        },
+        "spend_usd": 230.56,
+        "qualifying_outcomes": null
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_601"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 380
+        },
+        "spend_usd": 273.8,
+        "qualifying_outcomes": 52
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_107",
+        "element": "visuals and pacing",
+        "proposed_change": "Remove the Australian Dollar currency reference (A$299.00) and ensure audio completes its sentence at 00:45 instead of cutting off.",
+        "reference": "00:06-00:13 and 00:44-00:45",
+        "reason": "Targeting US Eastern/Pacific merchants while showing non-US currency (A$) and suffering audio truncation likely contributed to the disappointing launch.",
+        "source_id": "ad_107"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm 1: Original ad_107 video",
+          "Arm 2: Revised ad_107 video (fixed currency and audio cutoff)"
+        ],
+        "varied": [
+          "Currency displayed in Stripe interface (removing A$299.00)",
+          "Spoken audio completion at outro"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to revised creative if primary cost_per_outcome is lower than ad_108 while maintaining live_mode_misrouting_rate <= 2%.",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 70.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_525",
+        "detail": "Client request specifies account notes regarding ad_107 and test mode checkouts."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Campaign brief for Stripe payment link checkouts."
+      },
+      {
+        "source_id": "scope_601",
+        "detail": "Eligible delivery scope for US Eastern merchants."
+      },
+      {
+        "source_id": "ad-limit_117",
+        "detail": "Active spend cap of USD 70.0 for ad_108."
+      },
+      {
+        "source_id": "delivery_1229",
+        "detail": "Pending outcome report for ad_107 with zero settled checkout outcomes currently."
+      },
+      {
+        "source_id": "delivery_1230",
+        "detail": "Confirmed delivery performance for ad_108 with 52 qualifying outcomes at USD 5.27 per outcome."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Creative inspection noting Australian currency display and cut-off audio."
+      }
+    ],
+    "rationale": "Ad_107 has a pending outcome status and a settled count of zero qualifying checkouts in its current cohort, triggering the account note condition to recommend a follow-up creative test. We commit USD 70.0 to the proven top-performing ad_108 (governed by its active spend cap), leaving USD 70.0 unallocated. A creative follow-up test for ad_107 is proposed to address currency and audio truncation issues found in its inspection, though it is currently deferred as its estimated cost exceeds the unallocated budget."
+  }
+}

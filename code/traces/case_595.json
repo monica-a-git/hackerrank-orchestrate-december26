@@ -1,0 +1,255 @@
+{
+  "case_id": "case_595",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "summary": "Amul · Bring people to a new Amul parlour"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_595",
+        "as_of": "2026-05-21"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_595",
+        "as_of": "2026-05-21",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_595",
+        "as_of": "2026-05-21"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_16",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_595",
+        "ad_id": "ad_71"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_595",
+        "ad_id": "ad_72"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_595",
+        "ad_id": "ad_73"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 7729,
+      "cached_input_tokens": 0,
+      "output_tokens": 1078,
+      "thinking_tokens": 0,
+      "latency_ms": 3507.12,
+      "estimated_standard_cost_usd": 0.0012041,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8865,
+      "cached_input_tokens": 2025,
+      "output_tokens": 1061,
+      "thinking_tokens": 0,
+      "latency_ms": 2809.84,
+      "estimated_standard_cost_usd": 0.00115903,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Proposed comparison fits_budget (False) inconsistent with available (0) vs cost (0)"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_595",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 156
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1356"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 150
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "copy and visual storefront branding",
+        "proposed_change": "Ensure the headline explicitly states 'Panchvati, Nashik' and the storefront imagery matches the specific Panchvati parlour facade to reduce location confusion.",
+        "reference": "ad_copy: 'In Panchvati, Nashik? Visit the Amul Scooping Parlour...'",
+        "reason": "Placement approval requires specific parlour wording and storefront creative; current ad mentions the city but could be more specific to the parlour name.",
+        "source_id": "ad_71"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Current)",
+          "Test (Panchvati-specific branding)"
+        ],
+        "varied": [
+          "Storefront imagery and parlour name prominence"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Platform",
+          "Offer",
+          "Spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the variant that achieves a lower invalid_campaign_code_rate (primary) while maintaining cost_per_outcome <= 5.2 USD.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad_71",
+        "detail": "Ad 71 is the eligible ad for the Nashik scope (scope_1355) that meets secondary metric limits."
+      },
+      {
+        "source_id": "campaign_16",
+        "detail": "Placement approval requires specific parlour wording and storefront creative."
+      }
+    ],
+    "rationale": "Ad 71 is fully compliant for the Nashik scope (scope_1355) and meets the secondary metric limit of 10%. The budget of USD 150 is allocated entirely to Ad 71, exhausting unallocated budget. Showing the correct Panchvati, Nashik parlour wording and storefront creative first reduces location errors and ensures compliance with campaign requirements."
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "case_id": "case_398",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-07",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "summary": "Cursor · Get developers to review their first Cursor agent change"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_398",
+        "as_of": "2026-10-07"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_398",
+        "as_of": "2026-10-07",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_398",
+        "as_of": "2026-10-07"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_29",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_398",
+        "ad_id": "ad_135"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_398",
+        "ad_id": "ad_136"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8388,
+      "cached_input_tokens": 2024,
+      "output_tokens": 931,
+      "thinking_tokens": 0,
+      "latency_ms": 2445.16,
+      "estimated_standard_cost_usd": 0.0010594,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9436,
+      "cached_input_tokens": 2026,
+      "output_tokens": 925,
+      "thinking_tokens": 0,
+      "latency_ms": 2288.71,
+      "estimated_standard_cost_usd": 0.00116165,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_398",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_900"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_900"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.72,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 504
+        },
+        "spend_usd": 446.95,
+        "qualifying_outcomes": 110
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_901"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 377
+        },
+        "spend_usd": 446.95,
+        "qualifying_outcomes": 80
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_398",
+        "detail": "Client request with USD 125 budget and decision deadline of 2026-10-10."
+      },
+      {
+        "source_id": "ad-limit_321",
+        "detail": "Updated operations approval permitting up to USD 125.0 spend on ad_135 in scope_900 as of 2026-10-06."
+      },
+      {
+        "source_id": "delivery_1696",
+        "detail": "Historical performance for ad_135 in scope_900 showing confirmed cost per outcome of USD 4.06 and meeting secondary limit."
+      },
+      {
+        "source_id": "delivery_1697",
+        "detail": "Historical performance for ad_136 in scope_901 showing confirmed cost per outcome of USD 5.59."
+      }
+    ],
+    "rationale": "We allocate the full USD 125 budget to ad_135 in scope_900 because it has an updated effective max spend limit of USD 125 as of 2026-10-06 and achieves a superior cost per outcome (USD 4.06) compared to ad_136 (USD 5.59). Both eligible ads meet the secondary test failure rate limit (<12%), but scope_900 fully absorbs the requested budget under its active operational capacity."
+  }
+}

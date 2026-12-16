@@ -1,0 +1,234 @@
+{
+  "case_id": "case_464",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "summary": "Target · Sell more Apple gifts"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_464",
+        "as_of": "2026-12-19"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_464",
+        "as_of": "2026-12-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 6,
+        "scope_ad_pairs": 6,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_464",
+        "as_of": "2026-12-19"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_02",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_464",
+        "ad_id": "ad_09"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_464",
+        "ad_id": "ad_10"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_464",
+        "ad_id": "ad_11"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 12007,
+      "cached_input_tokens": 0,
+      "output_tokens": 1082,
+      "thinking_tokens": 0,
+      "latency_ms": 3800.63,
+      "estimated_standard_cost_usd": 0.0016335,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_464",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_943"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_943"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 40,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 432
+        },
+        "spend_usd": 388.4,
+        "qualifying_outcomes": 40
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_943"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 92,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 360
+        },
+        "spend_usd": 388.4,
+        "qualifying_outcomes": 92
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_11",
+        "element": "copy",
+        "proposed_change": "Test a version of the AirPods Max 2 copy that explicitly highlights the '5% Target Circle Card' discount in the headline to match the high-performing visual depth hook.",
+        "reference": "Shop AirPods Max 2 and save 5% with Target Circle Card.",
+        "reason": "Ad 11 is significantly more efficient than Ad 09; testing copy-visual alignment could further improve outcome density.",
+        "source_id": "ad_11"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Current Copy)",
+          "Headline Discount Focus"
+        ],
+        "varied": [
+          "Headline copy emphasis"
+        ],
+        "held_fixed": [
+          "Visual asset",
+          "Audience",
+          "Placement",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to new copy if net fulfilled units per dollar increases by >5% while maintaining late_gift_fulfillment_rate <= 6%.",
+        "estimated_cost_usd": 125,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_1759",
+        "detail": "Ad 11 in scope 943 achieved 92 outcomes, significantly outperforming Ad 09's 40 outcomes in the same scope."
+      },
+      {
+        "source_id": "secondary-report_1828",
+        "detail": "Ad 11 maintains a 3.33% late fulfillment rate, well within the 6% limit."
+      }
+    ],
+    "rationale": "Ad 11 is the most efficient performer in the only eligible scope (scope_943), delivering 92 outcomes compared to Ad 09's 40. The breakdown by scope and ad confirms that scope_943 is the only eligible placement for the current campaign budget. The full remaining budget of $125 is allocated to Ad 11 to maximize net fulfilled units."
+  }
+}

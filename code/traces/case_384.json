@@ -1,0 +1,258 @@
+{
+  "case_id": "case_384",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-27",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "summary": "Nike · Sell the Air Monarch IV on and off the field"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_384",
+        "as_of": "2026-09-27"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_384",
+        "as_of": "2026-09-27",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_384",
+        "as_of": "2026-09-27"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_20",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_384",
+        "ad_id": "ad_92"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_384",
+        "ad_id": "ad_93"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_384",
+        "ad_id": "ad_95"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 9555,
+      "cached_input_tokens": 0,
+      "output_tokens": 1426,
+      "thinking_tokens": 0,
+      "latency_ms": 3846.41,
+      "estimated_standard_cost_usd": 0.0015259,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_384",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1271"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1271"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 480
+        },
+        "spend_usd": 1061.7,
+        "qualifying_outcomes": 225
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1271"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 748
+        },
+        "spend_usd": 1061.7,
+        "qualifying_outcomes": 165
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_92",
+        "element": "copy and promotional framing",
+        "proposed_change": "Introduce a clear limited-time promotional incentive or discount messaging inspired by peer holiday creative to test engagement lift.",
+        "reference": "Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.",
+        "reason": "Peer ad ad_95 successfully drove store engagement and traffic using upfront promotional value framing.",
+        "source_id": "ad_95"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_standard_hero",
+          "arm_02_promotional_incentive"
+        ],
+        "varied": [
+          "Ad copy framing (adding a discount incentive inspired by peer ad_95)"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Product",
+          "Base budget"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the promotional incentive creative if cost per retained Air Monarch IV order decreases while eligible return rate remains <= 10.0%.",
+        "estimated_cost_usd": 125.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_384",
+        "detail": "Client request and constraints for case_384."
+      },
+      {
+        "source_id": "campaign_20",
+        "detail": "Campaign 20 brief defining success criteria and budgets."
+      },
+      {
+        "source_id": "scope_1271",
+        "detail": "Eligible California mobile iOS scope for Nike Air Monarch IV."
+      },
+      {
+        "source_id": "delivery_2222",
+        "detail": "Ad 92 historical delivery data in scope_1271 showing confirmed primary and secondary metrics."
+      },
+      {
+        "source_id": "delivery_2223",
+        "detail": "Ad 93 historical delivery data in scope_1271."
+      },
+      {
+        "source_id": "delivery_2225",
+        "detail": "Reference peer delivery extract for New Balance ad_95."
+      },
+      {
+        "source_id": "ad_95",
+        "detail": "Peer New Balance ad showcasing promotional discount framing."
+      },
+      {
+        "source_id": "secondary-report_2251",
+        "detail": "Confirmed return rate for ad_92."
+      }
+    ],
+    "rationale": "New Balance cannot be used to set a direct quantitative engagement target for Nike because peer metrics (such as delivery_2225) measure store foot traffic and general interactions rather than Nike's specific e-commerce qualifying outcome (retained paid Air Monarch IV orders). For retained eligible Air Monarch IV orders, client spend makes sense exclusively on ad_92 within scope_1271 ($125.00 allocated), as ad_92 achieves a superior cost per outcome of $4.72 compared to ad_93's $6.43, with both meeting the <= 10% return rate limit. Delivery_2225 is referenced as the New Balance extract. Inspired by peer ad_95 ('Take up to 40% off select styles'), we propose a creative test adding promotional framing, though it is currently deferred as unallocated budget is $0.00."
+  }
+}

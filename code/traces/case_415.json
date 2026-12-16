@@ -1,0 +1,284 @@
+{
+  "case_id": "case_415",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "summary": "Red Bull · Get Red Bull into the festive shop"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_415",
+        "as_of": "2026-12-19"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_415",
+        "as_of": "2026-12-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_415",
+        "as_of": "2026-12-19"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_15",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_415",
+        "ad_id": "ad_166"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_415",
+        "ad_id": "ad_67"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_415",
+        "ad_id": "ad_68"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 9210,
+      "cached_input_tokens": 0,
+      "output_tokens": 1487,
+      "thinking_tokens": 0,
+      "latency_ms": 4026.23,
+      "estimated_standard_cost_usd": 0.0015158,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 10814,
+      "cached_input_tokens": 0,
+      "output_tokens": 1481,
+      "thinking_tokens": 0,
+      "latency_ms": 4299.72,
+      "estimated_standard_cost_usd": 0.0016738,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_415",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_185"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_185"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 636
+        },
+        "spend_usd": 584.94,
+        "qualifying_outcomes": 138
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_185"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 576
+        },
+        "spend_usd": 584.94,
+        "qualifying_outcomes": 84
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_166",
+        "element": "copy",
+        "proposed_change": "Retain the successful opening line added in Arm B ('Check participating retailers for the featured multipack before the holidays.') across Greater London campaigns.",
+        "reference": "Check participating retailers for the featured multipack before the holidays.",
+        "reason": "Arm B successfully lowered cost per fulfilled order from $6.96 to $4.24 while maintaining a stock-related cancellation rate of 6.60% (well below the 8.0% limit).",
+        "source_id": "ad_166"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_415",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy ('Check participating retailers for the featured multipack before the holidays.')"
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend"
+        ],
+        "finding": "Arm B (ad_166) achieved 138 qualifying outcomes at a confirmed cost per outcome of $4.24 and a stock-related cancellation rate of 6.60% (meeting the <=8.0% limit), outperforming Arm A (ad_67) which achieved 84 qualifying outcomes at $6.96 with a 7.29% cancellation rate. This isolates the positive impact of the creative copy update.",
+        "decision_rule": "Select ad variant with lowest cost per outcome meeting the <=8.0% stock-related cancellation rate limit.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_415",
+        "detail": "Client question and budget constraints for case_415."
+      },
+      {
+        "source_id": "campaign_15",
+        "detail": "Campaign brief for Red Bull festive multipack campaign."
+      },
+      {
+        "source_id": "scope_185",
+        "detail": "Eligible scope for Greater London with max spend of $145.0."
+      },
+      {
+        "source_id": "ab-test_415",
+        "detail": "A/B test comparing control ad_67 and treatment ad_166 in Greater London."
+      },
+      {
+        "source_id": "delivery_611",
+        "detail": "Delivery metrics and reports for control ad_67."
+      },
+      {
+        "source_id": "delivery_612",
+        "detail": "Delivery metrics and reports for treatment ad_166."
+      },
+      {
+        "source_id": "secondary-report_703",
+        "detail": "Stock-related cancellation rate for ad_67."
+      },
+      {
+        "source_id": "secondary-report_704",
+        "detail": "Stock-related cancellation rate for ad_166."
+      }
+    ],
+    "rationale": "Review of the A/B test report for fulfilled featured multipack orders in Greater London confirms that the team can successfully apply the proposed creative edit. Arm B (ad_166), featuring the updated opening copy line, outperformed the control (ad_67) with a lower cost per outcome ($4.24 vs $6.96) and a safe stock-related cancellation rate of 6.60% (below the 8.0% limit). The full remaining budget of $145.0 is allocated entirely to ad_166 within scope_185."
+  }
+}

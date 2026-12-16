@@ -1,0 +1,319 @@
+{
+  "case_id": "case_275",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "summary": "Renault · Get small fleets to a Kangoo test drive"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_275",
+        "as_of": "2026-04-26"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_275",
+        "as_of": "2026-04-26",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 5
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_275",
+        "as_of": "2026-04-26"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_17",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_275",
+        "ad_id": "ad_168"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_275",
+        "ad_id": "ad_169"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_275",
+        "ad_id": "ad_75"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_275",
+        "ad_id": "ad_76"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_275",
+        "ad_id": "ad_77"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_275",
+        "ad_id": "ad_78"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_275",
+        "ad_id": "ad_79"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_275",
+        "ad_id": "ad_80"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11780,
+      "cached_input_tokens": 2030,
+      "output_tokens": 1449,
+      "thinking_tokens": 0,
+      "latency_ms": 3893.29,
+      "estimated_standard_cost_usd": 0.00160535,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_275",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 33.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 18
+        },
+        "spend_usd": 120,
+        "qualifying_outcomes": 12
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 13.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 22
+        },
+        "spend_usd": 120,
+        "qualifying_outcomes": 19
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "image",
+        "proposed_change": "Incorporate a real-world urban delivery context showing a compact electric van operating in Greater London alongside practical fleet utility cues, such as visible cargo capacity or localized charging/grant highlights inspired by Ford Pro UK's approach.",
+        "reference": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "reason": "Ad_76 successfully meets the 18% dealer no-show limit (13.64%) while ad_75 fails (33.33%). Borrowing practical real-world work setting framing from peer ads like Ford Pro UK (ad_78) can further engage small fleet owner-operators.",
+        "source_id": "ad_76"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_studio_setting",
+          "arm_02_real_world_urban_workplace"
+        ],
+        "varied": [
+          "background setting and contextual working environment"
+        ],
+        "held_fixed": [
+          "audience",
+          "Greater London scope",
+          "CTA (Book Now)",
+          "incentive offer"
+        ],
+        "finding": null,
+        "decision_rule": "Switch budget entirely to the winning arm if primary cost_per_outcome decreases while maintaining dealer_no_show_rate <= 18%.",
+        "estimated_cost_usd": 25,
+        "available_for_test_usd": 25,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_275",
+        "detail": "Client request and budget parameters for Greater London."
+      },
+      {
+        "source_id": "campaign_17",
+        "detail": "Renault campaign objectives targeting small fleets for Kangoo E-Tech test drives."
+      },
+      {
+        "source_id": "scope_257",
+        "detail": "Greater London scope with max spend limit of USD 130."
+      },
+      {
+        "source_id": "delivery_720",
+        "detail": "Ad_76 performance in Greater London meeting secondary no-show limit (13.64%)."
+      },
+      {
+        "source_id": "delivery_719",
+        "detail": "Ad_75 performance failing secondary no-show limit (33.33%)."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Winning Renault still-image ad featuring street setting and Book Now CTA."
+      },
+      {
+        "source_id": "ad_78",
+        "detail": "Ford Pro UK peer ad featuring real-world twilight delivery scene and practical utility."
+      }
+    ],
+    "rationale": "For the new still-image ad brief, a small-fleet owner in Greater London should see a white Renault Kangoo E-Tech Electric van parked in a real-world urban delivery context (similar to ad_76 and inspired by Ford Pro UK's practical working environment in ad_78), paired with clear copy emphasizing workday utility and a 'Book Now' CTA. Reviewing existing ads shows ad_75 fails the dealer no-show limit at 33.33%, whereas ad_76 successfully meets the <=18% requirement with a 13.64% no-show rate and a superior cost per outcome of USD 6.32. Therefore, allocate the maximum allowable scope budget of USD 130 to ad_76 in scope_257, leaving USD 25 unallocated from the total USD 155 budget."
+  }
+}

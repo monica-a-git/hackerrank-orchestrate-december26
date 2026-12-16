@@ -1,0 +1,295 @@
+{
+  "case_id": "case_625",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "summary": "Renault · Get small fleets to a Kangoo test drive"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_625",
+        "as_of": "2026-04-24"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_625",
+        "as_of": "2026-04-24",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 5
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_625",
+        "as_of": "2026-04-24"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_17",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_625",
+        "ad_id": "ad_168"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_625",
+        "ad_id": "ad_169"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_625",
+        "ad_id": "ad_75"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_625",
+        "ad_id": "ad_76"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_625",
+        "ad_id": "ad_77"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_625",
+        "ad_id": "ad_78"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_625",
+        "ad_id": "ad_79"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_625",
+        "ad_id": "ad_80"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 13022,
+      "cached_input_tokens": 0,
+      "output_tokens": 1195,
+      "thinking_tokens": 0,
+      "latency_ms": 3365.51,
+      "estimated_standard_cost_usd": 0.0017802,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_625",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "allocation_usd": 128.0
+      }
+    ],
+    "unallocated_budget_usd": 27.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 250
+        },
+        "spend_usd": 376.3,
+        "qualifying_outcomes": 60
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 29,
+          "denominator": 203
+        },
+        "spend_usd": 376.3,
+        "qualifying_outcomes": 60
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "artwork and visual product depiction",
+        "proposed_change": "Update artwork to show the exact E-Tech Electric trim prominently in the image itself rather than relying on caption text alone, to comply with direct-booking sign-off rules.",
+        "reference": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "reason": "Active ad limit rules require direct-booking units using 'Book Now' or dealer-calendar placements to feature the exact electric trim visually in the artwork.",
+        "source_id": "ad_75"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_625",
+        "detail": "Client request to book the Renault dealer-calendar placement in Greater London with a USD 155 budget."
+      },
+      {
+        "source_id": "campaign_17",
+        "detail": "Campaign 17 brief targeting small fleet buyers for Renault Kangoo E-Tech test drives."
+      },
+      {
+        "source_id": "scope_1375",
+        "detail": "Greater London scope eligible for Google Display mobile placement."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Ad unit ad_76 features 'Book Now' and visually displays the E-Tech Electric trim."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Ad unit ad_75 uses 'Learn More' and lacks visual trim depiction in the studio artwork."
+      },
+      {
+        "source_id": "ad-limit_692",
+        "detail": "Active ad limit restricting ad_76 to a maximum spend of USD 128.0 due to direct-booking artwork sign-off rules."
+      },
+      {
+        "source_id": "ad-limit_695",
+        "detail": "Active ad limit requiring cross-check for ad_75 to display exact E-Tech Electric trim in artwork."
+      }
+    ],
+    "rationale": "Unit ad_76 can be reserved for the Greater London dealer-calendar placement because it satisfies the signed direct-booking conditions by featuring the exact E-Tech Electric trim in the artwork and using the appropriate 'Book Now' CTA. Ad unit ad_75 is ineligible for this direct-booking flight because its artwork does not explicitly show the electric trim. Future dealer-calendar artwork must explicitly feature the E-Tech Electric trim visually within the image. Budget is allocated to ad_76 up to its governing limit of USD 128.0, leaving USD 27.0 unallocated."
+  }
+}

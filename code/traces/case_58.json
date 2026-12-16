@@ -1,0 +1,269 @@
+{
+  "case_id": "case_58",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "summary": "LinkedIn · Get B2B marketers to launch their first LinkedIn ad"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_58",
+        "as_of": "2026-08-28"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_58",
+        "as_of": "2026-08-28",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_58",
+        "as_of": "2026-08-28"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_28",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_58",
+        "ad_id": "ad_131"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_58",
+        "ad_id": "ad_132"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_58",
+        "ad_id": "ad_184"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 9070,
+      "cached_input_tokens": 0,
+      "output_tokens": 1993,
+      "thinking_tokens": 1551,
+      "latency_ms": 81161.34,
+      "estimated_standard_cost_usd": 0.011581,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_58",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 315
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 55
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 570
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": null
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_58",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening sentence of ad copy (ad_184 adds 'Create a draft in the sandbox, then publish your first test campaign.' before the original first sentence)"
+        ],
+        "held_fixed": [
+          "Offer and CTA (Learn More)",
+          "Media (image) and original body copy",
+          "Market (Texas, scope_241), channel (linkedin_feed), and delivery dates (2026-05-25)",
+          "Spend ($615.90 per arm), mutually exclusive assignment roster, and matched audit window"
+        ],
+        "finding": "arm_01 (ad_131) spent $615.90 with 55 verified first sandbox campaigns published ($11.20 cost_per_outcome, confirmed) and an 8.89% first_sandbox_publish_failure_rate (28/315, <= 10% limit). arm_02 (ad_184, pooled across delivery_698 and delivery_699) spent $615.90 with an 8.77% failure rate (50/570, <= 10% limit), but verified_first_sandbox_campaign_published and cost_per_outcome remain pending because migration reconciliation settles on 2026-09-01 (after the 2026-08-31 decision deadline). Provisional sandbox_completion_dashboard_rows (25 + 85 = 110) are browser-session completions that may double-count previews or migrated drafts and do not count as verified publications. The test cleanly isolates the opening sentence.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_58",
+        "detail": "Budget is $120 USD, as_of 2026-08-28, decision_deadline 2026-08-31, objective cost_per_outcome with secondary limit <= 10%."
+      },
+      {
+        "source_id": "scope_241",
+        "detail": "Texas is eligible (eligible: 1) with max_spend_usd of $120."
+      },
+      {
+        "source_id": "ab-test_58",
+        "detail": "Assigned-arm comparison between arm_01 (ad_131) and arm_02 (ad_184) isolating the opening sentence."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Incumbent ad in scope_241 with confirmed $11.20 cost_per_outcome (55 outcomes on $615.90 spend)."
+      },
+      {
+        "source_id": "ad_184",
+        "detail": "Newer ad in scope_241 with pending primary outcomes."
+      },
+      {
+        "source_id": "outcome-report_1450",
+        "detail": "Confirmed 55 verified_first_sandbox_campaign_published outcomes for delivery_697 (ad_131)."
+      },
+      {
+        "source_id": "outcome-report_5213",
+        "detail": "Pending verified_first_sandbox_campaign_published for delivery_698 (ad_184); migration reconciliation settles_on 2026-09-01."
+      },
+      {
+        "source_id": "outcome-report_5215",
+        "detail": "Pending verified_first_sandbox_campaign_published for delivery_699 (ad_184); migration reconciliation settles_on 2026-09-01."
+      },
+      {
+        "source_id": "outcome-report_1452",
+        "detail": "Provisional sandbox_completion_dashboard_rows (25) for delivery_698; not verified publications."
+      },
+      {
+        "source_id": "outcome-report_1454",
+        "detail": "Provisional sandbox_completion_dashboard_rows (85) for delivery_699; not verified publications."
+      },
+      {
+        "source_id": "secondary-report_795",
+        "detail": "Confirmed 8.89% failure rate (28/315) for ad_131, meeting <= 10% limit."
+      },
+      {
+        "source_id": "secondary-report_796",
+        "detail": "Confirmed 8.45% failure rate (30/355) for delivery_698 (ad_184)."
+      },
+      {
+        "source_id": "secondary-report_797",
+        "detail": "Confirmed 9.30% failure rate (20/215) for delivery_699 (ad_184)."
+      }
+    ],
+    "rationale": "Texas (scope_241) should not finance the newer ad (ad_184) for the next enrollment and should instead allocate the full $120 budget to the confirmed incumbent (ad_131), which achieved a $11.20 cost_per_outcome (55 verified publications) and an 8.89% failure rate (28/315, <= 10%). In ab-test_58, ad_184's verified_first_sandbox_campaign_published count and cost_per_outcome are still pending migration reconciliation until 2026-09-01, which is after the 2026-08-31 decision deadline, and its 110 provisional dashboard rows cannot be used because they may double-count previews and migrated drafts. No creative revision is needed; wait for ad_184's outcome reports (outcome-report_5213 and outcome-report_5215) to settle on 2026-09-01 before reconsidering it."
+  }
+}

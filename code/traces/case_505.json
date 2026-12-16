@@ -1,0 +1,266 @@
+{
+  "case_id": "case_505",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "summary": "JBL · Sell Soundgear Clips for everyday plans"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_505",
+        "as_of": "2026-07-15"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_505",
+        "as_of": "2026-07-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_505",
+        "as_of": "2026-07-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_25",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_505",
+        "ad_id": "ad_117"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_505",
+        "ad_id": "ad_118"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_505",
+        "ad_id": "ad_119"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_505",
+        "ad_id": "ad_122"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 13802,
+      "cached_input_tokens": 0,
+      "output_tokens": 1294,
+      "thinking_tokens": 0,
+      "latency_ms": 3167.54,
+      "estimated_standard_cost_usd": 0.0018978,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_505",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_976"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 40.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 435
+        },
+        "spend_usd": 587.07,
+        "qualifying_outcomes": 162
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 255
+        },
+        "spend_usd": 587.07,
+        "qualifying_outcomes": 108
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_976"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 604
+        },
+        "spend_usd": 623.7,
+        "qualifying_outcomes": 81
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_505",
+        "detail": "Client request specifying USD 150 budget and retained Soundgear Clips order goal."
+      },
+      {
+        "source_id": "campaign_25",
+        "detail": "Campaign brief for JBL Soundgear Clips in California and Florida."
+      },
+      {
+        "source_id": "scope_975",
+        "detail": "California delivery scope with USD 75 max spend."
+      },
+      {
+        "source_id": "scope_976",
+        "detail": "Florida delivery scope with USD 35 max spend."
+      },
+      {
+        "source_id": "delivery_1801",
+        "detail": "Creative ad_117 delivered 162 qualifying outcomes at USD 3.62 CPO in scope_975."
+      },
+      {
+        "source_id": "delivery_1800",
+        "detail": "Creative ad_118 delivered 108 qualifying outcomes at USD 5.44 CPO in scope_975."
+      },
+      {
+        "source_id": "delivery_1802",
+        "detail": "Creative ad_118 delivered 81 qualifying outcomes at USD 7.70 CPO in scope_976."
+      }
+    ],
+    "rationale": "We should fund creative version ad_117 in California (scope_975) up to its USD 75 limit due to its superior cost per retained outcome ($3.62 vs $5.44 for ad_118), and ad_118 in Florida (scope_976) up to its USD 35 limit. Both creatives meet the return rate guardrail (<10%). The remaining USD 40 of the USD 150 budget is left unallocated due to strict market spending caps."
+  }
+}

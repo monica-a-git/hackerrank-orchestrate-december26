@@ -1,0 +1,281 @@
+{
+  "case_id": "case_639",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "summary": "Amul · Bring people to a new Amul parlour"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_639",
+        "as_of": "2026-05-22"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_639",
+        "as_of": "2026-05-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_639",
+        "as_of": "2026-05-22"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_16",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_639",
+        "ad_id": "ad_167"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_639",
+        "ad_id": "ad_188"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_639",
+        "ad_id": "ad_71"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_639",
+        "ad_id": "ad_72"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_639",
+        "ad_id": "ad_73"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_639",
+        "ad_id": "ad_74"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10681,
+      "cached_input_tokens": 0,
+      "output_tokens": 1250,
+      "thinking_tokens": 0,
+      "latency_ms": 3027.43,
+      "estimated_standard_cost_usd": 0.0015681,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_639",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 107
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 27
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 109
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 16
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_639",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Primary ad copy language from English (ad_71) to Marathi (ad_188)."
+        ],
+        "held_fixed": [
+          "Audience eligibility (Nashik cohort), platform and placement (Facebook feed), delivery dates, media asset, offer, destination, CTA label, and total arm spend."
+        ],
+        "finding": "Arm B (ad_188, Marathi copy) achieved 27 qualifying outcomes at a cost per outcome of $4.28 and an invalid campaign code rate of 8.41% (meeting the <=10% limit), outperforming Arm A (ad_71, English copy) which achieved 16 qualifying outcomes at $7.23 per outcome and 9.17% invalid code rate. The test successfully isolated language copy while keeping all other parameters constant.",
+        "decision_rule": "Select ad_188 for rollout due to superior cost per outcome while maintaining secondary limits.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_639",
+        "detail": "Client question and rollout constraints for the Panchvati, Nashik Amul parlour."
+      },
+      {
+        "source_id": "campaign_16",
+        "detail": "Campaign brief and success criteria for Amul parlour promotion."
+      },
+      {
+        "source_id": "scope_1455",
+        "detail": "Eligible scope in Nashik with Marathi preferred language and max spend of USD 150."
+      },
+      {
+        "source_id": "ab-test_639",
+        "detail": "Historical A/B test isolating primary ad copy language in Nashik."
+      },
+      {
+        "source_id": "ad_188",
+        "detail": "Winning Marathi ad variant meeting all creative and secondary guardrail requirements."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "English control ad variant with higher cost per outcome."
+      },
+      {
+        "source_id": "secondary-report_2484",
+        "detail": "Confirmed secondary metric report for ad_188."
+      }
+    ],
+    "rationale": "Ad_188 (Marathi copy) is authorized for a full rollout of USD 150 within scope_1455, as it outperformed the English control (ad_71) with a lower cost per outcome ($4.28 vs $7.23) while comfortably meeting the invalid campaign code rate limit (<10%). The historical A/B test (ab-test_639) isolated the language change under identical placement, budget, and storefront asset conditions. The asset complies with production rules by maintaining the locked storefront image."
+  }
+}

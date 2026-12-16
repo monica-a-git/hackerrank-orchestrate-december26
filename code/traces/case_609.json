@@ -1,0 +1,204 @@
+{
+  "case_id": "case_609",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "summary": "GitHub · Get more teams to complete a first GitHub Copilot app workflow"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_609",
+        "as_of": "2026-11-11"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_609",
+        "as_of": "2026-11-11",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_609",
+        "as_of": "2026-11-11"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_30",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_609",
+        "ad_id": "ad_139"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_609",
+        "ad_id": "ad_140"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 7744,
+      "cached_input_tokens": 0,
+      "output_tokens": 866,
+      "thinking_tokens": 0,
+      "latency_ms": 2535.36,
+      "estimated_standard_cost_usd": 0.0011208,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_609",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_646"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_646"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 95
+        },
+        "spend_usd": 106.09,
+        "qualifying_outcomes": null
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_646"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 112
+        },
+        "spend_usd": 106.09,
+        "qualifying_outcomes": 12
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_609",
+        "detail": "Client request to commit remaining budget with verified outcome and deadline requirements."
+      },
+      {
+        "source_id": "ad-limit_126",
+        "detail": "Active max spend limit of $65.00 for ad_140 in scope_646."
+      },
+      {
+        "source_id": "delivery_1298",
+        "detail": "ad_139 has pending qualifying outcomes (qualification review open until 2026-11-15)."
+      },
+      {
+        "source_id": "delivery_1299",
+        "detail": "ad_140 has 12 confirmed qualifying outcomes and meets secondary verification limit."
+      }
+    ],
+    "rationale": "We can allocate $65.00 of the remaining $130.00 today to ad_140, which has 12 confirmed qualifying outcomes ($8.84 cost per outcome) and a confirmed secondary failure rate of 9.82% satisfying the <12% limit. Ad_139 cannot be funded because its qualifying outcomes are currently pending review. The remaining $65.00 is left unallocated due to ad_140's active spend ceiling of $65.00."
+  }
+}

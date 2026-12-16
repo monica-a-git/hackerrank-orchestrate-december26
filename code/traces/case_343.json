@@ -1,0 +1,200 @@
+{
+  "case_id": "case_343",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "summary": "Amazon · Win the first Amazon Grocery basket"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_343",
+        "as_of": "2026-07-03"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_343",
+        "as_of": "2026-07-03",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_343",
+        "as_of": "2026-07-03"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_18",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_343",
+        "ad_id": "ad_81"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_343",
+        "ad_id": "ad_82"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 9428,
+      "cached_input_tokens": 0,
+      "output_tokens": 1042,
+      "thinking_tokens": 0,
+      "latency_ms": 2487.23,
+      "estimated_standard_cost_usd": 0.0013596,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_343",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_500"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_500"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 57.3,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 650
+        },
+        "spend_usd": 683.04,
+        "qualifying_outcomes": 176
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_500"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 89.4,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 664
+        },
+        "spend_usd": 683.04,
+        "qualifying_outcomes": 128
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_343",
+        "detail": "Amazon Grocery request instructions for Atlanta first-order placement alternatives."
+      },
+      {
+        "source_id": "ad-limit_755",
+        "detail": "Signed account finance terms for ad_81 with $6.10 contribution per qualifying order."
+      },
+      {
+        "source_id": "ad-limit_757",
+        "detail": "Signed account finance terms for ad_82 with $9.40 contribution per qualifying order."
+      },
+      {
+        "source_id": "secondary-report_1144",
+        "detail": "Substitution rate for ad_81 is confirmed at 8.00% (<="
+      },
+      {
+        "source_id": "secondary-report_1145",
+        "detail": "Substitution rate for ad_82 is confirmed at 7.23% (<="
+      }
+    ],
+    "rationale": "Both ad_81 and ad_82 pass the substitution rate secondary guardrail limit of 10.0%. For the full-budget $160 mutually exclusive reservations, projected outcomes are calculated by multiplying reservation price ($160) by historical outcomes per dollar and rounding down: ad_81 yields floor(160 * 0.257672) = 41 qualifying outcomes, and ad_82 yields floor(160 * 0.187398) = 29 qualifying outcomes. Subtracting the $0.80 per-order incentive from the signed contribution gives unit net contributions of $5.30 for ad_81 and $8.60 for ad_82. Multiplying by projected outcomes and subtracting the $160 spend yields a projected net value of $57.30 for ad_81 and $8.940 for ad_82 ($89.40). Because ad_82 offers the higher net value contribution ($89.40 vs $57.30), the entire $160 budget is allocated to ad_82."
+  }
+}

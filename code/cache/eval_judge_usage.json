@@ -1,0 +1,2031 @@
+[
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_01",
+      "case_02",
+      "case_12",
+      "case_33",
+      "case_637"
+    ],
+    "estimated_standard_cost_usd": 0.0022348,
+    "fallback_attempts": [],
+    "input_tokens": 20628,
+    "latency_ms": 2464.63,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 430,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_36",
+      "case_37",
+      "case_38",
+      "case_41",
+      "case_43"
+    ],
+    "estimated_standard_cost_usd": 0.0010556,
+    "fallback_attempts": [],
+    "input_tokens": 8892,
+    "latency_ms": 1753.45,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 416,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_44",
+      "case_46",
+      "case_47",
+      "case_48",
+      "case_49"
+    ],
+    "estimated_standard_cost_usd": 0.000922,
+    "fallback_attempts": [],
+    "input_tokens": 7448,
+    "latency_ms": 2140.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 443,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_50",
+      "case_52",
+      "case_54",
+      "case_55",
+      "case_57"
+    ],
+    "estimated_standard_cost_usd": 0.0013373,
+    "fallback_attempts": [],
+    "input_tokens": 11537,
+    "latency_ms": 1879.37,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 459,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_58",
+      "case_59",
+      "case_60",
+      "case_61",
+      "case_62"
+    ],
+    "estimated_standard_cost_usd": 0.0010792,
+    "fallback_attempts": [],
+    "input_tokens": 8968,
+    "latency_ms": 1643.88,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 456,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_63",
+      "case_64",
+      "case_65",
+      "case_67",
+      "case_68"
+    ],
+    "estimated_standard_cost_usd": 0.0007133,
+    "fallback_attempts": [],
+    "input_tokens": 5429,
+    "latency_ms": 1578.31,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 426,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_70",
+      "case_71",
+      "case_72",
+      "case_73",
+      "case_74"
+    ],
+    "estimated_standard_cost_usd": 0.0017031,
+    "fallback_attempts": [],
+    "input_tokens": 15171,
+    "latency_ms": 1816.56,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 465,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_75",
+      "case_76",
+      "case_77",
+      "case_78",
+      "case_80"
+    ],
+    "estimated_standard_cost_usd": 0.0016075,
+    "fallback_attempts": [],
+    "input_tokens": 14255,
+    "latency_ms": 1790.41,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 455,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_81",
+      "case_82",
+      "case_83",
+      "case_85",
+      "case_86"
+    ],
+    "estimated_standard_cost_usd": 0.0014028,
+    "fallback_attempts": [],
+    "input_tokens": 12196,
+    "latency_ms": 1831.45,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 458,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_87",
+      "case_88",
+      "case_89",
+      "case_90",
+      "case_91"
+    ],
+    "estimated_standard_cost_usd": 0.0009091,
+    "fallback_attempts": [],
+    "input_tokens": 7347,
+    "latency_ms": 1632.02,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 436,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_102",
+      "case_103",
+      "case_106",
+      "case_107",
+      "case_109"
+    ],
+    "estimated_standard_cost_usd": 0.0015276,
+    "fallback_attempts": [],
+    "input_tokens": 13524,
+    "latency_ms": 1738.69,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 438,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_93",
+      "case_94",
+      "case_99",
+      "case_100",
+      "case_101"
+    ],
+    "estimated_standard_cost_usd": 0.0010679,
+    "fallback_attempts": [],
+    "input_tokens": 8951,
+    "latency_ms": 1773.28,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 432,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_111",
+      "case_112",
+      "case_113",
+      "case_114",
+      "case_115"
+    ],
+    "estimated_standard_cost_usd": 0.0009267,
+    "fallback_attempts": [],
+    "input_tokens": 7463,
+    "latency_ms": 1640.12,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 451,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_116",
+      "case_117",
+      "case_118",
+      "case_119",
+      "case_121"
+    ],
+    "estimated_standard_cost_usd": 0.0007946,
+    "fallback_attempts": [],
+    "input_tokens": 6206,
+    "latency_ms": 1649.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 435,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_122",
+      "case_123",
+      "case_124",
+      "case_126",
+      "case_127"
+    ],
+    "estimated_standard_cost_usd": 0.0021955,
+    "fallback_attempts": [],
+    "input_tokens": 20087,
+    "latency_ms": 1977.63,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 467,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_128",
+      "case_129",
+      "case_131",
+      "case_132",
+      "case_133"
+    ],
+    "estimated_standard_cost_usd": 0.0009448,
+    "fallback_attempts": [],
+    "input_tokens": 7552,
+    "latency_ms": 2027.62,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 474,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_134",
+      "case_135",
+      "case_138",
+      "case_139",
+      "case_140"
+    ],
+    "estimated_standard_cost_usd": 0.0013523,
+    "fallback_attempts": [],
+    "input_tokens": 11823,
+    "latency_ms": 1659.63,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 425,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_141",
+      "case_142",
+      "case_143",
+      "case_145",
+      "case_147"
+    ],
+    "estimated_standard_cost_usd": 0.0008696,
+    "fallback_attempts": [
+      {
+        "action": "cooldown",
+        "api_key_index": 0,
+        "model": "gemini-3.5-flash-lite",
+        "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "status_code": 429
+      }
+    ],
+    "input_tokens": 6964,
+    "latency_ms": 1602.63,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 433,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_148",
+      "case_149",
+      "case_150",
+      "case_151",
+      "case_152"
+    ],
+    "estimated_standard_cost_usd": 0.0007239,
+    "fallback_attempts": [],
+    "input_tokens": 5287,
+    "latency_ms": 1801.42,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 488,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_153",
+      "case_155",
+      "case_156",
+      "case_157",
+      "case_158"
+    ],
+    "estimated_standard_cost_usd": 0.0007204,
+    "fallback_attempts": [],
+    "input_tokens": 5412,
+    "latency_ms": 1602.46,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 448,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_160",
+      "case_161",
+      "case_162",
+      "case_164",
+      "case_165"
+    ],
+    "estimated_standard_cost_usd": 0.001227,
+    "fallback_attempts": [],
+    "input_tokens": 10230,
+    "latency_ms": 2030.99,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 510,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_166",
+      "case_168",
+      "case_169",
+      "case_170",
+      "case_171"
+    ],
+    "estimated_standard_cost_usd": 0.0011378,
+    "fallback_attempts": [],
+    "input_tokens": 9570,
+    "latency_ms": 1650.18,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 452,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_178",
+      "case_179",
+      "case_180",
+      "case_182",
+      "case_183"
+    ],
+    "estimated_standard_cost_usd": 0.0008542,
+    "fallback_attempts": [],
+    "input_tokens": 6862,
+    "latency_ms": 1494.32,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 420,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_172",
+      "case_173",
+      "case_175",
+      "case_176",
+      "case_177"
+    ],
+    "estimated_standard_cost_usd": 0.0010267,
+    "fallback_attempts": [],
+    "input_tokens": 8475,
+    "latency_ms": 1633.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 448,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_184",
+      "case_188",
+      "case_189",
+      "case_190",
+      "case_191"
+    ],
+    "estimated_standard_cost_usd": 0.0013216,
+    "fallback_attempts": [],
+    "input_tokens": 11352,
+    "latency_ms": 1669.38,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 466,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_192",
+      "case_193",
+      "case_195",
+      "case_196",
+      "case_197"
+    ],
+    "estimated_standard_cost_usd": 0.0020327,
+    "fallback_attempts": [],
+    "input_tokens": 18511,
+    "latency_ms": 1918.34,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 454,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_198",
+      "case_199",
+      "case_200",
+      "case_201",
+      "case_202"
+    ],
+    "estimated_standard_cost_usd": 0.0010807,
+    "fallback_attempts": [],
+    "input_tokens": 9087,
+    "latency_ms": 1511.71,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 430,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_211",
+      "case_212",
+      "case_213",
+      "case_214",
+      "case_215"
+    ],
+    "estimated_standard_cost_usd": 0.0007484,
+    "fallback_attempts": [],
+    "input_tokens": 5864,
+    "latency_ms": 1493.76,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 405,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_205",
+      "case_207",
+      "case_208",
+      "case_209",
+      "case_210"
+    ],
+    "estimated_standard_cost_usd": 0.000884,
+    "fallback_attempts": [],
+    "input_tokens": 7100,
+    "latency_ms": 1551.98,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 435,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_222",
+      "case_224",
+      "case_225",
+      "case_226",
+      "case_227"
+    ],
+    "estimated_standard_cost_usd": 0.0009829,
+    "fallback_attempts": [],
+    "input_tokens": 8101,
+    "latency_ms": 1506.83,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 432,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_216",
+      "case_217",
+      "case_218",
+      "case_219",
+      "case_221"
+    ],
+    "estimated_standard_cost_usd": 0.0017127,
+    "fallback_attempts": [],
+    "input_tokens": 15231,
+    "latency_ms": 1797.72,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 474,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_228",
+      "case_229",
+      "case_231",
+      "case_232",
+      "case_233"
+    ],
+    "estimated_standard_cost_usd": 0.0014917,
+    "fallback_attempts": [],
+    "input_tokens": 13105,
+    "latency_ms": 2409.19,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 453,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_234",
+      "case_235",
+      "case_236",
+      "case_237",
+      "case_238"
+    ],
+    "estimated_standard_cost_usd": 0.0013616,
+    "fallback_attempts": [],
+    "input_tokens": 11848,
+    "latency_ms": 1828.86,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 442,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_240",
+      "case_241",
+      "case_242",
+      "case_243",
+      "case_244"
+    ],
+    "estimated_standard_cost_usd": 0.0010874,
+    "fallback_attempts": [],
+    "input_tokens": 9062,
+    "latency_ms": 1642.14,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 453,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_251",
+      "case_253",
+      "case_254",
+      "case_255",
+      "case_256"
+    ],
+    "estimated_standard_cost_usd": 0.0008963,
+    "fallback_attempts": [
+      {
+        "action": "cooldown",
+        "api_key_index": 1,
+        "model": "gemini-3.5-flash-lite",
+        "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "status_code": 429
+      }
+    ],
+    "input_tokens": 7203,
+    "latency_ms": 1604.18,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 440,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_257",
+      "case_258",
+      "case_260",
+      "case_261",
+      "case_263"
+    ],
+    "estimated_standard_cost_usd": 0.0008601,
+    "fallback_attempts": [],
+    "input_tokens": 6869,
+    "latency_ms": 1610.28,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 433,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_245",
+      "case_246",
+      "case_247",
+      "case_249",
+      "case_250"
+    ],
+    "estimated_standard_cost_usd": 0.0021032,
+    "fallback_attempts": [
+      {
+        "action": "cooldown",
+        "api_key_index": 1,
+        "model": "gemini-3.5-flash-lite",
+        "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "status_code": 429
+      }
+    ],
+    "input_tokens": 19260,
+    "latency_ms": 1983.74,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 443,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_264",
+      "case_265",
+      "case_266",
+      "case_267",
+      "case_268"
+    ],
+    "estimated_standard_cost_usd": 0.0012803,
+    "fallback_attempts": [],
+    "input_tokens": 10759,
+    "latency_ms": 2196.13,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 511,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_270",
+      "case_272",
+      "case_273",
+      "case_274",
+      "case_275"
+    ],
+    "estimated_standard_cost_usd": 0.0008932,
+    "fallback_attempts": [],
+    "input_tokens": 7224,
+    "latency_ms": 1620.33,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 427,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_285",
+      "case_287",
+      "case_288",
+      "case_289",
+      "case_290"
+    ],
+    "estimated_standard_cost_usd": 0.0007694,
+    "fallback_attempts": [],
+    "input_tokens": 5926,
+    "latency_ms": 1664.33,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 442,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_276",
+      "case_277",
+      "case_281",
+      "case_282",
+      "case_283"
+    ],
+    "estimated_standard_cost_usd": 0.0011327,
+    "fallback_attempts": [],
+    "input_tokens": 9427,
+    "latency_ms": 2191.65,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 475,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_291",
+      "case_293",
+      "case_294",
+      "case_295",
+      "case_296"
+    ],
+    "estimated_standard_cost_usd": 0.0013088,
+    "fallback_attempts": [
+      {
+        "action": "cooldown",
+        "api_key_index": 0,
+        "model": "gemini-3.5-flash-lite",
+        "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "status_code": 429
+      }
+    ],
+    "input_tokens": 11296,
+    "latency_ms": 1921.68,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 448,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_297",
+      "case_298",
+      "case_299",
+      "case_300",
+      "case_302"
+    ],
+    "estimated_standard_cost_usd": 0.0012795,
+    "fallback_attempts": [],
+    "input_tokens": 11171,
+    "latency_ms": 1553.94,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 406,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_303",
+      "case_304",
+      "case_305",
+      "case_306",
+      "case_307"
+    ],
+    "estimated_standard_cost_usd": 0.0011167,
+    "fallback_attempts": [
+      {
+        "action": "cooldown",
+        "api_key_index": 1,
+        "model": "gemini-3.5-flash-lite",
+        "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "status_code": 429
+      }
+    ],
+    "input_tokens": 9363,
+    "latency_ms": 2018.94,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 451,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_308",
+      "case_309",
+      "case_311",
+      "case_312",
+      "case_313"
+    ],
+    "estimated_standard_cost_usd": 0.000777,
+    "fallback_attempts": [
+      {
+        "action": "cooldown",
+        "api_key_index": 1,
+        "model": "gemini-3.5-flash-lite",
+        "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "status_code": 429
+      }
+    ],
+    "input_tokens": 5942,
+    "latency_ms": 2239.82,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 457,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_314",
+      "case_315",
+      "case_316",
+      "case_317",
+      "case_318"
+    ],
+    "estimated_standard_cost_usd": 0.001229,
+    "fallback_attempts": [],
+    "input_tokens": 10414,
+    "latency_ms": 1861.75,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 469,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_319",
+      "case_320",
+      "case_322",
+      "case_323",
+      "case_325"
+    ],
+    "estimated_standard_cost_usd": 0.0010969,
+    "fallback_attempts": [],
+    "input_tokens": 9137,
+    "latency_ms": 1645.97,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 458,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_331",
+      "case_332",
+      "case_333",
+      "case_334",
+      "case_335"
+    ],
+    "estimated_standard_cost_usd": 0.0008051,
+    "fallback_attempts": [],
+    "input_tokens": 6271,
+    "latency_ms": 1573.13,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 445,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_326",
+      "case_327",
+      "case_328",
+      "case_329",
+      "case_330"
+    ],
+    "estimated_standard_cost_usd": 0.0010392,
+    "fallback_attempts": [],
+    "input_tokens": 8624,
+    "latency_ms": 1712.77,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 442,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_343",
+      "case_346",
+      "case_347",
+      "case_348",
+      "case_349"
+    ],
+    "estimated_standard_cost_usd": 0.0008698,
+    "fallback_attempts": [],
+    "input_tokens": 6926,
+    "latency_ms": 1648.88,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 443,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_336",
+      "case_337",
+      "case_339",
+      "case_340",
+      "case_342"
+    ],
+    "estimated_standard_cost_usd": 0.0009497,
+    "fallback_attempts": [],
+    "input_tokens": 7733,
+    "latency_ms": 1784.08,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 441,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_350",
+      "case_351",
+      "case_352",
+      "case_353",
+      "case_354"
+    ],
+    "estimated_standard_cost_usd": 0.0008719,
+    "fallback_attempts": [],
+    "input_tokens": 7019,
+    "latency_ms": 1511.97,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 425,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_362",
+      "case_364",
+      "case_365",
+      "case_366",
+      "case_367"
+    ],
+    "estimated_standard_cost_usd": 0.0007785,
+    "fallback_attempts": [],
+    "input_tokens": 6021,
+    "latency_ms": 1682.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 441,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_355",
+      "case_358",
+      "case_359",
+      "case_360",
+      "case_361"
+    ],
+    "estimated_standard_cost_usd": 0.0017181,
+    "fallback_attempts": [],
+    "input_tokens": 15413,
+    "latency_ms": 1752.14,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 442,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_370",
+      "case_371",
+      "case_372",
+      "case_374",
+      "case_375"
+    ],
+    "estimated_standard_cost_usd": 0.0011132,
+    "fallback_attempts": [
+      {
+        "action": "cooldown",
+        "api_key_index": 2,
+        "model": "gemini-3.5-flash-lite",
+        "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "status_code": 429
+      }
+    ],
+    "input_tokens": 9316,
+    "latency_ms": 2267.61,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 454,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_376",
+      "case_377",
+      "case_378",
+      "case_379",
+      "case_380"
+    ],
+    "estimated_standard_cost_usd": 0.002698,
+    "fallback_attempts": [
+      {
+        "action": "cooldown",
+        "api_key_index": 2,
+        "model": "gemini-3.5-flash-lite",
+        "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "status_code": 429
+      }
+    ],
+    "input_tokens": 25120,
+    "latency_ms": 2917.4,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 465,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_382",
+      "case_383",
+      "case_384",
+      "case_385",
+      "case_386"
+    ],
+    "estimated_standard_cost_usd": 0.0017612,
+    "fallback_attempts": [],
+    "input_tokens": 15824,
+    "latency_ms": 1637.69,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 447,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_387",
+      "case_388",
+      "case_389",
+      "case_390",
+      "case_391"
+    ],
+    "estimated_standard_cost_usd": 0.0013366,
+    "fallback_attempts": [],
+    "input_tokens": 11686,
+    "latency_ms": 1841.85,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 420,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_392",
+      "case_393",
+      "case_394",
+      "case_395",
+      "case_396"
+    ],
+    "estimated_standard_cost_usd": 0.0014091,
+    "fallback_attempts": [],
+    "input_tokens": 12291,
+    "latency_ms": 2478.16,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 450,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_397",
+      "case_398",
+      "case_399",
+      "case_400",
+      "case_401"
+    ],
+    "estimated_standard_cost_usd": 0.0013516,
+    "fallback_attempts": [],
+    "input_tokens": 11736,
+    "latency_ms": 1982.38,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 445,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_402",
+      "case_404",
+      "case_406",
+      "case_407",
+      "case_408"
+    ],
+    "estimated_standard_cost_usd": 0.0012263,
+    "fallback_attempts": [],
+    "input_tokens": 10507,
+    "latency_ms": 2005.26,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 439,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_409",
+      "case_411",
+      "case_412",
+      "case_413",
+      "case_414"
+    ],
+    "estimated_standard_cost_usd": 0.001644,
+    "fallback_attempts": [],
+    "input_tokens": 14640,
+    "latency_ms": 1717.32,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 450,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_415",
+      "case_416",
+      "case_417",
+      "case_418",
+      "case_419"
+    ],
+    "estimated_standard_cost_usd": 0.0009993,
+    "fallback_attempts": [],
+    "input_tokens": 8245,
+    "latency_ms": 2330.09,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 437,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_421",
+      "case_422",
+      "case_423",
+      "case_424",
+      "case_425"
+    ],
+    "estimated_standard_cost_usd": 0.0007033,
+    "fallback_attempts": [],
+    "input_tokens": 5265,
+    "latency_ms": 2351.43,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 442,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_432",
+      "case_433",
+      "case_434",
+      "case_435",
+      "case_436"
+    ],
+    "estimated_standard_cost_usd": 0.0012847,
+    "fallback_attempts": [],
+    "input_tokens": 11011,
+    "latency_ms": 3197.62,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 459,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_426",
+      "case_427",
+      "case_429",
+      "case_430",
+      "case_431"
+    ],
+    "estimated_standard_cost_usd": 0.0020982,
+    "fallback_attempts": [],
+    "input_tokens": 19230,
+    "latency_ms": 2315.61,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 438,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_437",
+      "case_438",
+      "case_440",
+      "case_441",
+      "case_442"
+    ],
+    "estimated_standard_cost_usd": 0.0014163,
+    "fallback_attempts": [],
+    "input_tokens": 12383,
+    "latency_ms": 2091.62,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 445,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_443",
+      "case_444",
+      "case_446",
+      "case_447",
+      "case_448"
+    ],
+    "estimated_standard_cost_usd": 0.0008052,
+    "fallback_attempts": [],
+    "input_tokens": 6264,
+    "latency_ms": 2074.19,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 447,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_449",
+      "case_450",
+      "case_451",
+      "case_452",
+      "case_453"
+    ],
+    "estimated_standard_cost_usd": 0.0010246,
+    "fallback_attempts": [],
+    "input_tokens": 8502,
+    "latency_ms": 2307.53,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 436,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_454",
+      "case_455",
+      "case_456",
+      "case_457",
+      "case_458"
+    ],
+    "estimated_standard_cost_usd": 0.0017926,
+    "fallback_attempts": [],
+    "input_tokens": 16158,
+    "latency_ms": 2135.7,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 442,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_459",
+      "case_460",
+      "case_461",
+      "case_462",
+      "case_463"
+    ],
+    "estimated_standard_cost_usd": 0.0008687,
+    "fallback_attempts": [
+      {
+        "action": "cooldown",
+        "api_key_index": 0,
+        "model": "gemini-3.1-flash-lite",
+        "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "status_code": 429
+      }
+    ],
+    "input_tokens": 6875,
+    "latency_ms": 1992.62,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 453,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_464",
+      "case_465",
+      "case_466",
+      "case_467",
+      "case_468"
+    ],
+    "estimated_standard_cost_usd": 0.0007946,
+    "fallback_attempts": [],
+    "input_tokens": 6238,
+    "latency_ms": 1910.07,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 427,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_469",
+      "case_470",
+      "case_471",
+      "case_472",
+      "case_473"
+    ],
+    "estimated_standard_cost_usd": 0.0009775,
+    "fallback_attempts": [],
+    "input_tokens": 7999,
+    "latency_ms": 4698.3,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 444,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_474",
+      "case_477",
+      "case_479",
+      "case_480",
+      "case_481"
+    ],
+    "estimated_standard_cost_usd": 0.0017544,
+    "fallback_attempts": [],
+    "input_tokens": 15768,
+    "latency_ms": 3127.55,
+    "model_used": "gemini-3.1-flash-lite",
+    "output_tokens": 444,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_482",
+      "case_483",
+      "case_484",
+      "case_485",
+      "case_486"
+    ],
+    "estimated_standard_cost_usd": 0.0008797,
+    "fallback_attempts": [],
+    "input_tokens": 6941,
+    "latency_ms": 2086.59,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 464,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_487",
+      "case_488",
+      "case_490",
+      "case_491",
+      "case_492"
+    ],
+    "estimated_standard_cost_usd": 0.0007618,
+    "fallback_attempts": [],
+    "input_tokens": 5850,
+    "latency_ms": 1636.36,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 442,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_500",
+      "case_501",
+      "case_502",
+      "case_503",
+      "case_505"
+    ],
+    "estimated_standard_cost_usd": 0.0013464,
+    "fallback_attempts": [],
+    "input_tokens": 11600,
+    "latency_ms": 1791.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 466,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_494",
+      "case_495",
+      "case_497",
+      "case_498",
+      "case_499"
+    ],
+    "estimated_standard_cost_usd": 0.0009772,
+    "fallback_attempts": [],
+    "input_tokens": 7888,
+    "latency_ms": 1894.57,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 471,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_507",
+      "case_510",
+      "case_512",
+      "case_513",
+      "case_514"
+    ],
+    "estimated_standard_cost_usd": 0.0007671,
+    "fallback_attempts": [],
+    "input_tokens": 5811,
+    "latency_ms": 1678.51,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 465,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_520",
+      "case_521",
+      "case_522",
+      "case_523",
+      "case_525"
+    ],
+    "estimated_standard_cost_usd": 0.0013105,
+    "fallback_attempts": [],
+    "input_tokens": 11465,
+    "latency_ms": 1660.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 410,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_515",
+      "case_516",
+      "case_517",
+      "case_518",
+      "case_519"
+    ],
+    "estimated_standard_cost_usd": 0.00078,
+    "fallback_attempts": [],
+    "input_tokens": 5896,
+    "latency_ms": 1695.19,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 476,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_526",
+      "case_528",
+      "case_529",
+      "case_531",
+      "case_532"
+    ],
+    "estimated_standard_cost_usd": 0.0012188,
+    "fallback_attempts": [],
+    "input_tokens": 10444,
+    "latency_ms": 1760.02,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 436,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_533",
+      "case_534",
+      "case_535",
+      "case_536",
+      "case_537"
+    ],
+    "estimated_standard_cost_usd": 0.00193,
+    "fallback_attempts": [],
+    "input_tokens": 17532,
+    "latency_ms": 1888.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 442,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_538",
+      "case_539",
+      "case_541",
+      "case_542",
+      "case_543"
+    ],
+    "estimated_standard_cost_usd": 0.0014416,
+    "fallback_attempts": [],
+    "input_tokens": 12568,
+    "latency_ms": 1779.36,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 462,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_550",
+      "case_551",
+      "case_552",
+      "case_553",
+      "case_554"
+    ],
+    "estimated_standard_cost_usd": 0.0010268,
+    "fallback_attempts": [],
+    "input_tokens": 8460,
+    "latency_ms": 1521.07,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 452,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_544",
+      "case_545",
+      "case_546",
+      "case_547",
+      "case_548"
+    ],
+    "estimated_standard_cost_usd": 0.0009087,
+    "fallback_attempts": [],
+    "input_tokens": 7451,
+    "latency_ms": 1936.25,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 409,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_555",
+      "case_556",
+      "case_557",
+      "case_559",
+      "case_561"
+    ],
+    "estimated_standard_cost_usd": 0.0010941,
+    "fallback_attempts": [],
+    "input_tokens": 9253,
+    "latency_ms": 1674.49,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 422,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_570",
+      "case_571",
+      "case_572",
+      "case_573",
+      "case_574"
+    ],
+    "estimated_standard_cost_usd": 0.0009763,
+    "fallback_attempts": [],
+    "input_tokens": 7975,
+    "latency_ms": 1620.77,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 447,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_562",
+      "case_565",
+      "case_567",
+      "case_568",
+      "case_569"
+    ],
+    "estimated_standard_cost_usd": 0.0008536,
+    "fallback_attempts": [],
+    "input_tokens": 6708,
+    "latency_ms": 1859.19,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 457,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_575",
+      "case_576",
+      "case_577",
+      "case_578",
+      "case_579"
+    ],
+    "estimated_standard_cost_usd": 0.0011775,
+    "fallback_attempts": [],
+    "input_tokens": 9919,
+    "latency_ms": 1731.07,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 464,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_586",
+      "case_587",
+      "case_588",
+      "case_589",
+      "case_590"
+    ],
+    "estimated_standard_cost_usd": 0.0009816,
+    "fallback_attempts": [],
+    "input_tokens": 8044,
+    "latency_ms": 1608.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 443,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_580",
+      "case_581",
+      "case_582",
+      "case_584",
+      "case_585"
+    ],
+    "estimated_standard_cost_usd": 0.0010416,
+    "fallback_attempts": [],
+    "input_tokens": 8648,
+    "latency_ms": 1653.24,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 442,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_597",
+      "case_598",
+      "case_599",
+      "case_600",
+      "case_601"
+    ],
+    "estimated_standard_cost_usd": 0.0008219,
+    "fallback_attempts": [],
+    "input_tokens": 6475,
+    "latency_ms": 1646.78,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 436,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_591",
+      "case_592",
+      "case_593",
+      "case_595",
+      "case_596"
+    ],
+    "estimated_standard_cost_usd": 0.0014098,
+    "fallback_attempts": [],
+    "input_tokens": 12270,
+    "latency_ms": 1808.94,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 457,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_602",
+      "case_603",
+      "case_604",
+      "case_605",
+      "case_606"
+    ],
+    "estimated_standard_cost_usd": 0.000774,
+    "fallback_attempts": [
+      {
+        "action": "cooldown",
+        "api_key_index": 0,
+        "model": "gemini-3.5-flash-lite",
+        "reason": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "status_code": 503
+      }
+    ],
+    "input_tokens": 6004,
+    "latency_ms": 1720.33,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 434,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_607",
+      "case_608",
+      "case_609",
+      "case_610",
+      "case_611"
+    ],
+    "estimated_standard_cost_usd": 0.0008673,
+    "fallback_attempts": [],
+    "input_tokens": 6745,
+    "latency_ms": 1846.08,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 482,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_612",
+      "case_613",
+      "case_614",
+      "case_617",
+      "case_618"
+    ],
+    "estimated_standard_cost_usd": 0.0018415,
+    "fallback_attempts": [],
+    "input_tokens": 16615,
+    "latency_ms": 1744.05,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 450,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_619",
+      "case_620",
+      "case_621",
+      "case_622",
+      "case_624"
+    ],
+    "estimated_standard_cost_usd": 0.0009005,
+    "fallback_attempts": [],
+    "input_tokens": 7305,
+    "latency_ms": 1671.42,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 425,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_625",
+      "case_626",
+      "case_627",
+      "case_628",
+      "case_629"
+    ],
+    "estimated_standard_cost_usd": 0.0016088,
+    "fallback_attempts": [],
+    "input_tokens": 14252,
+    "latency_ms": 1739.09,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 459,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_631",
+      "case_632",
+      "case_634",
+      "case_635",
+      "case_638"
+    ],
+    "estimated_standard_cost_usd": 0.0010971,
+    "fallback_attempts": [
+      {
+        "action": "cooldown",
+        "api_key_index": 0,
+        "model": "gemini-3.5-flash-lite",
+        "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+        "status_code": 429
+      }
+    ],
+    "input_tokens": 9123,
+    "latency_ms": 1839.91,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 462,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_639",
+      "case_640",
+      "case_641",
+      "case_642",
+      "case_643"
+    ],
+    "estimated_standard_cost_usd": 0.0031463,
+    "fallback_attempts": [],
+    "input_tokens": 29531,
+    "latency_ms": 2165.19,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 483,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_100",
+      "case_122",
+      "case_133",
+      "case_149",
+      "case_183"
+    ],
+    "estimated_standard_cost_usd": 0.0012567,
+    "fallback_attempts": [],
+    "input_tokens": 10711,
+    "latency_ms": 1880.22,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 464,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_189",
+      "case_197",
+      "case_211",
+      "case_237",
+      "case_257"
+    ],
+    "estimated_standard_cost_usd": 0.0016874,
+    "fallback_attempts": [],
+    "input_tokens": 15206,
+    "latency_ms": 1906.97,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 417,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_258",
+      "case_265",
+      "case_266",
+      "case_293",
+      "case_308"
+    ],
+    "estimated_standard_cost_usd": 0.0015467,
+    "fallback_attempts": [],
+    "input_tokens": 13739,
+    "latency_ms": 1732.58,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 432,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_315",
+      "case_319",
+      "case_342",
+      "case_377",
+      "case_382"
+    ],
+    "estimated_standard_cost_usd": 0.0020507,
+    "fallback_attempts": [],
+    "input_tokens": 18727,
+    "latency_ms": 1935.74,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 445,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_390",
+      "case_396",
+      "case_427",
+      "case_435",
+      "case_442"
+    ],
+    "estimated_standard_cost_usd": 0.0020784,
+    "fallback_attempts": [],
+    "input_tokens": 19088,
+    "latency_ms": 2157.16,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 424,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_444",
+      "case_461",
+      "case_463",
+      "case_467",
+      "case_502"
+    ],
+    "estimated_standard_cost_usd": 0.0009018,
+    "fallback_attempts": [],
+    "input_tokens": 7298,
+    "latency_ms": 1595.76,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 430,
+    "thinking_tokens": 0
+  },
+  {
+    "actual_cost_usd": 0.0,
+    "cached_input_tokens": 0,
+    "case_ids": [
+      "case_513",
+      "case_586"
+    ],
+    "estimated_standard_cost_usd": 0.000651,
+    "fallback_attempts": [],
+    "input_tokens": 5674,
+    "latency_ms": 1135.88,
+    "model_used": "gemini-3.5-flash-lite",
+    "output_tokens": 209,
+    "thinking_tokens": 0
+  }
+]

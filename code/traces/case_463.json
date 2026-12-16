@@ -1,0 +1,265 @@
+{
+  "case_id": "case_463",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "summary": "Nike · Sell the Air Monarch IV on and off the field"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_463",
+        "as_of": "2026-09-24"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_463",
+        "as_of": "2026-09-24",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_463",
+        "as_of": "2026-09-24"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_20",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_463",
+        "ad_id": "ad_92"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_463",
+        "ad_id": "ad_93"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_463",
+        "ad_id": "ad_95"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10376,
+      "cached_input_tokens": 0,
+      "output_tokens": 1322,
+      "thinking_tokens": 0,
+      "latency_ms": 4057.01,
+      "estimated_standard_cost_usd": 0.0015664,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_463",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_941"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 240
+        },
+        "spend_usd": 662.3,
+        "qualifying_outcomes": 200
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 440
+        },
+        "spend_usd": 662.3,
+        "qualifying_outcomes": 140
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_941"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 189
+        },
+        "spend_usd": 703.7,
+        "qualifying_outcomes": 110
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_93",
+        "element": "copy",
+        "proposed_change": "Test a copy variation that emphasizes the 'on and off the field' versatility found in ad_92 to improve the cost per outcome for ad_93.",
+        "reference": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+        "reason": "ad_93 has a higher cost per outcome ($4.73 vs $3.31) compared to ad_92 in the same scope.",
+        "source_id": "ad_93"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_93_original",
+          "ad_93_versatility_copy"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "visual_asset",
+          "audience",
+          "placement"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the new copy if cost_per_outcome decreases and return rate remains <= 10%.",
+        "estimated_cost_usd": 28,
+        "available_for_test_usd": 28,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_1753",
+        "detail": "ad_92 shows superior cost efficiency ($3.31) in scope_940."
+      },
+      {
+        "source_id": "delivery_1755",
+        "detail": "ad_93 is the only eligible ad for scope_941."
+      }
+    ],
+    "rationale": "Ad_92 is the most efficient creative in scope_940 and is funded to its cap. Ad_93 is the only eligible creative for scope_941 and is funded to its cap. The remaining budget is reserved for a proposed copy test on ad_93 to improve its performance relative to ad_92."
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "case_id": "case_465",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-04",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "summary": "Apple · Get more shoppers to price a phone trade-in"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_465",
+        "as_of": "2026-11-04"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_465",
+        "as_of": "2026-11-04",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_465",
+        "as_of": "2026-11-04"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_08",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_465",
+        "ad_id": "ad_154"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_465",
+        "ad_id": "ad_37"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_465",
+        "ad_id": "ad_38"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8723,
+      "cached_input_tokens": 0,
+      "output_tokens": 1372,
+      "thinking_tokens": 0,
+      "latency_ms": 4545.12,
+      "estimated_standard_cost_usd": 0.0014211,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_465",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1431"
+        },
+        "allocation_usd": 57
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1432"
+        },
+        "allocation_usd": 88
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_154",
+        "scope": {
+          "scope_id": "scope_1431"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 13.4,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false,
+          "numerator": 117,
+          "denominator": 873
+        },
+        "spend_usd": 1336.8,
+        "qualifying_outcomes": 270
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1431"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 640
+        },
+        "spend_usd": 1336.8,
+        "qualifying_outcomes": 190
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1432"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 1288
+        },
+        "spend_usd": 1336.8,
+        "qualifying_outcomes": 120
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_154",
+        "element": "copy",
+        "proposed_change": "Add explicit model verification step in ad copy to filter low-quality starts.",
+        "reference": "Check whether your Android model qualifies before starting an estimate.",
+        "reason": "Ad 154 has the lowest cost per outcome but fails the invalid estimate rate limit (13.4% vs 8% limit).",
+        "source_id": "ad_154"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Current Copy)",
+          "Test (Explicit Model Verification Copy)"
+        ],
+        "varied": [
+          "Ad copy framing"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Visuals"
+        ],
+        "finding": "Proposed test to determine if explicit copy reduces invalid estimate rate below 8% threshold.",
+        "decision_rule": "Switch to new copy if invalid_estimate_rate <= 8% and cost_per_outcome remains competitive.",
+        "estimated_cost_usd": 10,
+        "available_for_test_usd": 10,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_586",
+        "detail": "Limits ad_37 spend to 57 USD."
+      },
+      {
+        "source_id": "ad-limit_587",
+        "detail": "Limits ad_38 spend to 88 USD."
+      },
+      {
+        "source_id": "secondary-report_2451",
+        "detail": "Ad 154 invalid estimate rate is 13.4%, exceeding the 8% limit."
+      }
+    ],
+    "rationale": "Allocated the full available budget of 145 USD (57 for ad_37, 88 for ad_38) based on current signed clearance limits. Ad 154 is excluded from current spend due to failing the secondary metric limit (13.4% invalid rate). The proposed creative comparison aims to address this by testing explicit model verification copy, which can be funded with the remaining 10 USD unallocated budget."
+  }
+}

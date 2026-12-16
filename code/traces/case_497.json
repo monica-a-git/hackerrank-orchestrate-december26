@@ -1,0 +1,221 @@
+{
+  "case_id": "case_497",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-08",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "summary": "Lovable · Get first-time builders to publish a working project"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_497",
+        "as_of": "2026-02-08"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_497",
+        "as_of": "2026-02-08",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_497",
+        "as_of": "2026-02-08"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_24",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_497",
+        "ad_id": "ad_113"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_497",
+        "ad_id": "ad_114"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8125,
+      "cached_input_tokens": 2023,
+      "output_tokens": 892,
+      "thinking_tokens": 0,
+      "latency_ms": 2331.52,
+      "estimated_standard_cost_usd": 0.00101757,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 9133,
+      "cached_input_tokens": 0,
+      "output_tokens": 885,
+      "thinking_tokens": 0,
+      "latency_ms": 2251.57,
+      "estimated_standard_cost_usd": 0.0012673,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value='<=', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_497",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_581"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_581"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 800
+        },
+        "spend_usd": 680.48,
+        "qualifying_outcomes": 152
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_581"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 500
+        },
+        "spend_usd": 680.48,
+        "qualifying_outcomes": 112
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_497",
+        "detail": "Client question and budget parameters for case_497."
+      },
+      {
+        "source_id": "campaign_24",
+        "detail": "Campaign brief for Lovable first published working projects."
+      },
+      {
+        "source_id": "scope_581",
+        "detail": "Eligible scope for US Northeast LinkedIn feed."
+      },
+      {
+        "source_id": "delivery_1198",
+        "detail": "Ad 113 performance in scope_581 with cost per outcome of $4.48 and 10% verification failure rate."
+      },
+      {
+        "source_id": "delivery_1199",
+        "detail": "Ad 114 performance in scope_581 with cost per outcome of $6.08 and 8% verification failure rate."
+      }
+    ],
+    "rationale": "Ad 113 is selected because it delivers a superior cost per verified first published project ($4.48) compared to Ad 114 ($6.08) within scope 581, while successfully meeting the post-publish verification failure rate limit of 10%. The entire $145 budget is allocated to Ad 113. Ad 114 is passed over due to its higher cost per outcome."
+  }
+}

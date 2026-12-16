@@ -1,0 +1,212 @@
+{
+  "case_id": "case_99",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-20",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "summary": "Red Bull · Get Red Bull into the festive shop"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_99",
+        "as_of": "2026-12-20"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_99",
+        "as_of": "2026-12-20",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_99",
+        "as_of": "2026-12-20"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_15",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_99",
+        "ad_id": "ad_67"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_99",
+        "ad_id": "ad_68"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8564,
+      "cached_input_tokens": 0,
+      "output_tokens": 1043,
+      "thinking_tokens": 0,
+      "latency_ms": 2863.46,
+      "estimated_standard_cost_usd": 0.0012736,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_99",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1111"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1111"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 630
+        },
+        "spend_usd": 1406.72,
+        "qualifying_outcomes": 252
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1111"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 658
+        },
+        "spend_usd": 1406.72,
+        "qualifying_outcomes": 196
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_99",
+        "detail": "Client case request parameters and budget rules."
+      },
+      {
+        "source_id": "campaign_15",
+        "detail": "Campaign brief for Red Bull festive shop promotion."
+      },
+      {
+        "source_id": "delivery_2004",
+        "detail": "Reference extract delivery_2004 showing unavailable metrics for past delivery."
+      },
+      {
+        "source_id": "delivery_2003",
+        "detail": "Past campaign delivery delivery_2003 used as performance benchmark."
+      },
+      {
+        "source_id": "delivery_2001",
+        "detail": "Eligible delivery for ad_67 in Greater London demonstrating strong cost per outcome ($5.58) and meeting cancellation rate limits."
+      },
+      {
+        "source_id": "delivery_2002",
+        "detail": "Eligible delivery for ad_68 in Greater London with higher cost per outcome ($7.18)."
+      },
+      {
+        "source_id": "scope_1111",
+        "detail": "Eligible scope in Greater London with $145 spending cap."
+      },
+      {
+        "source_id": "secondary-report_2065",
+        "detail": "Stock-related cancellation rate for ad_67 meeting the <=8% limit."
+      }
+    ],
+    "rationale": "A past campaign report (such as delivery_2003 or delivery_2004) provides a useful performance benchmark for overall efficiency, though delivery_2004 lacks complete final outcome data within its window. For current spending on fulfilled featured multipack orders within the $145 budget, all funds are allocated to ad_67 in scope_1111 because it achieves a superior confirmed cost per outcome ($5.58) compared to ad_68 ($7.18) while safely maintaining the stock-related cancellation rate below the 8% limit."
+  }
+}

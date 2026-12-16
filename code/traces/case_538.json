@@ -1,0 +1,280 @@
+{
+  "case_id": "case_538",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "summary": "Cadbury · Secret Santa Postal Service"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_538",
+        "as_of": "2026-12-12"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_538",
+        "as_of": "2026-12-12",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 6,
+        "scope_ad_pairs": 6,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_538",
+        "as_of": "2026-12-12"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_04",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_538",
+        "ad_id": "ad_20"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_538",
+        "ad_id": "ad_21"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_538",
+        "ad_id": "ad_23"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 13139,
+      "cached_input_tokens": 2032,
+      "output_tokens": 1340,
+      "thinking_tokens": 0,
+      "latency_ms": 3424.38,
+      "estimated_standard_cost_usd": 0.0016975,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 14542,
+      "cached_input_tokens": 0,
+      "output_tokens": 1339,
+      "thinking_tokens": 0,
+      "latency_ms": 3456.45,
+      "estimated_standard_cost_usd": 0.0019898,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Invalid JSON output: Expecting value: line 86 column 24 (char 2006)"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_538",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 549
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 136
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 232
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 72
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 712
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 64
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 456
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 168
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_538",
+        "detail": "Client request specifying USD 135 budget, objective, and secondary metric constraint."
+      },
+      {
+        "source_id": "scope_999",
+        "detail": "Eligible Greater London desktop scope with max spend of USD 135."
+      },
+      {
+        "source_id": "scope_998",
+        "detail": "Greater London mobile iOS scope with effective max spend restricted to USD 0."
+      },
+      {
+        "source_id": "delivery_1835",
+        "detail": "Historical performance for ad_23 in scope_999 showing confirmed cost per outcome of $3.18 and compliant secondary rate of 3.51%."
+      }
+    ],
+    "rationale": "The next spend should be backed by scope_999 (Greater London desktop) using ad_23, which delivers the most efficient qualified delivery for confirmed free-gift claims at a cost per outcome of $3.18 while comfortably meeting the secondary rejected claim rate limit. The breakdown that matters is the regional and channel delivery performance (comparing scope_999 desktop against mobile scope_998 and West Midlands scope_1000), where scope_998 has an effective max spend cap of $0.00 and scope_999 ad_23 clearly outperforms ad_21 ($3.18 vs $8.34 CPO)."
+  }
+}

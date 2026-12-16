@@ -1,0 +1,253 @@
+{
+  "case_id": "case_561",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "summary": "Red Bull · Get Red Bull into the festive shop"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_561",
+        "as_of": "2026-12-19"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_561",
+        "as_of": "2026-12-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_561",
+        "as_of": "2026-12-19"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_15",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_561",
+        "ad_id": "ad_166"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_561",
+        "ad_id": "ad_67"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_561",
+        "ad_id": "ad_68"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 9144,
+      "cached_input_tokens": 0,
+      "output_tokens": 1264,
+      "thinking_tokens": 0,
+      "latency_ms": 3468.48,
+      "estimated_standard_cost_usd": 0.00142,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_561",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 636
+        },
+        "spend_usd": 641.41,
+        "qualifying_outcomes": 161
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 672
+        },
+        "spend_usd": 641.41,
+        "qualifying_outcomes": 98
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_166",
+        "element": "ad_copy",
+        "proposed_change": "Maintain the proposed opening line 'Check participating retailers for the featured multipack before the holidays.' once secondary metrics settle.",
+        "reference": "Check participating retailers for the featured multipack before the holidays.",
+        "reason": "Outperforms control ad_67 on cost per outcome, but secondary cancellation rate is currently pending.",
+        "source_id": "ad_166"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_561",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening line of ad copy"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_166) achieved a confirmed lower cost per outcome ($3.98 vs $6.54), but its secondary stock-related cancellation rate is pending confirmation until 2026-12-23, which is past the decision deadline.",
+        "decision_rule": "Switch budget to ad_166 if secondary cancellation rate confirms at <= 8.0%; otherwise remain on ad_67.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_561",
+        "detail": "Client request and parameters for reviewing the A/B report in Greater London."
+      },
+      {
+        "source_id": "ab-test_561",
+        "detail": "A/B comparison between control ad_67 and treatment ad_166 in Greater London."
+      },
+      {
+        "source_id": "secondary-report_706",
+        "detail": "Confirmed stock-related cancellation rate of 7.29% for control ad_67."
+      },
+      {
+        "source_id": "secondary-report_707",
+        "detail": "Pending stock-related cancellation rate for treatment ad_166 settling on 2026-12-23."
+      }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_166) in Greater London before the decision deadline because its stock-related cancellation rate is pending settlement until 2026-12-23, past the 2026-12-22 deadline. Per domain rules, ads with pending secondary metrics cannot be funded. Therefore, the budget is allocated entirely to the compliant control variant ad_67, which has a confirmed passing cancellation rate of 7.29%."
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "case_id": "case_134",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "summary": "Cadbury · Secret Santa Postal Service"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_134",
+        "as_of": "2026-12-12"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_134",
+        "as_of": "2026-12-12",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_134",
+        "as_of": "2026-12-12"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_04",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_134",
+        "ad_id": "ad_148"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_134",
+        "ad_id": "ad_20"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_134",
+        "ad_id": "ad_21"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_134",
+        "ad_id": "ad_23"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11832,
+      "cached_input_tokens": 0,
+      "output_tokens": 1441,
+      "thinking_tokens": 0,
+      "latency_ms": 3508.66,
+      "estimated_standard_cost_usd": 0.0017596,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_134",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_148",
+        "scope": {
+          "scope_id": "scope_142"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_148",
+        "scope": {
+          "scope_id": "scope_142"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 642
+        },
+        "spend_usd": 506.16,
+        "qualifying_outcomes": 150
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_142"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 660
+        },
+        "spend_usd": 506.16,
+        "qualifying_outcomes": 66
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_148",
+        "element": "ad copy and CTA",
+        "proposed_change": "Incorporate the winning copy opening (\"Find a participating Secret Santa poster to start your gift claim.\") and CTA (\"See Details\") across all relevant regional placements.",
+        "reference": "ab-test_134",
+        "reason": "Controlled A/B testing demonstrated that this specific creative edit more than halved the cost per confirmed free-gift claim compared to the control ad_21.",
+        "source_id": "ab-test_134"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_134",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening line to existing ad copy (\"Find a participating Secret Santa poster to start your gift claim.\") and updated CTA from \"Learn More\" to \"See Details\"."
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend."
+        ],
+        "finding": "Arm B (ad_148) achieved a confirmed cost per outcome of $3.37 with a 6.54% rejected claim rate, whereas Arm A control (ad_21) resulted in a cost per outcome of $7.67 with a 7.27% rejected claim rate. Both met the secondary limit of <=8%. The test successfully isolated the copy and CTA edits.",
+        "decision_rule": "Select ad variant with lower cost per confirmed free-gift claim while meeting the rejected claim rate limit.",
+        "estimated_cost_usd": 1012.32,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_134",
+        "detail": "Client question and budget constraints for campaign_04."
+      },
+      {
+        "source_id": "campaign_04",
+        "detail": "Campaign brief defining the success criteria and qualifying outcome."
+      },
+      {
+        "source_id": "ab-test_134",
+        "detail": "A/B test results comparing control ad_21 and treatment ad_148 in Greater London."
+      },
+      {
+        "source_id": "delivery_546",
+        "detail": "Delivery and performance record for control ad_21."
+      },
+      {
+        "source_id": "delivery_547",
+        "detail": "Delivery and performance record for winning treatment ad_148."
+      },
+      {
+        "source_id": "secondary-report_636",
+        "detail": "Confirmed secondary metric report for ad_21."
+      },
+      {
+        "source_id": "secondary-report_637",
+        "detail": "Confirmed secondary metric report for ad_148."
+      }
+    ],
+    "rationale": "The account team can claim that adding the opening line (\"Find a participating Secret Santa poster to start your gift claim.\") and updating the call-to-action to \"See Details\" significantly improved performance, reducing the cost per confirmed free-gift claim from $7.67 (control ad_21) to $3.37 (treatment ad_148) while maintaining a compliant rejected claim rate below the 8% limit. This winning creative edit can be repeated across eligible regional placements (such as Greater London under scope_142), where the full budget of $135.00 has been allocated to ad_148."
+  }
+}

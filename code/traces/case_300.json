@@ -1,0 +1,267 @@
+{
+  "case_id": "case_300",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-25",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "summary": "Stripe · Get merchants to complete their first Payment Link checkout"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_300",
+        "as_of": "2026-10-25"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_300",
+        "as_of": "2026-10-25",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_300",
+        "as_of": "2026-10-25"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_23",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 11
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_300",
+        "ad_id": "ad_107"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_300",
+        "ad_id": "ad_108"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_300",
+        "ad_id": "ad_109"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_300",
+        "ad_id": "ad_110"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 12523,
+      "cached_input_tokens": 0,
+      "output_tokens": 1379,
+      "thinking_tokens": 0,
+      "latency_ms": 3959.69,
+      "estimated_standard_cost_usd": 0.0018039,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_300",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1223"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1223"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 210
+        },
+        "spend_usd": 470.28,
+        "qualifying_outcomes": 108
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1223"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 276
+        },
+        "spend_usd": 470.28,
+        "qualifying_outcomes": 84
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_107",
+        "element": "copy and visual framing",
+        "proposed_change": "Incorporate Square-inspired split-composition styling with prominent high-contrast headline typography in the upper portion and a real-world merchant checkout photo or fast-paced motion-blurred retail service environment in the lower portion.",
+        "reference": "ad_110 visual layout and split composition",
+        "reason": "Peer ad_110 effectively establishes rapid setup clarity using a split composition and dynamic retail context.",
+        "source_id": "ad_110"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_original",
+          "arm_02_split_composition"
+        ],
+        "varied": [
+          "visual composition and headline framing"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "test-mode payment link offer",
+          "spend"
+        ],
+        "finding": "Pending execution; compares the original talking head video format against a split-composition layout inspired by peer ad_110.",
+        "decision_rule": "Switch to the split composition if cost per completed test checkout decreases while live_mode_misrouting_rate remains <= 2 percent.",
+        "estimated_cost_usd": 140,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_300",
+        "detail": "Client request details, budget, and success criteria for case_300."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Campaign brief for Stripe Payment Link test-mode checkouts."
+      },
+      {
+        "source_id": "scope_1223",
+        "detail": "Eligible US Eastern scope with a 140 USD max spend limit."
+      },
+      {
+        "source_id": "delivery_2156",
+        "detail": "Historical performance for ad_107 in scope_1223 confirming cost per outcome of 4.35 USD."
+      },
+      {
+        "source_id": "delivery_2157",
+        "detail": "Historical performance for ad_108 in scope_1223 confirming cost per outcome of 5.60 USD."
+      },
+      {
+        "source_id": "delivery_2159",
+        "detail": "Reference extract delivery_2159 showing Square peer campaign delivery metrics."
+      },
+      {
+        "source_id": "ad_110",
+        "detail": "Square peer creative inspiration featuring split-composition and setup clarity."
+      }
+    ],
+    "rationale": "Using delivery_2159 as the reference extract, Square cannot be used to set an engagement target for Stripe's test-mode checkout campaign because Square operates under a different campaign brand and goal. Client spend for the first completed assigned test-mode checkouts is optimally allocated entirely to ad_107 in scope_1223 (USD 140), yielding a confirmed cost per outcome of USD 4.35 and 0% live mode misrouting rate. A creative recommendation inspired by peer ad_110 is proposed to test a split-composition layout, though the test does not fit within the current 140 USD budget constraint."
+  }
+}

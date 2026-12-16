@@ -1,0 +1,200 @@
+{
+  "case_id": "case_548",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "summary": "Lovable · Get first-time builders to publish a working project"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_548",
+        "as_of": "2026-02-06"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_548",
+        "as_of": "2026-02-06",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_548",
+        "as_of": "2026-02-06"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_24",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_548",
+        "ad_id": "ad_113"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_548",
+        "ad_id": "ad_114"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8118,
+      "cached_input_tokens": 2023,
+      "output_tokens": 954,
+      "thinking_tokens": 0,
+      "latency_ms": 2397.17,
+      "estimated_standard_cost_usd": 0.00104167,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_548",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_609"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_609"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 480
+        },
+        "spend_usd": 638.8,
+        "qualifying_outcomes": 180
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_609"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 480
+        },
+        "spend_usd": 638.8,
+        "qualifying_outcomes": 120
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_548",
+        "detail": "Client question and budget allocation request of USD 145."
+      },
+      {
+        "source_id": "campaign_24",
+        "detail": "Campaign objectives and success criteria for verified first published projects."
+      },
+      {
+        "source_id": "delivery_1242",
+        "detail": "Ad 113 performance data showing a confirmed cost per outcome of $3.55 and a verification failure rate of 7.29%."
+      },
+      {
+        "source_id": "delivery_1243",
+        "detail": "Ad 114 performance data showing a confirmed cost per outcome of $5.32 and a verification failure rate of 7.0%."
+      },
+      {
+        "source_id": "outcome-report_2603",
+        "detail": "Funnel event report showing 480 starter projects created for Ad 113 versus 180 final verified outcomes, explaining the discrepancy between starter projects created and final published results."
+      }
+    ],
+    "rationale": "The discrepancy between starter projects created and final published results arises because builders create a draft starter project (e.g., 480 created for Ad 113) before successfully verifying and publishing their final project (180 verified outcomes). The next $145 should be allocated entirely to Ad 113 within scope_609 because it achieved a superior and more cost-effective primary metric (USD 3.55 cost per verified outcome) compared to Ad 114 (USD 5.32), while successfully meeting the secondary verification failure rate guardrail."
+  }
+}

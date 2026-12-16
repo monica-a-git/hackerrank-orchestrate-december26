@@ -1,0 +1,229 @@
+{
+  "case_id": "case_309",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-08",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "summary": "Apple · Get more shoppers to price a phone trade-in"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_309",
+        "as_of": "2026-11-08"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_309",
+        "as_of": "2026-11-08",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_309",
+        "as_of": "2026-11-08"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_08",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_309",
+        "ad_id": "ad_37"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_309",
+        "ad_id": "ad_38"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 7056,
+      "cached_input_tokens": 2019,
+      "output_tokens": 907,
+      "thinking_tokens": 0,
+      "latency_ms": 2419.74,
+      "estimated_standard_cost_usd": 0.00091698,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 2,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 8334,
+      "cached_input_tokens": 0,
+      "output_tokens": 860,
+      "thinking_tokens": 0,
+      "latency_ms": 3085.03,
+      "estimated_standard_cost_usd": 0.0011774,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 5 validation errors for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.meets_limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.numerator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.denominator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_309",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_484"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_484"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 126,
+          "denominator": 1400
+        },
+        "spend_usd": 1450.96,
+        "qualifying_outcomes": 266
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_484"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1400
+        },
+        "spend_usd": 1450.96,
+        "qualifying_outcomes": 196
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_309",
+        "detail": "Client request and constraints for case_309."
+      },
+      {
+        "source_id": "scope_484",
+        "detail": "Eligible scope in California for mobile iOS users."
+      },
+      {
+        "source_id": "ad_37",
+        "detail": "Ad 37 fails the secondary guardrail with an invalid estimate rate of 9% (limit <= 8%)."
+      },
+      {
+        "source_id": "ad_38",
+        "detail": "Ad 38 passes the secondary guardrail with an invalid estimate rate of 6% (limit <= 8%)."
+      },
+      {
+        "source_id": "delivery_1052",
+        "detail": "Delivery metrics and secondary report for Ad 38 confirming compliance."
+      }
+    ],
+    "rationale": "Ad 38 is the only eligible creative that meets the secondary guardrail of an invalid estimate rate at or below 8% (achieving 6%). Ad 37 is disqualified from receiving budget as its invalid estimate rate of 9% violates the 8% maximum threshold. Consequently, the entire $155 budget is allocated to Ad 38."
+  }
+}

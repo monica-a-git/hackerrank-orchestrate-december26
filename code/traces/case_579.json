@@ -1,0 +1,354 @@
+{
+  "case_id": "case_579",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "summary": "Postman · Get more platform engineering guide downloads"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_579",
+        "as_of": "2026-02-20"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_579",
+        "as_of": "2026-02-20",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_579",
+        "as_of": "2026-02-20"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_05",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_579",
+        "ad_id": "ad_149"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_579",
+        "ad_id": "ad_150"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_579",
+        "ad_id": "ad_210"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_579",
+        "ad_id": "ad_211"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_579",
+        "ad_id": "ad_24"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_579",
+        "ad_id": "ad_25"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_579",
+        "ad_id": "ad_26"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_579",
+        "ad_id": "ad_27"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 12210,
+      "cached_input_tokens": 2031,
+      "output_tokens": 1738,
+      "thinking_tokens": 0,
+      "latency_ms": 4633.8,
+      "estimated_standard_cost_usd": 0.00176388,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_579",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 289
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 92
+      },
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 360
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 68
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_210",
+        "element": "image cover title and financial services edition text",
+        "proposed_change": "Test highlighting specific fintech API governance use cases directly in the primary headline copy while keeping the Financial Services guide cover and destination fixed.",
+        "reference": "Platform Engineering for Financial Services: From API Sprawl to Governed by Default",
+        "reason": "Ad 210 outperformed Ad 211 in cost per outcome (USD 6.07 vs USD 8.21) while maintaining a safe delivery failure rate (5.88%), indicating strong engagement with the financial services edition cover.",
+        "source_id": "ad_210"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_579",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Advertised PDF edition and cover destination (general vs. Financial Services edition)"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience",
+          "Placement",
+          "Delivery dates",
+          "Qualifying cohort"
+        ],
+        "finding": "Arm 02 (Ad 210, Financial Services edition) achieved 92 qualifying outcomes at a cost per outcome of USD 6.07 with a 5.88% failed delivery rate. Arm 01 (Ad 211, general edition) achieved 68 qualifying outcomes at a cost per outcome of USD 8.21 with a 5.56% failed delivery rate. Both met the secondary limit of <=8% failed delivery rate.",
+        "decision_rule": "",
+        "estimated_cost_usd": 558.46,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_headline_test",
+          "arm_02_headline_test"
+        ],
+        "varied": [
+          "Ad copy hook emphasizing specific API governance pain points"
+        ],
+        "held_fixed": [
+          "Approved Financial Services guide cover (Ad 210)",
+          "Audience scope scope_1342",
+          "LinkedIn feed mobile placement",
+          "Destination offer and CTA"
+        ],
+        "finding": "",
+        "decision_rule": "Switch to the winning copy variant if cost per unique confirmed guide download decreases by at least 10% while keeping failed_guide_delivery_rate <= 8%.",
+        "estimated_cost_usd": 140.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_579",
+        "detail": "Client request for one US engineering guide placement and experiment analysis."
+      },
+      {
+        "source_id": "campaign_05",
+        "detail": "Campaign criteria for qualifying outcomes and primary/secondary metrics."
+      },
+      {
+        "source_id": "scope_1342",
+        "detail": "Eligible US engineering manager audience scope with USD 140 max spend."
+      },
+      {
+        "source_id": "ad-limit_886",
+        "detail": "Active trafficking handoff approving the Financial Services PDF edition and cover for ad_210."
+      },
+      {
+        "source_id": "ad-limit_885",
+        "detail": "Active trafficking handoff approving ad_211."
+      },
+      {
+        "source_id": "ab-test_579",
+        "detail": "Completed A/B comparison between ad_211 (arm_01) and ad_210 (arm_02)."
+      },
+      {
+        "source_id": "ad_210",
+        "detail": "Financial services edition ad variant showing superior performance."
+      },
+      {
+        "source_id": "ad_211",
+        "detail": "General edition ad variant."
+      }
+    ],
+    "rationale": "Based on the completed A/B test (ab-test_579) and signed trafficking handoffs (ad-limit_885, ad-limit_886), the Financial Services edition variant (Ad 210) outperformed the general edition variant (Ad 211) with a lower cost per outcome (USD 6.07 vs USD 8.21) while safely meeting the secondary delivery failure limit (5.88% <= 8%). Ad 210 is fully approved under the signed handoff and is allocated the full USD 140 budget in scope_1342. A follow-up copy test is proposed on top of the rollout-ready creative (Ad 210) to further optimize engagement."
+  }
+}

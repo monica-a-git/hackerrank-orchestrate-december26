@@ -1,0 +1,269 @@
+{
+  "case_id": "case_375",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "summary": "Lovable · Get first-time builders to publish a working project"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_375",
+        "as_of": "2026-02-04"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_375",
+        "as_of": "2026-02-04",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_375",
+        "as_of": "2026-02-04"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_24",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_375",
+        "ad_id": "ad_113"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_375",
+        "ad_id": "ad_114"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 8512,
+      "cached_input_tokens": 0,
+      "output_tokens": 1369,
+      "thinking_tokens": 0,
+      "latency_ms": 3107.81,
+      "estimated_standard_cost_usd": 0.0013988,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 9998,
+      "cached_input_tokens": 0,
+      "output_tokens": 1363,
+      "thinking_tokens": 0,
+      "latency_ms": 3252.23,
+      "estimated_standard_cost_usd": 0.001545,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_375",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1415"
+        },
+        "allocation_usd": 82.0
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1416"
+        },
+        "allocation_usd": 48.0
+      }
+    ],
+    "unallocated_budget_usd": 15.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1415"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 546
+        },
+        "spend_usd": 664.2,
+        "qualifying_outcomes": 102
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1416"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 564
+        },
+        "spend_usd": 664.2,
+        "qualifying_outcomes": 66
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_114",
+        "element": "copy",
+        "proposed_change": "Test shifting the workflow check prompt earlier in the ad sequence (00:01-00:03) to evaluate impact on verification failure rates.",
+        "reference": "00:01-00:03",
+        "reason": "Draft creative question examines when the workflow check should appear.",
+        "source_id": "ad_114"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_standard_timing",
+          "arm_02_early_workflow_check"
+        ],
+        "varied": [
+          "timing of workflow check appearance in ad copy and demo"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "spend",
+          "core starter brief"
+        ],
+        "finding": "Test is awaiting approval.",
+        "decision_rule": "Switch if cost per verified project decreases while keeping post_publish_verification_failure_rate <= 10.0%.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 15.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_375",
+        "detail": "Budget is $145 and shared cap under current clearance is $130."
+      },
+      {
+        "source_id": "ad-limit_554",
+        "detail": "ad_113 max spend is $82.0 under current signed clearance."
+      },
+      {
+        "source_id": "ad-limit_555",
+        "detail": "ad_114 max spend is $63.0 under current signed clearance."
+      },
+      {
+        "source_id": "delivery_2420",
+        "detail": "ad_113 confirmed cost per outcome is $6.51 with 7.69% failure rate."
+      },
+      {
+        "source_id": "delivery_2421",
+        "detail": "ad_114 confirmed cost per outcome is $10.06 with 7.45% failure rate."
+      }
+    ],
+    "rationale": "With a total budget of $145 and a current shared cap clearance of $130 across ad_113 ($82 max spend) and ad_114 ($63 max spend), we allocate $82 to ad_113 and $48 to ad_114 to fully exhaust the $130 cap, leaving $15 unallocated from the $145 total. Both ads meet the secondary verification failure rate limit of <=10%. The second variant (ad_114) can be tested for draft creative timing using a proposed A/B test comparing standard vs early workflow checks, though the test is currently awaiting approval and its estimated cost exceeds the $15 unallocated budget remainder."
+  }
+}

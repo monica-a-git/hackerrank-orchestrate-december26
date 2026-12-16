@@ -1,0 +1,282 @@
+{
+  "case_id": "case_201",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "summary": "Samsung · Make the Galaxy switch feel easier"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_201",
+        "as_of": "2026-03-25"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_201",
+        "as_of": "2026-03-25",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_201",
+        "as_of": "2026-03-25"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_09",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_201",
+        "ad_id": "ad_41"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_201",
+        "ad_id": "ad_42"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_201",
+        "ad_id": "ad_44"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11636,
+      "cached_input_tokens": 0,
+      "output_tokens": 1376,
+      "thinking_tokens": 0,
+      "latency_ms": 2975.18,
+      "estimated_standard_cost_usd": 0.001714,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 13129,
+      "cached_input_tokens": 0,
+      "output_tokens": 1370,
+      "thinking_tokens": 0,
+      "latency_ms": 2751.85,
+      "estimated_standard_cost_usd": 0.0018609,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_201",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "allocation_usd": 80.0
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_761"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 45.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1190
+        },
+        "spend_usd": 1242.56,
+        "qualifying_outcomes": 224
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 1024
+        },
+        "spend_usd": 1242.56,
+        "qualifying_outcomes": 128
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_761"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 16.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 1035
+        },
+        "spend_usd": 1320.16,
+        "qualifying_outcomes": 80
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_201",
+        "detail": "Client request and parameters for campaign allocation."
+      },
+      {
+        "source_id": "campaign_09",
+        "detail": "Campaign brief for Samsung Galaxy Z Fold8 switchers."
+      },
+      {
+        "source_id": "scope_760",
+        "detail": "California iOS Instagram feed scope with max spend limit of USD 80."
+      },
+      {
+        "source_id": "scope_761",
+        "detail": "Texas Android Instagram feed scope with max spend limit of USD 35."
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Group chat / RCS messaging creative variant outperforming on cost per outcome."
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Quick Share / AirDrop creative variant funded in Texas where it is the eligible option."
+      },
+      {
+        "source_id": "delivery_1476",
+        "detail": "Delivery and performance metrics for ad_41 in scope_760."
+      },
+      {
+        "source_id": "delivery_1477",
+        "detail": "Delivery and performance metrics for ad_42 in scope_760."
+      },
+      {
+        "source_id": "delivery_1478",
+        "detail": "Delivery and performance metrics for ad_42 in scope_761."
+      }
+    ],
+    "rationale": "We should fund version ad_41 ('green bubble' RCS messaging) in California (scope_760) up to its USD 80 maximum spend cap, as it achieved a superior cost per retained switcher order of $5.55 with a confirmed return rate of 7.06% (well below the 10% limit). In Texas (scope_761), where ad_42 is the eligible and approved variant, we allocate the remaining USD 35 to ad_42, which also meets the return rate threshold at 7.25%. This fully utilizes the available scope caps while leaving USD 45 unallocated from the total $160 budget due to strict scope spending ceilings."
+  }
+}

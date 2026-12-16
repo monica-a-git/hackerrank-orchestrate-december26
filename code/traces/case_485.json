@@ -1,0 +1,212 @@
+{
+  "case_id": "case_485",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-23",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "summary": "NVIDIA · Get infrastructure teams to download the AI factory guide"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_485",
+        "as_of": "2026-08-23"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_485",
+        "as_of": "2026-08-23",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_485",
+        "as_of": "2026-08-23"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_10",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_485",
+        "ad_id": "ad_46"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_485",
+        "ad_id": "ad_47"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 7556,
+      "cached_input_tokens": 0,
+      "output_tokens": 1063,
+      "thinking_tokens": 0,
+      "latency_ms": 3527.49,
+      "estimated_standard_cost_usd": 0.0011808,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_485",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1315"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1315"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 147
+        },
+        "spend_usd": 383.76,
+        "qualifying_outcomes": 80
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1315"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 196
+        },
+        "spend_usd": 383.76,
+        "qualifying_outcomes": 64
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_485",
+        "detail": "Client request and parameters for campaign budget and benchmarking review."
+      },
+      {
+        "source_id": "campaign_10",
+        "detail": "Campaign brief for NVIDIA DGX AI factory guide downloads."
+      },
+      {
+        "source_id": "delivery_2286",
+        "detail": "Reference extract delivery_2286 showing unavailable metrics and outbound clicks in scope_1314."
+      },
+      {
+        "source_id": "delivery_2285",
+        "detail": "Past campaign delivery used as a benchmark reference with different audience and eligibility settings."
+      },
+      {
+        "source_id": "delivery_2283",
+        "detail": "Eligible delivery for ad_46 in scope_1315 showing confirmed cost per outcome of $4.80."
+      },
+      {
+        "source_id": "delivery_2284",
+        "detail": "Eligible delivery for ad_47 in scope_1315 showing confirmed cost per outcome of $6.00."
+      },
+      {
+        "source_id": "scope_1315",
+        "detail": "Eligible scope for Northeast US data center architects with active spend limit."
+      },
+      {
+        "source_id": "scope_1314",
+        "detail": "Ineligible scope associated with reference extract delivery_2286."
+      }
+    ],
+    "rationale": "The past campaign report (delivery_2285) is not a fully usable direct benchmark because it ran under a different scope (scope_1316) with different eligibility and audience parameters, yielding an unverified apples-to-apples comparison. For unique confirmed AI factory guide downloads within the eligible scope (scope_1315), spend should be allocated entirely to ad_46, which delivers a superior confirmed cost per outcome of $4.80 compared to ad_47 ($6.00) while comfortably meeting the secondary limit of <=8% failed deliveries. Reference extract delivery_2286 is ineligible and unavailable for current allocation."
+  }
+}

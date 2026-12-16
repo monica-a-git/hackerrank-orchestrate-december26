@@ -1,0 +1,261 @@
+{
+  "case_id": "case_512",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "summary": "Target · Sell more Apple gifts"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_512",
+        "as_of": "2026-12-17"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_512",
+        "as_of": "2026-12-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_512",
+        "as_of": "2026-12-17"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_02",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_512",
+        "ad_id": "ad_09"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_512",
+        "ad_id": "ad_10"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_512",
+        "ad_id": "ad_11"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 10695,
+      "cached_input_tokens": 0,
+      "output_tokens": 1346,
+      "thinking_tokens": 0,
+      "latency_ms": 3820.35,
+      "estimated_standard_cost_usd": 0.0016079,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_512",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_980"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_981"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_980"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 747
+        },
+        "spend_usd": 1310.68,
+        "qualifying_outcomes": 154
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_980"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 238,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 864
+        },
+        "spend_usd": 1310.68,
+        "qualifying_outcomes": 238
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_981"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 112,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 812
+        },
+        "spend_usd": 1392.58,
+        "qualifying_outcomes": 112
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_512",
+        "detail": "Client request and budget constraints for campaign_02."
+      },
+      {
+        "source_id": "campaign_02",
+        "detail": "Campaign brief for selling more Apple gifts at Target."
+      },
+      {
+        "source_id": "scope_980",
+        "detail": "Twin Cities scope eligible for ad_09 and ad_11 up to USD 62.0 max spend."
+      },
+      {
+        "source_id": "scope_981",
+        "detail": "Chicago scope eligible for ad_11 up to USD 35.0 max spend."
+      },
+      {
+        "source_id": "ad-limit_398",
+        "detail": "Placement approval limit for ad_09 in scope_980."
+      },
+      {
+        "source_id": "ad-limit_399",
+        "detail": "Placement approval limit for ad_11 in scope_980."
+      },
+      {
+        "source_id": "delivery_1809",
+        "detail": "Delivery and performance metrics for ad_09 in scope_980."
+      },
+      {
+        "source_id": "delivery_1810",
+        "detail": "Delivery and performance metrics for ad_11 in scope_980."
+      },
+      {
+        "source_id": "delivery_1811",
+        "detail": "Delivery and performance metrics for ad_11 in scope_981."
+      }
+    ],
+    "rationale": "Based on confirmed performance data and delivery-level results, ad_11 (AirPods Max 2) clearly outperforms ad_09 (Apple Watch Series 12) in net fulfilled featured Apple units while safely meeting the late gift fulfillment rate limit of <=6% across approved markets. We fund ad_11 to the maximum allowable limits in both approved scopes: USD 62 in the Twin Cities (scope_980) and USD 35 in Chicago (scope_981), leaving USD 28 unallocated out of the USD 125 total budget."
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "case_id": "case_182",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "summary": "Ramp · Get finance teams to attend a Ramp AI-spend demo"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_182",
+        "as_of": "2026-01-13"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_182",
+        "as_of": "2026-01-13",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_182",
+        "as_of": "2026-01-13"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_12",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_182",
+        "ad_id": "ad_54"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_182",
+        "ad_id": "ad_55"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7858,
+      "cached_input_tokens": 0,
+      "output_tokens": 1720,
+      "thinking_tokens": 0,
+      "latency_ms": 5076.96,
+      "estimated_standard_cost_usd": 0.0014738,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_182",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_307"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_308"
+        },
+        "allocation_usd": 73
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_307"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 52
+        },
+        "spend_usd": 102,
+        "qualifying_outcomes": 25
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_307"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 23.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": false,
+          "numerator": 14,
+          "denominator": 60
+        },
+        "spend_usd": 102,
+        "qualifying_outcomes": 32
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_308"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 50
+        },
+        "spend_usd": 102,
+        "qualifying_outcomes": 20
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "ad_copy",
+        "proposed_change": "Introduce a concrete cost-ownership example to test whether clarifying who owns specific AI token costs improves the clarity and conversion rate for finance teams.",
+        "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "reason": "Testing a concrete cost-ownership framing against the existing control ad can determine if explicit cost-tracing examples further reduce no-show rates or lower cost per outcome.",
+        "source_id": "ad_54"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (ad_54 standard copy)",
+          "Variant (ad_54 with concrete cost-ownership example)"
+        ],
+        "varied": [
+          "Ad copy framing featuring a concrete cost-ownership example"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Visual assets",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Switch rollout preference to the variant if primary cost_per_outcome decreases while keeping qualified_demo_no_show_rate <= 20%.",
+        "estimated_cost_usd": 60,
+        "available_for_test_usd": 63,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_182",
+        "detail": "Client request details budget, decision deadline, and objective."
+      },
+      {
+        "source_id": "campaign_12",
+        "detail": "Campaign brief for Ramp AI-spend demo targeting finance and operations leads."
+      },
+      {
+        "source_id": "scope_307",
+        "detail": "Northeast scope eligibility and max spend."
+      },
+      {
+        "source_id": "scope_308",
+        "detail": "West Coast scope eligibility and max spend."
+      },
+      {
+        "source_id": "ad-limit_40",
+        "detail": "Governing ad limit capping ad_54 in scope_307 at USD 60."
+      },
+      {
+        "source_id": "delivery_780",
+        "detail": "Performance delivery for ad_54 in scope_307 meeting guardrails."
+      },
+      {
+        "source_id": "delivery_781",
+        "detail": "Performance delivery for ad_55 in scope_308 meeting guardrails."
+      },
+      {
+        "source_id": "delivery_782",
+        "detail": "Performance delivery for ad_55 in scope_307 failing secondary no-show rate limit."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Ad variant copy and visual details for Northeast placement."
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Ad variant copy and visual details for West Coast placement."
+      }
+    ],
+    "rationale": "We allocate the available budget according to mature evidence and active placement limits: USD 60 to ad_54 in Northeast (capped by ad-limit_40) and USD 73 to ad_55 in West Coast (capped by scope_308 max spend). Ad_55 in Northeast is excluded due to failing the secondary no-show limit (23.33% > 20%). The remaining unallocated balance of USD 63 fully supports the proposed test slot in Northeast testing a concrete cost-ownership example (estimated cost USD 60, fitting within both the budget and the 4-day decision deadline)."
+  }
+}

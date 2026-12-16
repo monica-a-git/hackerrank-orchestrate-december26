@@ -1,0 +1,209 @@
+{
+  "case_id": "case_370",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "summary": "Samsung · Make the Galaxy switch feel easier"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_370",
+        "as_of": "2026-03-25"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_370",
+        "as_of": "2026-03-25",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_370",
+        "as_of": "2026-03-25"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_09",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_370",
+        "ad_id": "ad_41"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_370",
+        "ad_id": "ad_42"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_370",
+        "ad_id": "ad_44"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10675,
+      "cached_input_tokens": 2029,
+      "output_tokens": 904,
+      "thinking_tokens": 0,
+      "latency_ms": 2471.23,
+      "estimated_standard_cost_usd": 0.00127692,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_370",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_884"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 80,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_883"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 315
+        },
+        "spend_usd": 679.84,
+        "qualifying_outcomes": 168
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_884"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 328
+        },
+        "spend_usd": 679.84,
+        "qualifying_outcomes": 120
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_370",
+        "detail": "Client request and budget constraints for case_370."
+      },
+      {
+        "source_id": "ad-limit_309",
+        "detail": "Ad ad_41 in scope_883 has an effective max spend of USD 0.0 due to updated local operations approval."
+      },
+      {
+        "source_id": "ad-limit_311",
+        "detail": "Ad ad_42 in scope_884 has approved local backup capacity and an effective max spend of USD 80.0."
+      },
+      {
+        "source_id": "delivery_1669",
+        "detail": "Historical performance and secondary return rate for ad_42 in scope_884 meeting the return rate limit."
+      }
+    ],
+    "rationale": "We can allocate USD 80 of the requested USD 160 budget to ad_42 in Texas (scope_884) based on its approved local backup capacity limit (ad-limit_311). Ad_41 in California (scope_883) cannot receive any additional spend today because its active operations approval caps its spend at USD 0.0 (ad-limit_309), despite a future release scheduled after the decision deadline (ad-limit_310). The remaining USD 80 of the requested budget remains unallocated due to these inventory and capacity constraints."
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "case_id": "case_221",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "summary": "GitHub · Get more teams to complete a first GitHub Copilot app workflow"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_221",
+        "as_of": "2026-11-11"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_221",
+        "as_of": "2026-11-11",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_221",
+        "as_of": "2026-11-11"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_30",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_221",
+        "ad_id": "ad_139"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_221",
+        "ad_id": "ad_140"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 8581,
+      "cached_input_tokens": 0,
+      "output_tokens": 1355,
+      "thinking_tokens": 0,
+      "latency_ms": 3265.57,
+      "estimated_standard_cost_usd": 0.0014001,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 10053,
+      "cached_input_tokens": 2028,
+      "output_tokens": 1349,
+      "thinking_tokens": 0,
+      "latency_ms": 3069.87,
+      "estimated_standard_cost_usd": 0.0013928,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_221",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1396"
+        },
+        "allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1397"
+        },
+        "allocation_usd": 55.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1396"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 765
+        },
+        "spend_usd": 717.0,
+        "qualifying_outcomes": 120
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1397"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 280
+        },
+        "spend_usd": 717.0,
+        "qualifying_outcomes": 90
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_139",
+        "element": "copy and opening visual hook",
+        "proposed_change": "Incorporate result verification cues and explicit step completion banners early in the video to test if it improves completed practice runs.",
+        "reference": "00:00-00:03",
+        "reason": "Draft creative question examines whether a result verification cue improves completed practice runs.",
+        "source_id": "ad_139"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (standard release notes workflow intro)",
+          "Variant (explicit result verification cue intro)"
+        ],
+        "varied": [
+          "Opening hook and on-screen verification guidance"
+        ],
+        "held_fixed": [
+          "Audience segment, YouTube in-feed placement, offer, and budget"
+        ],
+        "finding": "Test is awaiting approval.",
+        "decision_rule": "Switch to variant if cost per qualifying outcome decreases and workflow_verification_failure_rate remains <= 12%.",
+        "estimated_cost_usd": 75.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_221",
+        "detail": "Client request and budget constraints specifying $130 total budget."
+      },
+      {
+        "source_id": "ad-limit_518",
+        "detail": "Current signed spend clearance of $75 for ad_139 on scope_1396."
+      },
+      {
+        "source_id": "ad-limit_519",
+        "detail": "Current signed spend clearance of $55 for ad_140 on scope_1397."
+      },
+      {
+        "source_id": "delivery_2395",
+        "detail": "Performance metrics for ad_139 showing confirmed cost per outcome of $5.97 and failure rate of 9.15%."
+      },
+      {
+        "source_id": "delivery_2396",
+        "detail": "Performance metrics for ad_140 showing confirmed cost per outcome of $7.97 and failure rate of 8.93%."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Creative inspection details for ad_139."
+      }
+    ],
+    "rationale": "With a budget of $130, we allocate $75 to ad_139 in scope_1396 and $55 to ad_140 in scope_1397, fully exhausting the available budget in accordance with active spend clearances ($75 and $55). Both ads meet the secondary guardrail with verification failure rates below the 12% limit. The proposed creative test evaluating whether a result verification cue improves completed practice runs is currently awaiting approval and cannot be funded immediately as unallocated budget is $0."
+  }
+}

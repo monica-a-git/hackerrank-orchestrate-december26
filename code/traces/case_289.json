@@ -1,0 +1,250 @@
+{
+  "case_id": "case_289",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "summary": "Cursor · Get developers to review their first Cursor agent change"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_289",
+        "as_of": "2026-10-09"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_289",
+        "as_of": "2026-10-09",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 6,
+        "scope_ad_pairs": 6,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_289",
+        "as_of": "2026-10-09"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_29",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_289",
+        "ad_id": "ad_135"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_289",
+        "ad_id": "ad_136"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11070,
+      "cached_input_tokens": 0,
+      "output_tokens": 1353,
+      "thinking_tokens": 0,
+      "latency_ms": 3727.24,
+      "estimated_standard_cost_usd": 0.0016482,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_289",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_822"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_821"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 116
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 80
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_821"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 336
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 48
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_822"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 244
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 44
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_822"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 340
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 96
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_289",
+        "detail": "Client request specifying USD 125 budget and target success events."
+      },
+      {
+        "source_id": "campaign_29",
+        "detail": "Campaign brief for Cursor reviewing agent changes."
+      },
+      {
+        "source_id": "scope_821",
+        "detail": "Scope 821 (Northeast mobile iOS) has effective max spend of USD 0.0."
+      },
+      {
+        "source_id": "scope_822",
+        "detail": "Scope 822 (Northeast desktop web) has effective max spend of USD 125.0."
+      },
+      {
+        "source_id": "delivery_1579",
+        "detail": "Ad 136 on scope 822 achieved the lowest cost per outcome of USD 3.11."
+      }
+    ],
+    "rationale": "The next spend should be backed by ad_136 in scope_822 (US Northeast desktop/web), which delivered the most efficient qualified cost per outcome at $3.11 while maintaining a failure rate of 9.41% (within the 12% limit). Scope_821 is excluded because its max spend cap is USD 0.0, and scope_823 is ineligible. The entire $125 budget is therefore allocated to ad_136 on scope_822."
+  }
+}

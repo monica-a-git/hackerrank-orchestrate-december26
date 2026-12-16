@@ -1,0 +1,256 @@
+{
+  "case_id": "case_552",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "summary": "DraftKings · Get football fans through their first app session"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_552",
+        "as_of": "2026-09-16"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_552",
+        "as_of": "2026-09-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_552",
+        "as_of": "2026-09-16"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_14",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_552",
+        "ad_id": "ad_63"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_552",
+        "ad_id": "ad_64"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 8703,
+      "cached_input_tokens": 0,
+      "output_tokens": 1418,
+      "thinking_tokens": 0,
+      "latency_ms": 3098.18,
+      "estimated_standard_cost_usd": 0.0014375,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_552",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1013"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1014"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 35,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1013"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 546
+        },
+        "spend_usd": 1118.74,
+        "qualifying_outcomes": 210
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1013"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 1150
+        },
+        "spend_usd": 1118.74,
+        "qualifying_outcomes": 126
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1014"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 742
+        },
+        "spend_usd": 1188.6,
+        "qualifying_outcomes": 84
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_552",
+        "detail": "Client request and parameters for case_552."
+      },
+      {
+        "source_id": "campaign_14",
+        "detail": "Campaign brief outlining success criteria and budget guidelines."
+      },
+      {
+        "source_id": "scope_1013",
+        "detail": "Scope 1013 approved for US designated area A with max spend limit."
+      },
+      {
+        "source_id": "scope_1014",
+        "detail": "Scope 1014 approved for US designated area B with max spend limit."
+      },
+      {
+        "source_id": "ad-limit_424",
+        "detail": "Placement approval limit for ad_63 in scope_1013."
+      },
+      {
+        "source_id": "ad-limit_425",
+        "detail": "Placement approval limit for ad_64 in scope_1013."
+      },
+      {
+        "source_id": "delivery_1858",
+        "detail": "Performance delivery record for ad_63 in scope_1013 showing confirmed cost per outcome of $5.33."
+      },
+      {
+        "source_id": "delivery_1859",
+        "detail": "Performance delivery record for ad_64 in scope_1013 showing confirmed cost per outcome of $8.88."
+      },
+      {
+        "source_id": "delivery_1860",
+        "detail": "Performance delivery record for ad_64 in scope_1014 showing confirmed cost per outcome of $14.15."
+      }
+    ],
+    "rationale": "We fund the top-performing creative variant ad_63 in scope_1013 up to its maximum approved spend of $70 (achieving an efficient cost per eligible first app open of $5.33), and ad_64 in scope_1014 up to its $35 cap. Ad_63 is the superior creative in scope_1013 compared to ad_64 ($8.88 cost per outcome), while ad_64 is allocated to scope_1014 to utilize available room in approved markets where delivery results meet the eligibility criteria (rejection rates well below the 5% limit). This leaves $35 unallocated from the total $140 budget due to strict scope and placement spending caps."
+  }
+}

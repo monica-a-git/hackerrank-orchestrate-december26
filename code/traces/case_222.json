@@ -1,0 +1,255 @@
+{
+  "case_id": "case_222",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "summary": "Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_222",
+        "as_of": "2026-12-19"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_222",
+        "as_of": "2026-12-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_222",
+        "as_of": "2026-12-19"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_11",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_222",
+        "ad_id": "ad_159"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_222",
+        "ad_id": "ad_50"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_222",
+        "ad_id": "ad_51"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 10603,
+      "cached_input_tokens": 0,
+      "output_tokens": 1394,
+      "thinking_tokens": 0,
+      "latency_ms": 3456.24,
+      "estimated_standard_cost_usd": 0.0016179,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_222",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_171"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_171"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2845.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 226
+        },
+        "spend_usd": 742.62,
+        "qualifying_outcomes": 138
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_171"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 1441.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 252
+        },
+        "spend_usd": 742.62,
+        "qualifying_outcomes": 84
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_159",
+        "element": "copy",
+        "proposed_change": "Add the delivery check prompt to the opening copy: 'Check when the Cozy Cottage playset can arrive before ordering.'",
+        "reference": "ad_159 ad_copy",
+        "reason": "Treatment ad_159 generated higher net value per spend, but its secondary delivery rate status is pending settlement.",
+        "source_id": "ad_159"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_222",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy regarding checking delivery before ordering."
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."
+        ],
+        "finding": "Arm B (ad_159) achieved higher net value (USD 2,845.38 vs USD 1,441.38) and more qualifying outcomes (138 vs 84), but its secondary metric (late_gift_delivery_rate) is pending settlement until 2026-12-23, isolating the copy change.",
+        "decision_rule": "Switch budget to ad_159 if net value is higher and late_gift_delivery_rate meets the <=8% limit upon settlement.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_222",
+        "detail": "Client question and constraints for case_222."
+      },
+      {
+        "source_id": "campaign_11",
+        "detail": "Campaign brief for Barnes & Noble."
+      },
+      {
+        "source_id": "scope_171",
+        "detail": "Northeast scope eligibility and max spend."
+      },
+      {
+        "source_id": "delivery_590",
+        "detail": "Control delivery metrics for ad_50."
+      },
+      {
+        "source_id": "delivery_591",
+        "detail": "Treatment delivery metrics for ad_159 with pending secondary status."
+      },
+      {
+        "source_id": "ab-test_222",
+        "detail": "A/B test comparison report between control and treatment ads."
+      },
+      {
+        "source_id": "secondary-report_681",
+        "detail": "Confirmed secondary metric report for ad_50."
+      },
+      {
+        "source_id": "secondary-report_682",
+        "detail": "Pending secondary metric report settling on 2026-12-23 for ad_159."
+      }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_159) in Northeast immediately because its secondary metric (late_gift_delivery_rate) is pending settlement until December 23, 2026—after the decision deadline of December 22, 2026. Per domain rules, placements with pending secondary metrics cannot be funded. Therefore, the USD 125 budget is fully allocated to the verified compliant control ad (ad_50)."
+  }
+}

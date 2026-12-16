@@ -1,0 +1,291 @@
+{
+  "case_id": "case_371",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "summary": "Renault · Get small fleets to a Kangoo test drive"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_371",
+        "as_of": "2026-04-26"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_371",
+        "as_of": "2026-04-26",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 5
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_371",
+        "as_of": "2026-04-26"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_17",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_371",
+        "ad_id": "ad_75"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_371",
+        "ad_id": "ad_76"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_371",
+        "ad_id": "ad_77"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_371",
+        "ad_id": "ad_78"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10456,
+      "cached_input_tokens": 0,
+      "output_tokens": 1468,
+      "thinking_tokens": 0,
+      "latency_ms": 3967.21,
+      "estimated_standard_cost_usd": 0.0016328,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 12133,
+      "cached_input_tokens": 0,
+      "output_tokens": 1468,
+      "thinking_tokens": 0,
+      "latency_ms": 3317.68,
+      "estimated_standard_cost_usd": 0.0018005,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 2 validation errors for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value={'name': 'dealer_no_show_... 27, 'denominator': 192}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.secondary\n  Field required [type=missing, input_value={'ad_variant_id': 'ad_76'...7, 'denominator': 192}}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_371",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1261"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1261"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 175
+        },
+        "spend_usd": 600.88,
+        "qualifying_outcomes": 120
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1261"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 192
+        },
+        "spend_usd": 600.88,
+        "qualifying_outcomes": 88
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "copy and incentive framing",
+        "proposed_change": "Incorporate a clear grant or business-readiness incentive hook inspired by Ford Pro UK's E-Transit Custom ad (ad_78) to highlight practical utility and cost-saving messaging.",
+        "reference": "Ford Pro UK ad copy: 'Eligible for the £5,000 Gov Plug-in Van Grant. Find out more today'",
+        "reason": "Peer ad ad_78 successfully drives high engagement and quote inquiries by pairing real-world twilight cargo bay visuals with direct government grant incentives.",
+        "source_id": "ad_78"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_control",
+          "arm_02_grant_incentive_framing"
+        ],
+        "varied": [
+          "Ad copy and incentive messaging (adding a government grant or workday utility hook inspired by Ford Pro UK)"
+        ],
+        "held_fixed": [
+          "Audience (Greater London owner-operators)",
+          "Placement (Facebook feed mobile iOS)",
+          "Media format (studio van image)"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to arm_02 if cost per attended eligible test drive decreases while maintaining dealer_no_show_rate <= 18%.",
+        "estimated_cost_usd": 200.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_371",
+        "detail": "Client question and budget constraints for campaign_17."
+      },
+      {
+        "source_id": "campaign_17",
+        "detail": "Renault campaign details targeting small fleet buyers in Greater London and West Midlands."
+      },
+      {
+        "source_id": "scope_1261",
+        "detail": "Eligible Greater London mobile iOS scope with a maximum spend cap of USD 155.0."
+      },
+      {
+        "source_id": "scope_1262",
+        "detail": "Ineligible West Midlands scope (eligible=0)."
+      },
+      {
+        "source_id": "delivery_2208",
+        "detail": "Campaign delivery for ad_75 generating 120 qualifying outcomes at USD 5.01 per outcome and 14.29% no-show rate."
+      },
+      {
+        "source_id": "delivery_2209",
+        "detail": "Campaign delivery for ad_76 generating 88 qualifying outcomes at USD 6.83 per outcome."
+      },
+      {
+        "source_id": "delivery_2211",
+        "detail": "Reference extract for Ford Pro UK peer review."
+      },
+      {
+        "source_id": "ad_78",
+        "detail": "Ford Pro UK peer ad featuring E-Transit Custom and grant incentive messaging."
+      }
+    ],
+    "rationale": "Ford Pro UK metrics cannot be used directly to set engagement targets for Renault test drives because peer campaigns measure different outcomes (E-Transit quote enquiries) under separate terms and bundles. Client spend for attended eligible Kangoo E-Tech test drives should remain concentrated on top-performing ad_75 in scope_1261, which yields the lowest cost per outcome (USD 5.01) while comfortably meeting the dealer no-show limit (14.29% <= 18%). Using delivery_2211 as reference, we propose incorporating a grant/incentive framing inspired by Ford Pro UK's ad_78 into a future creative test, though current testing budget is fully utilized by the baseline allocation."
+  }
+}

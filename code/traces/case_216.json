@@ -1,0 +1,292 @@
+{
+  "case_id": "case_216",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "summary": "Samsung · Make the Galaxy switch feel easier"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_216",
+        "as_of": "2026-03-26"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_216",
+        "as_of": "2026-03-26",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_216",
+        "as_of": "2026-03-26"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_09",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_216",
+        "ad_id": "ad_194"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_216",
+        "ad_id": "ad_195"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_216",
+        "ad_id": "ad_44"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_216",
+        "ad_id": "ad_45"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 15876,
+      "cached_input_tokens": 0,
+      "output_tokens": 1704,
+      "thinking_tokens": 0,
+      "latency_ms": 4011.36,
+      "estimated_standard_cost_usd": 0.0022692,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_216",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_194",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 536
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 69
+      },
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 427
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 93
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_195",
+        "element": "video teaser opening",
+        "proposed_change": "Test trimming the initial comedic setup timestamp range 00:00-00:01.7 to focus immediately on product feature validation while preserving the mandatory 'Samsung presents' intro and AirDrop Quick Share demonstration.",
+        "reference": "00:00-00:01.7",
+        "reason": "Segment playback and CTA metrics show strong engagement starting from timestamp 00:01.7 onwards.",
+        "source_id": "video-segment_522"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_216",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm 02 (ad_195) achieved a superior confirmed cost per qualifying outcome of $8.34 compared to Arm 01 (ad_194) at $11.24, with both arms successfully meeting the eligible Fold8 return rate secondary limit of <=10.0% (6.56% and 7.46% respectively).",
+        "decision_rule": "",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_control",
+          "arm_test"
+        ],
+        "varied": [
+          "Opening teaser segment duration (00:00-00:01.7)"
+        ],
+        "held_fixed": [
+          "Audience, placement, offer, destination, CTA, and 'Samsung presents' requirement"
+        ],
+        "finding": "",
+        "decision_rule": "Switch budget to the test arm if cost per retained Fold8 switcher order decreases and eligible Fold8 return rate remains <= 10.0%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_216",
+        "detail": "Client request details for California Fold8 team renewal and constraints."
+      },
+      {
+        "source_id": "campaign_09",
+        "detail": "Campaign brief outlining objectives, success criteria, and budget."
+      },
+      {
+        "source_id": "scope_1169",
+        "detail": "Eligible California scope for Facebook mobile feed."
+      },
+      {
+        "source_id": "ad-limit_783",
+        "detail": "Signed trafficking handoff and placement rules for ad_195."
+      },
+      {
+        "source_id": "ad-limit_784",
+        "detail": "Signed trafficking handoff and placement rules for ad_194."
+      },
+      {
+        "source_id": "ab-test_216",
+        "detail": "Completed A/B test comparing ad_194 and ad_195."
+      },
+      {
+        "source_id": "delivery_2083",
+        "detail": "Delivery and performance record for ad_195."
+      },
+      {
+        "source_id": "delivery_2084",
+        "detail": "Delivery and performance record for ad_194."
+      },
+      {
+        "source_id": "video-segment_522",
+        "detail": "Video segment playback metrics for ad_195 at 00:00-00:01.7."
+      }
+    ],
+    "rationale": "The California Fold8 team should renew ad_195 for the full $160 budget allocation in scope_1169, as it outperformed ad_194 with a confirmed lower cost per retained switcher order ($8.34 vs $11.24) while safely meeting the <=10% return rate limit (6.56%). All observed lift from the completed A/B test (ab-test_216) can be utilized. A follow-up A/B test is proposed to isolate a trimmed opening teaser segment based on video playback metrics (video-segment_522), keeping the approved cue, audience, placement, offer, destination, and CTA strictly fixed."
+  }
+}

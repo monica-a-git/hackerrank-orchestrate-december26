@@ -1,0 +1,255 @@
+{
+  "case_id": "case_61",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "summary": "DraftKings · Get football fans through their first app session"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_61",
+        "as_of": "2026-09-17"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_61",
+        "as_of": "2026-09-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_61",
+        "as_of": "2026-09-17"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_14",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_61",
+        "ad_id": "ad_164"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_61",
+        "ad_id": "ad_63"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_61",
+        "ad_id": "ad_64"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7940,
+      "cached_input_tokens": 0,
+      "output_tokens": 1570,
+      "thinking_tokens": 1305,
+      "latency_ms": 188946.69,
+      "estimated_standard_cost_usd": 0.0095695,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_61",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 360
+        },
+        "spend_usd": 635.16,
+        "qualifying_outcomes": 78
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 264
+        },
+        "spend_usd": 635.16,
+        "qualifying_outcomes": 78
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_64",
+        "element": "ad_copy",
+        "proposed_change": "Test a plainer, step-by-step first-session explainer in the ad copy while keeping the football-season app UI, DraftKings/NFL branding, and mandatory 18+ and responsible gambling disclosures visible.",
+        "reference": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+        "reason": "ad_64 satisfies the football-season first-app-session placement approval, and testing plainer first-session copy isolates whether clearer onboarding expectations improve eligible attributed first app opens.",
+        "source_id": "ad_64"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_64 (current copy)",
+          "ad_64 (plain first-session explainer copy)"
+        ],
+        "varied": [
+          "Ad copy explaining the first app session more plainly"
+        ],
+        "held_fixed": [
+          "scope_1087 (US designated area A, Facebook mobile iOS, 18+)",
+          "football-season-app-1321092556798997.jpg creative",
+          "DraftKings and NFL branding plus 18+ and responsible gambling disclosures",
+          "Install Now CTA",
+          "budget"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the plainer first-session explainer copy if it achieves a lower cost_per_outcome (USD per eligible_attributed_first_app_open) than the current ad_64 copy while keeping install_eligibility_rejection_rate <= 5%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_61",
+        "detail": "Case budget is $140 with cost_per_outcome objective and <= 5% install_eligibility_rejection_rate guardrail."
+      },
+      {
+        "source_id": "scope_1087",
+        "detail": "Eligible US designated area A Facebook mobile iOS scope with $140 max_spend_usd."
+      },
+      {
+        "source_id": "ad_64",
+        "detail": "Uses football-season-app creative and first-session explainer copy, meeting placement approval; keep NFL/DraftKings branding, app UI, and 18+ responsible gambling disclosures visible."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Uses Battle Royale creative rather than football-season first-app-session explainer, so it does not meet placement approval."
+      },
+      {
+        "source_id": "delivery_1969",
+        "detail": "ad_64 in scope_1087 delivered $635.16 spend and 78 eligible attributed first app opens ($8.14 cost_per_outcome)."
+      },
+      {
+        "source_id": "outcome-report_4138",
+        "detail": "Confirms 78 eligible_attributed_first_app_open outcomes for ad_64 in scope_1087."
+      },
+      {
+        "source_id": "secondary-report_2036",
+        "detail": "Confirms 2.27% (6/264) install_eligibility_rejection_rate for ad_64 in scope_1087, passing <= 5%."
+      }
+    ],
+    "rationale": "Fund ad_64 in scope_1087 for the full $140 budget because it is the only eligible ad that meets the football-season first-app-session explainer placement requirement (whereas ad_63 promotes Battle Royale) while passing the <= 5% install_eligibility_rejection_rate guardrail at 2.27% (6/264) with $8.14 cost_per_outcome. Keep the DraftKings and NFL branding, the smartphone NFL Play-Action lineup UI, and the mandatory 18+ and responsible gambling disclosures (including NY/CT hotlines and average net winnings fine print) visible. To test whether explaining the first session more plainly improves verified opens, run a controlled A/B test comparing ad_64's current copy against plainer first-session explainer copy while holding the image, disclosures, and scope_1087 fixed."
+  }
+}

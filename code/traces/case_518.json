@@ -1,0 +1,208 @@
+{
+  "case_id": "case_518",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "summary": "Hershey’s · Sell the new HERSHEY’S Creme Bars"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_518",
+        "as_of": "2026-05-07"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_518",
+        "as_of": "2026-05-07",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_518",
+        "as_of": "2026-05-07"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_27",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_518",
+        "ad_id": "ad_127"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_518",
+        "ad_id": "ad_128"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9590,
+      "cached_input_tokens": 0,
+      "output_tokens": 1071,
+      "thinking_tokens": 0,
+      "latency_ms": 3100.21,
+      "estimated_standard_cost_usd": 0.0013874,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_518",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 70.95,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 572
+        },
+        "spend_usd": 630.14,
+        "qualifying_outcomes": 126
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 50.6,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 469
+        },
+        "spend_usd": 630.14,
+        "qualifying_outcomes": 154
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_518",
+        "detail": "Client question and parameters specifying full-budget mutually exclusive reservations for Northeast placements."
+      },
+      {
+        "source_id": "ad-limit_764",
+        "detail": "Signed finance terms for ad_127 offering $8.15 contribution per order before incentive for the $160 booking."
+      },
+      {
+        "source_id": "ad-limit_766",
+        "detail": "Signed finance terms for ad_128 offering $6.10 contribution per order before incentive for the $160 booking."
+      },
+      {
+        "source_id": "delivery_1218",
+        "detail": "Historical performance for ad_127 in scope_594 with 126 outcomes on $630.14 spend."
+      },
+      {
+        "source_id": "delivery_1219",
+        "detail": "Historical performance for ad_128 in scope_594 with 154 outcomes on $630.14 spend."
+      },
+      {
+        "source_id": "secondary-report_1287",
+        "detail": "Confirmed substitution rate for ad_127 meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_1288",
+        "detail": "Confirmed substitution rate for ad_128 meeting the <=10% limit."
+      }
+    ],
+    "rationale": "Both ad options meet the confirmed secondary substitution rate limit of 10% in scope_594. Projecting whole qualifying outcomes by multiplying the $160 reservation price by historical outcomes per dollar and rounding down yields 31 outcomes for ad_127 (projected net value: $70.95) and 39 outcomes for ad_128 (projected net value: $50.60). Ad_127 offers the larger positive net contribution ($70.95 vs $50.60), so the full $160 budget is allocated to ad_127."
+  }
+}

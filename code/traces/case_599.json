@@ -1,0 +1,222 @@
+{
+  "case_id": "case_599",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "summary": "Fanout · Publish the first cross-post"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_599",
+        "as_of": "2026-04-09"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_599",
+        "as_of": "2026-04-09",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_599",
+        "as_of": "2026-04-09"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_13",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_599",
+        "ad_id": "ad_58"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_599",
+        "ad_id": "ad_59"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_599",
+        "ad_id": "ad_61"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 6904,
+      "cached_input_tokens": 0,
+      "output_tokens": 968,
+      "thinking_tokens": 0,
+      "latency_ms": 2399.9,
+      "estimated_standard_cost_usd": 0.0010776,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_599",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 434
+        },
+        "spend_usd": 581.98,
+        "qualifying_outcomes": 105
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 427
+        },
+        "spend_usd": 581.98,
+        "qualifying_outcomes": 105
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_58",
+        "element": "ad_copy",
+        "proposed_change": "Ensure copy strictly uses calendar-first text proof with no checklist items.",
+        "reference": "Schedule a test post\nOpen on the calendar",
+        "reason": "Placement approval requires calendar-first text proof with no checklist.",
+        "source_id": "ad_58"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_599",
+        "detail": "Client question and placement rules specifying calendar-first text proof with no checklist."
+      },
+      {
+        "source_id": "scope_1358",
+        "detail": "Eligible US Eastern scope with $135 max spend limit."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Compliant text-only ad matching calendar-first text proof without a checklist."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Ad containing checklist items which violates the placement approval rule."
+      },
+      {
+        "source_id": "delivery_2342",
+        "detail": "Confirmed historical performance for ad_58 meeting failure rate limits."
+      }
+    ],
+    "rationale": "Under the placement approval rule requiring calendar-first text proof with no checklist, ad_58 is the only fully compliant existing ad to fund in scope_1358 (ad_61 includes an unapproved checklist). Ad_58 should be fully funded up to the $135 scope limit, keeping the calendar-first copy visible while omitting checklists and publishing statuses from the creative copy instruction."
+  }
+}

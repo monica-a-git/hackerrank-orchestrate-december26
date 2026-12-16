@@ -1,0 +1,229 @@
+{
+  "case_id": "case_413",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-09",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "summary": "Hershey’s · Sell the new HERSHEY’S Creme Bars"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_413",
+        "as_of": "2026-05-09"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_413",
+        "as_of": "2026-05-09",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_413",
+        "as_of": "2026-05-09"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_27",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_413",
+        "ad_id": "ad_127"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_413",
+        "ad_id": "ad_128"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8820,
+      "cached_input_tokens": 2025,
+      "output_tokens": 952,
+      "thinking_tokens": 0,
+      "latency_ms": 2583.14,
+      "estimated_standard_cost_usd": 0.00111093,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 9836,
+      "cached_input_tokens": 2027,
+      "output_tokens": 951,
+      "thinking_tokens": 0,
+      "latency_ms": 2547.25,
+      "estimated_standard_cost_usd": 0.00121198,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "decision_metrics scope 'scope_1284`' does not belong to case 'case_413'"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_413",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1284"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1284"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 333
+        },
+        "spend_usd": 923.49,
+        "qualifying_outcomes": 198
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1284"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 448
+        },
+        "spend_usd": 923.49,
+        "qualifying_outcomes": 162
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_413",
+        "detail": "Client request and parameters for reviewing past campaign reports and spending budget."
+      },
+      {
+        "source_id": "delivery_2244",
+        "detail": "Reference extract delivery_2244 reviewed for Northeast region showing unavailable outcomes."
+      },
+      {
+        "source_id": "delivery_2241",
+        "detail": "Eligible delivery 2241 in scope_1284 for ad_127 with confirmed cost per outcome of $4.66."
+      },
+      {
+        "source_id": "delivery_2242",
+        "detail": "Eligible delivery 2242 in scope_1284 for ad_128 with confirmed cost per outcome of $5.70."
+      },
+      {
+        "source_id": "scope_1284",
+        "detail": "Active and eligible scope for Northeast audience with max spend limit of $160.0."
+      }
+    ],
+    "rationale": "A past campaign report (such as delivery_2244) is not a fully usable live benchmark due to incomplete session export windows and unavailable outcome data, but historical regional data confirms ad_127 outperforms ad_128 in scope_1284 with a lower cost per outcome ($4.66 vs $5.70) while meeting the substitution rate limit (<10%). Therefore, the entire $160 budget is allocated to ad_127 within scope_1284. No peer deliveries or unverified benchmarks are used for direct campaign funding."
+  }
+}

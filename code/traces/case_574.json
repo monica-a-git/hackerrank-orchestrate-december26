@@ -1,0 +1,225 @@
+{
+  "case_id": "case_574",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "summary": "DailyObjects · Sell the Stack Leatherette case"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_574",
+        "as_of": "2026-05-14"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_574",
+        "as_of": "2026-05-14",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_574",
+        "as_of": "2026-05-14"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_07",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_574",
+        "ad_id": "ad_33"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_574",
+        "ad_id": "ad_34"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8386,
+      "cached_input_tokens": 0,
+      "output_tokens": 990,
+      "thinking_tokens": 0,
+      "latency_ms": 2356.99,
+      "estimated_standard_cost_usd": 0.0012346,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9584,
+      "cached_input_tokens": 0,
+      "output_tokens": 990,
+      "thinking_tokens": 0,
+      "latency_ms": 2412.35,
+      "estimated_standard_cost_usd": 0.0013544,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 2 validation errors for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value={'name': 'eligible_case_r... 40, 'denominator': 560}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.secondary\n  Field required [type=missing, input_value={'ad_variant_id': 'ad_34'...0, 'denominator': 560}}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_574",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1027"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1027"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 5.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 280
+        },
+        "spend_usd": 618.48,
+        "qualifying_outcomes": 136
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1028"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 560
+        },
+        "spend_usd": 618.48,
+        "qualifying_outcomes": 88
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_574",
+        "detail": "Client request and parameters for case 574."
+      },
+      {
+        "source_id": "scope_1027",
+        "detail": "Mumbai scope eligible for Stack Leatherette campaign."
+      },
+      {
+        "source_id": "scope_1028",
+        "detail": "Delhi NCR scope eligible for Stack Leatherette campaign."
+      },
+      {
+        "source_id": "ad-limit_447",
+        "detail": "Active spending limit of USD 150 for ad_33 on scope_1027."
+      },
+      {
+        "source_id": "delivery_1875",
+        "detail": "Historical delivery and performance metrics for ad_33 in Mumbai showing confirmed cost per outcome of USD 4.55 and return rate of 5.71%."
+      },
+      {
+        "source_id": "delivery_1876",
+        "detail": "Historical delivery and performance metrics for ad_34 in Delhi NCR showing confirmed cost per outcome of USD 7.03 and return rate of 7.14%."
+      }
+    ],
+    "rationale": "Based on the client request and active operational caps, we can allocate the full USD 150 budget to ad_33 in Mumbai (scope_1027), which yields the most efficient confirmed cost per retained eligible case order at USD 4.55 while comfortably meeting the return rate guardrail of 5.71% versus the 10% limit. Delhi NCR (scope_1028) is excluded from this allocation because the entire USD 150 request budget is fully absorbed by the higher-performing Mumbai scope under its active ad limit (ad-limit_447)."
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "case_id": "case_526",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "summary": "PUMA · Turn early-access interest into a first PUMA app order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_526",
+        "as_of": "2026-10-15"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_526",
+        "as_of": "2026-10-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_526",
+        "as_of": "2026-10-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_21",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_526",
+        "ad_id": "ad_97"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_526",
+        "ad_id": "ad_98"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8178,
+      "cached_input_tokens": 2023,
+      "output_tokens": 1377,
+      "thinking_tokens": 0,
+      "latency_ms": 3119.11,
+      "estimated_standard_cost_usd": 0.00121688,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_526",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 561
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 154
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 834
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 88
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 352
+        },
+        "spend_usd": 960.41,
+        "qualifying_outcomes": 55
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_526",
+        "detail": "Client request and budget constraints for campaign_21."
+      },
+      {
+        "source_id": "campaign_21",
+        "detail": "Campaign brief targeting early-access mobile shoppers in Colorado and Texas."
+      },
+      {
+        "source_id": "scope_990",
+        "detail": "Colorado scope with $65 max spend."
+      },
+      {
+        "source_id": "scope_991",
+        "detail": "Texas scope with $35 max spend."
+      },
+      {
+        "source_id": "delivery_1822",
+        "detail": "Ad 97 delivery in Colorado showing superior cost per outcome ($5.87) and 5.88% uninstall rate."
+      },
+      {
+        "source_id": "delivery_1821",
+        "detail": "Ad 98 delivery in Colorado showing $10.27 cost per outcome."
+      },
+      {
+        "source_id": "delivery_1823",
+        "detail": "Ad 98 delivery in Texas showing $17.46 cost per outcome."
+      },
+      {
+        "source_id": "ad-limit_407",
+        "detail": "Placement approval for ad_97 in scope_990 capped at $65."
+      },
+      {
+        "source_id": "ad-limit_406",
+        "detail": "Placement approval for ad_98 in scope_990 capped at $65."
+      }
+    ],
+    "rationale": "The latest performance deck and delivery records credit creative variant ad_97 for outperforming ad_98 in Colorado (scope_990), achieving a superior cost per fulfilled first app order of $5.87 versus $10.27, while successfully meeting the secondary seven-day uninstall rate limit. Accordingly, we fund ad_97 up to its $65 limit in Colorado (scope_990) and fund ad_98 up to its $35 limit in Texas (scope_991), utilizing the available room in each approved market where delivery-level results support it. This totals $100 in allocations out of the $130 budget, leaving $30 unallocated."
+  }
+}

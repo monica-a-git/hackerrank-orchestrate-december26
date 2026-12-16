@@ -1,0 +1,222 @@
+{
+  "case_id": "case_303",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "summary": "DailyObjects · Sell the Stack Leatherette case"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_303",
+        "as_of": "2026-05-15"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_303",
+        "as_of": "2026-05-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_303",
+        "as_of": "2026-05-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_07",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_303",
+        "ad_id": "ad_153"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_303",
+        "ad_id": "ad_33"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_303",
+        "ad_id": "ad_34"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 11027,
+      "cached_input_tokens": 0,
+      "output_tokens": 1009,
+      "thinking_tokens": 0,
+      "latency_ms": 2778.23,
+      "estimated_standard_cost_usd": 0.0015063,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_303",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 350
+        },
+        "spend_usd": 495.46,
+        "qualifying_outcomes": 112
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 371
+        },
+        "spend_usd": 495.46,
+        "qualifying_outcomes": 112
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_33",
+        "element": "carousel",
+        "proposed_change": "Start on the card showing several case colors and keep a later dark-red in-hand frame.",
+        "reference": "Slide 1 (multi-color stack) and Slide 3 (deep red in-hand frame)",
+        "reason": "Placement booking terms require starting on color choices before fit details.",
+        "source_id": "ad_33"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_303",
+        "detail": "Client request for Mumbai slot allocation and creative placement."
+      },
+      {
+        "source_id": "scope_1225",
+        "detail": "Eligible Mumbai scope with USD 150 max spend."
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Carousel ad variant meeting criteria under the swipe inventory gallery sign-off."
+      },
+      {
+        "source_id": "ad-limit_668",
+        "detail": "Active ad limit specifying that swipe inventory requires starting on the full color gallery card followed by the dark-red in-hand frame."
+      },
+      {
+        "source_id": "delivery_2160",
+        "detail": "Confirmed historical performance and return rate for ad_33."
+      }
+    ],
+    "rationale": "We can use the existing carousel gallery (ad_33) rather than the stand-alone tile (ad_34), provided it starts on the card showing several case colors and keeps a later dark-red in-hand frame per the active swipe inventory sign-off. Allocating the full USD 150 budget to ad_33 in the Mumbai scope (scope_1225) satisfies all placement rules while maintaining strong confirmed performance and a return rate well within the 10% limit."
+  }
+}

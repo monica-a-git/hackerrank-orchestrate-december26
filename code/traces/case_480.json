@@ -1,0 +1,196 @@
+{
+  "case_id": "case_480",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-08",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "summary": "Fanout · Publish the first cross-post"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_480",
+        "as_of": "2026-04-08"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_480",
+        "as_of": "2026-04-08",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_480",
+        "as_of": "2026-04-08"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_13",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_480",
+        "ad_id": "ad_58"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_480",
+        "ad_id": "ad_61"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 6927,
+      "cached_input_tokens": 0,
+      "output_tokens": 857,
+      "thinking_tokens": 0,
+      "latency_ms": 2420.2,
+      "estimated_standard_cost_usd": 0.0010355,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_480",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_955"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_955"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 320
+        },
+        "spend_usd": 392.72,
+        "qualifying_outcomes": 76
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_956"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 304
+        },
+        "spend_usd": 392.72,
+        "qualifying_outcomes": 52
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_480",
+        "detail": "Client request for $135 budget allocation for first verified two-channel cross-posts."
+      },
+      {
+        "source_id": "scope_955",
+        "detail": "US Eastern scope for Fanout composer setup prompt."
+      },
+      {
+        "source_id": "ad-limit_379",
+        "detail": "Active operations approval for ad_58 in scope_955 with max spend of $135.0."
+      },
+      {
+        "source_id": "delivery_1773",
+        "detail": "Historical performance for ad_58 showing confirmed cost per outcome of $5.17 and failure rate of 8.75%."
+      }
+    ],
+    "rationale": "With a total available budget of $135 USD, the full amount is allocated to ad_58 in scope_955 (US Eastern), which satisfies all secondary failure rate guardrails and provides the most efficient confirmed cost per outcome ($5.17). Scope_956 (ad_61) is left unallocated because the total budget is fully exhausted by the primary high-performing scope. Future announced limits effective after the operating cutoff are not utilized."
+  }
+}

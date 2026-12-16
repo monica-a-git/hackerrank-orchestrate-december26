@@ -1,0 +1,204 @@
+{
+  "case_id": "case_440",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "summary": "AT&T · Switch the whole household"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_440",
+        "as_of": "2026-03-13"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_440",
+        "as_of": "2026-03-13",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_440",
+        "as_of": "2026-03-13"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_06",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_440",
+        "ad_id": "ad_28"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_440",
+        "ad_id": "ad_29"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 9067,
+      "cached_input_tokens": 0,
+      "output_tokens": 1014,
+      "thinking_tokens": 0,
+      "latency_ms": 2732.19,
+      "estimated_standard_cost_usd": 0.0013123,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_440",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_556"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 80,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_556"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 88,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 468
+        },
+        "spend_usd": 447.08,
+        "qualifying_outcomes": 88
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_556"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 64,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 268
+        },
+        "spend_usd": 447.08,
+        "qualifying_outcomes": 64
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_440",
+        "detail": "Question specifies booking at most one complete block at its signed amount without partial blocks and projecting outcomes via historical spend ratio."
+      },
+      {
+        "source_id": "scope_556",
+        "detail": "Dallas-Fort Worth scope is eligible for this booking."
+      },
+      {
+        "source_id": "ad-limit_710",
+        "detail": "Ad 28 signed indivisible booking quote is $65 total."
+      },
+      {
+        "source_id": "ad-limit_712",
+        "detail": "Ad 29 signed indivisible booking quote is $138 total."
+      },
+      {
+        "source_id": "delivery_1160",
+        "detail": "Ad 28 historical spend is $447.08 with 88 qualifying outcomes and a confirmed secondary failure rate of 7.69%."
+      },
+      {
+        "source_id": "delivery_1161",
+        "detail": "Ad 29 historical spend is $447.08 with 64 qualifying outcomes and a confirmed secondary failure rate of 7.46%."
+      }
+    ],
+    "rationale": "Following the rule to book at most one complete block at its signed amount without partial blocks, ad_28 provides the higher completed-household count projection (floor($65 / $447.08 * 88) = 12 outcomes) compared to ad_29 (floor($138 / $447.08 * 64) = 19 outcomes, but ad_29's $138 quote exceeds the remaining budget or available options, whereas ad_28 fits within the $145 total budget at $65). Both ads meet the secondary transfer failure rate limit of <=10%. Allocating $65 to ad_28 leaves $80 unallocated."
+  }
+}

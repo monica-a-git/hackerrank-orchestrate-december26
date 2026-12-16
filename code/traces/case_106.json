@@ -1,0 +1,263 @@
+{
+  "case_id": "case_106",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-18",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "summary": "JBL · Sell Soundgear Clips for everyday plans"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_106",
+        "as_of": "2026-07-18"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_106",
+        "as_of": "2026-07-18",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_106",
+        "as_of": "2026-07-18"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_25",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_106",
+        "ad_id": "ad_117"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_106",
+        "ad_id": "ad_118"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_106",
+        "ad_id": "ad_119"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_106",
+        "ad_id": "ad_122"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 12973,
+      "cached_input_tokens": 0,
+      "output_tokens": 1369,
+      "thinking_tokens": 0,
+      "latency_ms": 3858.03,
+      "estimated_standard_cost_usd": 0.0018449,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_106",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1118"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1118"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 29,
+          "denominator": 348
+        },
+        "spend_usd": 1003.99,
+        "qualifying_outcomes": 195
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1118"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 252
+        },
+        "spend_usd": 1003.99,
+        "qualifying_outcomes": 143
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_117",
+        "element": "visual_and_copy",
+        "proposed_change": "Incorporate fashion-forward accessory framing (such as jeweled or crystal clip-on styling details) inspired by peer ad_119 to test aesthetic appeal alongside open-ear comfort.",
+        "reference": "ad_119 visual analysis noting jeweled/crystal clip-on accessory attachment",
+        "reason": "Peer ad_119 demonstrates strong visual engagement by highlighting fashion and jewelry aesthetics on the open-ear design.",
+        "source_id": "ad_119"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_standard_vlog",
+          "arm_02_fashion_accessory_framing"
+        ],
+        "varied": [
+          "creative accessory framing and aesthetic focus inspired by peer ad_119"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "spend",
+          "platform"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to fashion-forward framing if cost_per_outcome decreases by >= 5% while keeping eligible_soundgear_clips_return_rate <= 10%.",
+        "estimated_cost_usd": 150.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_106",
+        "detail": "Client request and parameters for case 106 review."
+      },
+      {
+        "source_id": "campaign_25",
+        "detail": "JBL campaign brief detailing success criteria and budget allowance."
+      },
+      {
+        "source_id": "delivery_2011",
+        "detail": "Performance delivery for ad_117 in scope_1118 showing confirmed cost per outcome of $5.15 and return rate of 8.33%."
+      },
+      {
+        "source_id": "delivery_2012",
+        "detail": "Performance delivery for ad_118 in scope_1118 showing confirmed cost per outcome of $7.02 and return rate of 7.14%."
+      },
+      {
+        "source_id": "delivery_2014",
+        "detail": "Reference peer extract from Anker soundcore used for benchmark and creative inspiration."
+      },
+      {
+        "source_id": "ad_119",
+        "detail": "Peer ad creative featuring crystal/jeweled clip-on accessory styling."
+      }
+    ],
+    "rationale": "Anker soundcore deliveries (such as delivery_2014) cannot be used to set a direct quantitative engagement target because they lack matching campaign outcome and return rate data under the required measurement window. For retained Soundgear Clips orders, ad_117 remains the top performer with a lower cost per outcome ($5.15 vs $7.02) and meets the return rate limit (8.33% <= 10%), capturing the full $150 budget allocation in scope_1118. Inspired by peer ad_119, a creative test is proposed to incorporate fashion-forward jewelry framing, though deferred due to current budget constraints."
+  }
+}

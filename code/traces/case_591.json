@@ -1,0 +1,252 @@
+{
+  "case_id": "case_591",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "summary": "Bose · Sell the Bose Coastal Collection before it sells out"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_591",
+        "as_of": "2026-06-18"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_591",
+        "as_of": "2026-06-18",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_591",
+        "as_of": "2026-06-18"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_26",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_591",
+        "ad_id": "ad_123"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_591",
+        "ad_id": "ad_124"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8789,
+      "cached_input_tokens": 0,
+      "output_tokens": 1343,
+      "thinking_tokens": 0,
+      "latency_ms": 4246.72,
+      "estimated_standard_cost_usd": 0.0014161,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_591",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1039"
+        },
+        "allocation_usd": 77
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1040"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 43,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1039"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3338.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 58,
+          "denominator": 928
+        },
+        "spend_usd": 1281.28,
+        "qualifying_outcomes": 110
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1039"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 6110.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 486
+        },
+        "spend_usd": 1281.28,
+        "qualifying_outcomes": 176
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1040"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 1872.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 704
+        },
+        "spend_usd": 1361.36,
+        "qualifying_outcomes": 77
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_124",
+        "element": "video",
+        "proposed_change": "Test a version with a spoken voiceover highlighting the 'Coastal' limited-edition scarcity to improve conversion rate.",
+        "reference": "00:00-00:12",
+        "reason": "Current video relies on instrumental music; adding a voiceover could clarify the limited-edition offer.",
+        "source_id": "ad_124"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Instrumental)",
+          "Test (Voiceover)"
+        ],
+        "varied": [
+          "Audio track"
+        ],
+        "held_fixed": [
+          "Visuals",
+          "Copy",
+          "Placement"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to voiceover if net_value_per_spend_usd increases while maintaining return_rate <= 8%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 43,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_1890",
+        "detail": "ad_124 in scope_1039 shows superior net_value_per_spend_usd (4.77) compared to ad_123 (2.61)."
+      },
+      {
+        "source_id": "ad-limit_464",
+        "detail": "ad_124 is approved for scope_1039 with a max spend of 77 USD."
+      }
+    ],
+    "rationale": "Ad_124 is the top-performing creative across all metrics, delivering a significantly higher net value per dollar spent than ad_123. I have allocated the maximum allowable budget to ad_124 in both approved markets (scope_1039 and scope_1040) to maximize returns. The remaining budget is unallocated as no other eligible, high-performing variants are available for these specific scopes."
+  }
+}

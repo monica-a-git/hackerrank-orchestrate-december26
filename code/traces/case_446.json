@@ -1,0 +1,371 @@
+{
+  "case_id": "case_446",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "summary": "CHAGEE · Sell the new tiramisu teas"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_446",
+        "as_of": "2026-07-22"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_446",
+        "as_of": "2026-07-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 2
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_446",
+        "as_of": "2026-07-22"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_22",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_446",
+        "ad_id": "ad_101"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_446",
+        "ad_id": "ad_102"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_446",
+        "ad_id": "ad_103"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_446",
+        "ad_id": "ad_104"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_446",
+        "ad_id": "ad_105"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_446",
+        "ad_id": "ad_106"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_446",
+        "ad_id": "ad_175"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_446",
+        "ad_id": "ad_176"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 2,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 13300,
+      "cached_input_tokens": 2032,
+      "output_tokens": 1744,
+      "thinking_tokens": 0,
+      "latency_ms": 4388.37,
+      "estimated_standard_cost_usd": 0.0018752,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_446",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "allocation_usd": 51.0
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_324"
+        },
+        "allocation_usd": 71.0
+      }
+    ],
+    "unallocated_budget_usd": 54.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 56
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 28
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 48
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 21
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_324"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 45
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 15
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "image",
+        "proposed_change": "Increase the product crop size around the Da Hong Pao oolong tiramisu drink to test whether a larger product framing improves order and collection rates.",
+        "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "reason": "To evaluate if a larger visual product crop helps users place and collect oolong tiramisu drink orders.",
+        "source_id": "ad_102"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm 1: Standard product crop (ad_102)",
+          "Arm 2: Larger product crop"
+        ],
+        "varied": [
+          "Product crop size on the Da Hong Pao oolong tiramisu creative"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the larger product crop if it achieves a lower cost per fulfilled tiramisu order while maintaining a paid pickup cancellation rate <= 8.0%.",
+        "estimated_cost_usd": 54.0,
+        "available_for_test_usd": 54.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_446",
+        "detail": "Client request and parameters for CHAGEE tiramisu drinks test and rollout budget."
+      },
+      {
+        "source_id": "campaign_22",
+        "detail": "Campaign brief for selling featured matcha and Da Hong Pao oolong tiramisu drinks."
+      },
+      {
+        "source_id": "scope_323",
+        "detail": "Los Angeles scope details and eligibility."
+      },
+      {
+        "source_id": "scope_324",
+        "detail": "Orange County scope details and eligibility."
+      },
+      {
+        "source_id": "ad-limit_64",
+        "detail": "Signed placement clearance for ad_102 in Los Angeles capped at $51.0."
+      },
+      {
+        "source_id": "delivery_804",
+        "detail": "Delivery metrics for ad_102 in Los Angeles confirming guardrails met."
+      },
+      {
+        "source_id": "delivery_805",
+        "detail": "Delivery metrics for ad_101 in Orange County confirming guardrails met."
+      },
+      {
+        "source_id": "delivery_806",
+        "detail": "Delivery metrics for ad_101 in Los Angeles showing cancellation rate exceeded limits."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Ad variant featuring Da Hong Pao oolong tiramisu."
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Ad variant featuring matcha tiramisu."
+      }
+    ],
+    "rationale": "Rollout allocations fund the approved compliant placements in Los Angeles (ad_102 up to its $51 governing cap) and Orange County (ad_101 up to its $71 scope cap), omitting ad_101 in LA because its cancellation rate of 10.71% violated the 8% guardrail. The remaining unallocated budget of $54 fully supports a proposed A/B test comparing a larger product crop on the Da Hong Pao oolong tiramisu ad across two arms at $27 each, fitting both the $176 total budget and the July 24 decision deadline."
+  }
+}

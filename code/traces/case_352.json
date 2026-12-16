@@ -1,0 +1,284 @@
+{
+  "case_id": "case_352",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "summary": "AT&T · Switch the whole household"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_352",
+        "as_of": "2026-03-11"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_352",
+        "as_of": "2026-03-11",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_352",
+        "as_of": "2026-03-11"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_06",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_352",
+        "ad_id": "ad_28"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_352",
+        "ad_id": "ad_29"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8462,
+      "cached_input_tokens": 2024,
+      "output_tokens": 1693,
+      "thinking_tokens": 0,
+      "latency_ms": 4066.75,
+      "estimated_standard_cost_usd": 0.0013716,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_352",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_299"
+        },
+        "allocation_usd": 69.0
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_300"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "unallocated_budget_usd": 71.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_299"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 53
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 26
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_299"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 61
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 33
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_300"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 51
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 21
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_28",
+        "element": "copy and messaging framework",
+        "proposed_change": "Test an early-qualification framing or streamlined port-status checklist targeting households with fewer than four eligible lines to accelerate switching and reduce transfer failures.",
+        "reference": "Bring four eligible phones and see whether your household qualifies...",
+        "reason": "Addresses interest from households with fewer than four eligible phones while keeping transfer failure rates below the 10% limit.",
+        "source_id": "ad_28"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm 1: Standard four-line requirement",
+          "Arm 2: Streamlined early-qualification checklist for households with fewer active lines"
+        ],
+        "varied": [
+          "Households qualification criteria and port-status guidance"
+        ],
+        "held_fixed": [
+          "Audience region (Dallas–Fort Worth)",
+          "Platform",
+          "Creative baseline and media spend"
+        ],
+        "finding": "",
+        "decision_rule": "Switch rollout preference to the early-qualification creative if cost per qualifying outcome decreases and number_transfer_failure_rate remains <= 10%.",
+        "estimated_cost_usd": 71.0,
+        "available_for_test_usd": 71.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_352",
+        "detail": "Client request and parameters for budget allocation and test recommendation."
+      },
+      {
+        "source_id": "campaign_06",
+        "detail": "Campaign brief outlining success criteria and spending guidelines."
+      },
+      {
+        "source_id": "scope_299",
+        "detail": "Dallas-Fort Worth scope details and caps."
+      },
+      {
+        "source_id": "scope_300",
+        "detail": "Houston scope details and caps."
+      },
+      {
+        "source_id": "ad-limit_28",
+        "detail": "Signed placement clearance cap of USD 69 for ad_28 in scope_299."
+      },
+      {
+        "source_id": "delivery_768",
+        "detail": "Confirmed performance metrics for ad_28 in scope_299."
+      },
+      {
+        "source_id": "delivery_769",
+        "detail": "Confirmed performance metrics for ad_29 in scope_300."
+      },
+      {
+        "source_id": "delivery_770",
+        "detail": "ad_29 in scope_299 exceeded the secondary limit for number_transfer_failure_rate."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Creative inspection for ad_28."
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Creative inspection for ad_29."
+      }
+    ],
+    "rationale": "Rollout allocations fully fund approved placements in Dallas–Fort Worth (ad_28 at $69, respecting its active ad limit) and Houston (ad_29 at $75, respecting scope max spend), while excluding ad_29 in Dallas–Fort Worth due to its failing secondary transfer failure rate of 13.11%. The remaining unallocated budget of $71 is fully allocated to fund a proposed test slot in Dallas–Fort Worth evaluating early-qualification framing for households with fewer than four eligible lines, perfectly meeting the $32 minimum per arm requirement within budget and deadline constraints."
+  }
+}

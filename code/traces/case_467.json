@@ -1,0 +1,209 @@
+{
+  "case_id": "case_467",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-03",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "summary": "Starbucks · From ad click to first app order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_467",
+        "as_of": "2026-06-03"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_467",
+        "as_of": "2026-06-03",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_467",
+        "as_of": "2026-06-03"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_03",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_467",
+        "ad_id": "ad_12"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_467",
+        "ad_id": "ad_13"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_467",
+        "ad_id": "ad_17"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 10951,
+      "cached_input_tokens": 0,
+      "output_tokens": 951,
+      "thinking_tokens": 0,
+      "latency_ms": 3268.67,
+      "estimated_standard_cost_usd": 0.0014755,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_467",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_945"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_945"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 729
+        },
+        "spend_usd": 1320.44,
+        "qualifying_outcomes": 209
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_946"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 341
+        },
+        "spend_usd": 1320.44,
+        "qualifying_outcomes": 143
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_467",
+        "detail": "Client request with USD 130 budget and decision deadline of 2026-06-05."
+      },
+      {
+        "source_id": "ad-limit_361",
+        "detail": "Updated operations approval for scope_945 (ad_13) allowing up to USD 130.0 of spend as of 2026-06-02."
+      },
+      {
+        "source_id": "delivery_1762",
+        "detail": "Historical performance for ad_13 in scope_945 showing confirmed cost_per_outcome of USD 6.32 and 7-day uninstall rate of 7.41%."
+      },
+      {
+        "source_id": "delivery_1763",
+        "detail": "Historical performance for ad_12 in scope_946 showing effective limit cap of USD 65.0 and cost_per_outcome of USD 9.23."
+      }
+    ],
+    "rationale": "We allocate the entire USD 130 client budget to ad_13 in scope_945 (Seattle) because it has the most efficient confirmed cost per outcome (USD 6.32) and fully meets the 7-day uninstall rate limit of 10% (actual 7.41%). Scope_946 (Boston, ad_12) is constrained by a tighter active ad limit of USD 65.0 and a higher cost per outcome (USD 9.23), making Seattle the optimal placement for the full budget under current operating approvals."
+  }
+}

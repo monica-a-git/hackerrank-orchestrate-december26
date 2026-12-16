@@ -1,0 +1,363 @@
+{
+  "case_id": "case_426",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "summary": "Cadbury · Secret Santa Postal Service"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_426",
+        "as_of": "2026-12-09"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_426",
+        "as_of": "2026-12-09",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_426",
+        "as_of": "2026-12-09"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_04",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_426",
+        "ad_id": "ad_147"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_426",
+        "ad_id": "ad_148"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_426",
+        "ad_id": "ad_18"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_426",
+        "ad_id": "ad_19"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_426",
+        "ad_id": "ad_20"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_426",
+        "ad_id": "ad_21"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_426",
+        "ad_id": "ad_22"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_426",
+        "ad_id": "ad_23"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 2,
+          "reason": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+          "status_code": 503,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 15432,
+      "cached_input_tokens": 2034,
+      "output_tokens": 1523,
+      "thinking_tokens": 0,
+      "latency_ms": 3635.02,
+      "estimated_standard_cost_usd": 0.00199985,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_426",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_297"
+        },
+        "allocation_usd": 58.0
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_298"
+        },
+        "allocation_usd": 77.0
+      }
+    ],
+    "unallocated_budget_usd": 46.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_297"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 51
+        },
+        "spend_usd": 112.0,
+        "qualifying_outcomes": 24
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_297"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 10.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 59
+        },
+        "spend_usd": 112.0,
+        "qualifying_outcomes": 31
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_298"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 48
+        },
+        "spend_usd": 112.0,
+        "qualifying_outcomes": 18
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "booth cut opening / poster instructions",
+        "proposed_change": "Move poster instructions earlier in the booth cut opening.",
+        "reference": "00:00-00:04",
+        "reason": "To test whether earlier instructions improve user onboarding before the December 13 review.",
+        "source_id": "ad_21"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_standard",
+          "arm_02_early_instructions"
+        ],
+        "varied": [
+          "Timing of poster instructions in the booth cut opening"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to early instructions if cost per confirmed eligible gift claim decreases and rejected eligible area claim rate remains <= 8.0%.",
+        "estimated_cost_usd": 46.0,
+        "available_for_test_usd": 46.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_426",
+        "detail": "Client request and review deadline details."
+      },
+      {
+        "source_id": "scope_297",
+        "detail": "Greater London scope definition."
+      },
+      {
+        "source_id": "scope_298",
+        "detail": "West Midlands scope definition."
+      },
+      {
+        "source_id": "ad-limit_25",
+        "detail": "Active ad limits and signed placement clearance for ad_21."
+      },
+      {
+        "source_id": "delivery_765",
+        "detail": "London ad_21 delivery and performance metrics."
+      },
+      {
+        "source_id": "delivery_766",
+        "detail": "West Midlands ad_23 delivery and performance metrics."
+      },
+      {
+        "source_id": "delivery_767",
+        "detail": "London ad_23 delivery failing secondary limit."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Ad variant inspected for creative recommendations."
+      }
+    ],
+    "rationale": "After reserving the eligible London (ad_21 up to $58 limit) and West Midlands placements (ad_23 up to $77), $46 remains unallocated. With media costing $23 per arm and requiring 1 delivery day plus 2 review days (completing by December 11, ahead of the December 13 Secret Santa review), Cadbury can test moving the poster instructions earlier in the booth cut within budget and schedule. Only confirmed eligible gift claims count."
+  }
+}

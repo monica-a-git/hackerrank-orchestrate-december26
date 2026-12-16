@@ -1,0 +1,292 @@
+{
+  "case_id": "case_331",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "summary": "Flipkart · Turn a Flipkart app visit into a first order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_331",
+        "as_of": "2026-11-21",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_331",
+        "as_of": "2026-11-21"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_19",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 13
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_331",
+        "ad_id": "ad_85"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_331",
+        "ad_id": "ad_86"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_331",
+        "ad_id": "ad_88"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_331",
+        "ad_id": "ad_91"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 11085,
+      "cached_input_tokens": 0,
+      "output_tokens": 1344,
+      "thinking_tokens": 0,
+      "latency_ms": 4080.23,
+      "estimated_standard_cost_usd": 0.0016461,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 12637,
+      "cached_input_tokens": 0,
+      "output_tokens": 1344,
+      "thinking_tokens": 0,
+      "latency_ms": 2623.28,
+      "estimated_standard_cost_usd": 0.0018013,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 2 validation errors for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value={'name': 'first_order_del... 28, 'denominator': 406}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.secondary\n  Field required [type=missing, input_value={'ad_variant_id': 'ad_86'...8, 'denominator': 406}}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_331",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 224
+        },
+        "spend_usd": 778.61,
+        "qualifying_outcomes": 147
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 406
+        },
+        "spend_usd": 778.61,
+        "qualifying_outcomes": 119
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_91",
+        "element": "ad_copy",
+        "proposed_change": "Test incorporating a specific percentage discount incentive framing (e.g., up to 35% off on your first order) similar to peer ad_91 while retaining Flipkart's PIN code check messaging.",
+        "reference": "Another reason to try Meesho? 🤩 Get up to 35% off on your first order!",
+        "reason": "Peer ad_91 from Meesho successfully targets first-order acquisition with clear discount incentives; we can borrow this framing for a controlled test without using peer performance as a direct delivery benchmark.",
+        "source_id": "ad_91"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (ad_85 current apparel copy)",
+          "Variant (ad_85 with percentage discount incentive copy inspired by ad_91)"
+        ],
+        "varied": [
+          "Ad copy incentive framing"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Visual assets",
+          "Spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to Variant if cost_per_outcome decreases while first_order_delivery_failure_rate remains <= 10.0%.",
+        "estimated_cost_usd": 120.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_331",
+        "detail": "Client question and budget constraints for Hyderabad first-order app campaign."
+      },
+      {
+        "source_id": "delivery_2184",
+        "detail": "Delivery and performance metrics for ad_85 in scope_1243."
+      },
+      {
+        "source_id": "delivery_2185",
+        "detail": "Delivery and performance metrics for ad_86 in scope_1243."
+      },
+      {
+        "source_id": "delivery_2187",
+        "detail": "Reference extract delivery for peer ad_91."
+      },
+      {
+        "source_id": "ad_91",
+        "detail": "Peer ad creative providing discount incentive messaging inspiration."
+      },
+      {
+        "source_id": "scope_1243",
+        "detail": "Eligible scope details and max spend limit of USD 120."
+      }
+    ],
+    "rationale": "We cannot use Meesho (peer delivery like delivery_2187) to set an engagement or delivery failure rate target for Flipkart's creative tests because peer deliveries do not track secondary failure rates and operate under different brand/discount conditions. Client spend for first paid delivered eligible app orders should continue to be allocated to ad_85 in scope_1243, which achieves a superior cost per outcome ($5.30 vs $6.54 for ad_86) while fully satisfying the delivery failure rate limit (6.25% <= 10%). A creative test inspired by peer ad_91's discount framing is proposed, but its estimated cost exceeds the currently available unallocated budget of $0."
+  }
+}

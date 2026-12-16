@@ -1,0 +1,220 @@
+{
+  "case_id": "case_469",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-08",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "summary": "Apple · Get more shoppers to price a phone trade-in"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_469",
+        "as_of": "2026-11-08"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_469",
+        "as_of": "2026-11-08",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_469",
+        "as_of": "2026-11-08"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_08",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_469",
+        "ad_id": "ad_37"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_469",
+        "ad_id": "ad_38"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 7729,
+      "cached_input_tokens": 0,
+      "output_tokens": 1072,
+      "thinking_tokens": 0,
+      "latency_ms": 3474.8,
+      "estimated_standard_cost_usd": 0.0012017,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_469",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1309"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1309"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 370
+        },
+        "spend_usd": 796.6,
+        "qualifying_outcomes": 150
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1309"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 476
+        },
+        "spend_usd": 796.6,
+        "qualifying_outcomes": 110
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_37",
+        "element": "copy",
+        "proposed_change": "Test a variation of the copy that emphasizes the 'iPhone 18 Pro' upgrade benefit more directly to see if it improves the conversion rate from click to trade-in estimate.",
+        "reference": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+        "reason": "Ad 37 is currently outperforming Ad 38 in cost per outcome ($5.31 vs $7.24).",
+        "source_id": "ad_37"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_37_control",
+          "ad_37_variant"
+        ],
+        "varied": [
+          "copy_emphasis"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "visuals"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to variant if cost_per_outcome decreases and invalid_estimate_rate remains <= 8%.",
+        "estimated_cost_usd": 155,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2275",
+        "detail": "Ad 37 shows a lower cost per outcome ($5.31) compared to Ad 38 ($7.24) in scope 1309."
+      },
+      {
+        "source_id": "delivery_2278",
+        "detail": "Delivery 2278 is unavailable for benchmarking as it lacks outcome data."
+      }
+    ],
+    "rationale": "Ad 37 is the most efficient performer in the eligible scope (1309) with a cost per outcome of $5.31 and a compliant invalid estimate rate. Delivery 2278 is not a usable benchmark because it lacks outcome data. The full budget is allocated to Ad 37 to maximize qualifying outcomes. A creative test is proposed for Ad 37 to further optimize performance, though it is currently budget-constrained."
+  }
+}

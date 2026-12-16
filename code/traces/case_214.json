@@ -1,0 +1,243 @@
+{
+  "case_id": "case_214",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "summary": "Flipkart · Turn a Flipkart app visit into a first order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_214",
+        "as_of": "2026-11-20"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_214",
+        "as_of": "2026-11-20",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 6,
+        "scope_ad_pairs": 6,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_214",
+        "as_of": "2026-11-20"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_19",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 13
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_214",
+        "ad_id": "ad_85"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_214",
+        "ad_id": "ad_86"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_214",
+        "ad_id": "ad_88"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_214",
+        "ad_id": "ad_91"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 13496,
+      "cached_input_tokens": 0,
+      "output_tokens": 960,
+      "thinking_tokens": 0,
+      "latency_ms": 2838.87,
+      "estimated_standard_cost_usd": 0.0017336,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 14827,
+      "cached_input_tokens": 0,
+      "output_tokens": 920,
+      "thinking_tokens": 0,
+      "latency_ms": 2240.74,
+      "estimated_standard_cost_usd": 0.0018507,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 5 validation errors for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.meets_limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.numerator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.denominator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_214",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_778"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_778"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 580
+        },
+        "spend_usd": 956.3,
+        "qualifying_outcomes": 100
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_778"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 150,
+          "denominator": 1940
+        },
+        "spend_usd": 956.3,
+        "qualifying_outcomes": 230
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_214",
+        "detail": "Client request specifies a budget of USD 120 targeting first paid delivered eligible app orders under scope_778."
+      },
+      {
+        "source_id": "scope_778",
+        "detail": "Scope 778 in Hyderabad Android mobile is eligible with max spend USD 120."
+      },
+      {
+        "source_id": "delivery_1508",
+        "detail": "Ad 86 under scope_778 achieved superior cost per outcome of USD 4.16 with a passing delivery failure rate of 7.73%."
+      },
+      {
+        "source_id": "delivery_1507",
+        "detail": "Ad 85 under scope_778 recorded a cost per outcome of USD 9.56 with a delivery failure rate of 6.9%."
+      }
+    ],
+    "rationale": "The next spend should be backed entirely by ad_86 under scope_778, which yields the most efficient qualified delivery for first paid delivered eligible app orders at a cost per outcome of USD 4.16 while safely meeting the secondary delivery failure rate limit of 7.73% versus 10.0%. Ad_86 significantly outperforms ad_85 (USD 9.56 cost per outcome) within the eligible Hyderabad Android mobile market breakdown (scope_778). The full USD 120 budget is allocated to ad_86."
+  }
+}

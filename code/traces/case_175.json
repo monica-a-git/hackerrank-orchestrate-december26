@@ -1,0 +1,196 @@
+{
+  "case_id": "case_175",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "summary": "GitHub · Get more teams to complete a first GitHub Copilot app workflow"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_175",
+        "as_of": "2026-11-14"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_175",
+        "as_of": "2026-11-14",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 6,
+        "scope_ad_pairs": 6,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_175",
+        "as_of": "2026-11-14"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_30",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_175",
+        "ad_id": "ad_139"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_175",
+        "ad_id": "ad_140"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 10785,
+      "cached_input_tokens": 0,
+      "output_tokens": 918,
+      "thinking_tokens": 0,
+      "latency_ms": 2553.91,
+      "estimated_standard_cost_usd": 0.0014457,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_175",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_742"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_742"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 516
+        },
+        "spend_usd": 604.1,
+        "qualifying_outcomes": 91
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_742"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 560
+        },
+        "spend_usd": 604.1,
+        "qualifying_outcomes": 182
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_175",
+        "detail": "Client request specifies $130 budget, success event first verified assigned workflow after install, and workflow_verification_failure_rate limit <= 12%."
+      },
+      {
+        "source_id": "scope_742",
+        "detail": "Eligible scope covering US West Coast Android maintainers with max spend limit of $130."
+      },
+      {
+        "source_id": "delivery_1449",
+        "detail": "Ad 140 delivery in scope 742 achieved 182 qualifying outcomes at $3.32 cost per outcome and 10.0% verification failure rate."
+      },
+      {
+        "source_id": "delivery_1448",
+        "detail": "Ad 139 delivery in scope 742 achieved 91 qualifying outcomes at $6.64 cost per outcome and 10.08% verification failure rate."
+      }
+    ],
+    "rationale": "Spend is allocated entirely to ad_140 within eligible scope_742 as it delivers the most efficient qualified cost per first verified assigned workflow after install at $3.32 per outcome compared to ad_139's $6.64, while safely meeting the workflow verification failure rate guardrail of 10.0% against the 12% limit. Scope 742 breakdown matters because it is the only eligible audience placement for this budget allocation under active campaign rules."
+  }
+}

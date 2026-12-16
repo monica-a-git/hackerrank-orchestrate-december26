@@ -1,0 +1,242 @@
+{
+  "case_id": "case_438",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "summary": "Fanout · Publish the first cross-post"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_438",
+        "as_of": "2026-04-10"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_438",
+        "as_of": "2026-04-10",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_438",
+        "as_of": "2026-04-10"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_13",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_438",
+        "ad_id": "ad_163"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_438",
+        "ad_id": "ad_58"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_438",
+        "ad_id": "ad_61"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 7619,
+      "cached_input_tokens": 2021,
+      "output_tokens": 1195,
+      "thinking_tokens": 0,
+      "latency_ms": 3139.59,
+      "estimated_standard_cost_usd": 0.00108833,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_438",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_163",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_163",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 666
+        },
+        "spend_usd": 597.9,
+        "qualifying_outcomes": 156
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 11.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 534
+        },
+        "spend_usd": 597.9,
+        "qualifying_outcomes": 72
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_438",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy (“Open the preview and check both publishing destinations.”) and changed the CTA from “Schedule a test post” to “Learn More”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend."
+        ],
+        "finding": "Arm B (ad_163) achieved a confirmed lower cost per qualifying outcome ($3.83 vs $8.30) and a slightly lower publication failure rate (10.81% vs 11.24%, both meeting the <=12% limit) while keeping audience and spend fixed. Because multiple copy elements varied together, the exact individual contribution of the opening line versus the CTA button cannot be independently isolated without a further test.",
+        "decision_rule": "",
+        "estimated_cost_usd": 597.9,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_438",
+        "detail": "Client request and context regarding first verified two-channel cross-posts."
+      },
+      {
+        "source_id": "ab-test_438",
+        "detail": "A/B test comparison showing the performance difference between control ad_58 and treatment ad_163."
+      },
+      {
+        "source_id": "delivery_603",
+        "detail": "Delivery metrics and performance for treatment ad_163 in scope_179."
+      },
+      {
+        "source_id": "delivery_602",
+        "detail": "Delivery metrics and performance for control ad_58 in scope_179."
+      },
+      {
+        "source_id": "secondary-report_695",
+        "detail": "Confirmed publication failure rate for ad_163."
+      }
+    ],
+    "rationale": "We can claim that adding the preview-focused opening line and changing the CTA to 'Learn More' (ad_163) significantly improved cost per qualifying outcome down to $3.83 while maintaining a compliant failure rate of 10.81%. This creative edit can be repeated across similar small-team onboarding segments where workspaces need guidance on verifying dual-channel scheduling. Following the greedy allocation baseline, the full $135 budget is allocated to ad_163 in scope_179."
+  }
+}

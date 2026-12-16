@@ -1,0 +1,208 @@
+{
+  "case_id": "case_240",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-10",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "summary": "Cursor · Get developers to review their first Cursor agent change"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_240",
+        "as_of": "2026-10-10"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_240",
+        "as_of": "2026-10-10",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_240",
+        "as_of": "2026-10-10"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_29",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_240",
+        "ad_id": "ad_135"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_240",
+        "ad_id": "ad_136"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8946,
+      "cached_input_tokens": 0,
+      "output_tokens": 1022,
+      "thinking_tokens": 0,
+      "latency_ms": 2584.0,
+      "estimated_standard_cost_usd": 0.0013034,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_240",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1184"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1184"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 160
+        },
+        "spend_usd": 425.6,
+        "qualifying_outcomes": 76
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1184"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 204
+        },
+        "spend_usd": 425.6,
+        "qualifying_outcomes": 60
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_240",
+        "detail": "Client request and parameters for case_240."
+      },
+      {
+        "source_id": "campaign_29",
+        "detail": "Campaign brief for Cursor agent review campaign."
+      },
+      {
+        "source_id": "scope_1184",
+        "detail": "Eligible scope for US Northeast audience with max spend cap of USD 125.0."
+      },
+      {
+        "source_id": "delivery_2103",
+        "detail": "Performance delivery for ad_135 in scope_1184 showing a confirmed cost per outcome of USD 5.60 and meeting the secondary failure rate limit."
+      },
+      {
+        "source_id": "delivery_2104",
+        "detail": "Performance delivery for ad_136 in scope_1184 showing a confirmed cost per outcome of USD 7.09."
+      },
+      {
+        "source_id": "delivery_2105",
+        "detail": "Past campaign delivery reference for West Coast showing strong historical performance."
+      },
+      {
+        "source_id": "delivery_2106",
+        "detail": "Delivery extract for scope_1183 showing unavailable metrics."
+      }
+    ],
+    "rationale": "A past campaign report from a different region (delivery_2105 on the West Coast) provides helpful contextual engagement benchmarks but cannot serve as a direct operational performance baseline due to differing audience geographies and campaign flights. For the current US Northeast eligible scope (scope_1184), ad_135 outperforms ad_136 with a lower cost per outcome ($5.60 vs $7.09) while comfortably meeting the secondary test failure rate limit of 12%. Accordingly, the entire USD 125 budget is allocated to ad_135 within scope_1184."
+  }
+}

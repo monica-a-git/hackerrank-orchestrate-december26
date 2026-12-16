@@ -1,0 +1,274 @@
+{
+  "case_id": "case_377",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "summary": "Starbucks · From ad click to first app order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_377",
+        "as_of": "2026-06-06"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_377",
+        "as_of": "2026-06-06",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_377",
+        "as_of": "2026-06-06"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_03",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_377",
+        "ad_id": "ad_12"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_377",
+        "ad_id": "ad_13"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_377",
+        "ad_id": "ad_17"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10880,
+      "cached_input_tokens": 0,
+      "output_tokens": 1373,
+      "thinking_tokens": 0,
+      "latency_ms": 3529.26,
+      "estimated_standard_cost_usd": 0.0016372,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 12434,
+      "cached_input_tokens": 0,
+      "output_tokens": 1355,
+      "thinking_tokens": 0,
+      "latency_ms": 3388.93,
+      "estimated_standard_cost_usd": 0.0017854,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 2 validation errors for CampaignPlan\ndecision_metrics.1.primary.numerator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=39, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.denominator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=598, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_377",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 780
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 256
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 598
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 320
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "offer / bundling",
+        "proposed_change": "Incorporate a clear bundled value proposition or meal deal framework inspired by Dunkin's UGC ad (ad_17), highlighting specific bundle savings and rewards benefits in the opening hook.",
+        "reference": "ad_17 ($6 Meal Deal: bacon, egg & cheese, medium coffee, and six hash browns)",
+        "reason": "Dunkin' ad_17 demonstrates strong click-through engagement via a clear bundle-focused UGC offer, which can inspire Starbucks creative testing once the uninstall rate is verified.",
+        "source_id": "ad_17"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_standard_video",
+          "arm_02_bundle_focused_video"
+        ],
+        "varied": [
+          "bundle offer presentation"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to bundle-focused creative if cost_per_outcome decreases by >= 10% while keeping seven_day_uninstall_rate <= 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_377",
+        "detail": "Client question and budget constraints for case_377."
+      },
+      {
+        "source_id": "campaign_03",
+        "detail": "Starbucks campaign details and success criteria."
+      },
+      {
+        "source_id": "scope_1266",
+        "detail": "Eligible scope in Seattle for Starbucks."
+      },
+      {
+        "source_id": "delivery_2215",
+        "detail": "Performance metrics for ad_13 in scope_1266."
+      },
+      {
+        "source_id": "delivery_2216",
+        "detail": "Performance metrics for ad_12 in scope_1266."
+      },
+      {
+        "source_id": "delivery_2218",
+        "detail": "Reference extract delivery for Dunkin' ad_17."
+      },
+      {
+        "source_id": "ad_17",
+        "detail": "Peer creative inspection for Dunkin' ($6 Meal Deal)."
+      }
+    ],
+    "rationale": "Dunkin' ad_17 cannot be used directly to set an engagement target because its seven-day uninstall rate is either unavailable or exceeds guardrails (e.g., delivery_725 at 19.05% uninstall rate), making peer performance unsuitable as a direct benchmark. For first fulfilled orders, client spend makes sense solely on ad_13 in scope_1266, which achieved a confirmed cost per outcome of $4.42 and an uninstall rate of 6.52% (meeting the <= 10% limit). Using delivery_2218 as the reference extract, we allocate the full $130 budget to ad_13 and propose a bundle-inspired creative test based on Dunkin' ad_17's clear value proposition."
+  }
+}

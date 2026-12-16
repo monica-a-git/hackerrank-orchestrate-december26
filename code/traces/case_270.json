@@ -1,0 +1,283 @@
+{
+  "case_id": "case_270",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "summary": "CHAGEE · Sell the new tiramisu teas"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_270",
+        "as_of": "2026-07-25"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_270",
+        "as_of": "2026-07-25",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 6,
+        "scope_ad_pairs": 6,
+        "peer_deliveries": 2
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_270",
+        "as_of": "2026-07-25"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_22",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_270",
+        "ad_id": "ad_101"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_270",
+        "ad_id": "ad_102"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_270",
+        "ad_id": "ad_105"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11646,
+      "cached_input_tokens": 0,
+      "output_tokens": 1477,
+      "thinking_tokens": 0,
+      "latency_ms": 5547.7,
+      "estimated_standard_cost_usd": 0.0017554,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_270",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_812"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_812"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 77,
+          "denominator": 1400
+        },
+        "spend_usd": 936.88,
+        "qualifying_outcomes": 49
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_812"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 413
+        },
+        "spend_usd": 936.88,
+        "qualifying_outcomes": 105
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_813"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.58,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 91,
+          "denominator": 1631
+        },
+        "spend_usd": 936.88,
+        "qualifying_outcomes": 133
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_813"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 22.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 406
+        },
+        "spend_usd": 936.88,
+        "qualifying_outcomes": 42
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_101",
+        "element": "copy",
+        "proposed_change": "Test a more direct CTA focusing on the 'Da Hong Pao' variant to improve conversion efficiency.",
+        "reference": "Which tiramisu tea are you picking up?",
+        "reason": "Ad 101 has a higher cost per outcome in scope 812 compared to Ad 102.",
+        "source_id": "ad_101"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_101_copy_variant",
+          "ad_102_copy_variant"
+        ],
+        "varied": [
+          "CTA and product focus"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the variant with the lowest cost per fulfilled order while maintaining a cancellation rate <= 8%.",
+        "estimated_cost_usd": 135,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_1563",
+        "detail": "Ad 102 in scope 812 shows the most efficient cost per outcome ($8.92) within the eligible scope."
+      },
+      {
+        "source_id": "delivery_1566",
+        "detail": "Ad 101 in scope 813 is highly efficient ($7.04) but scope 813 has a max spend of $0."
+      }
+    ],
+    "rationale": "The allocation is directed to Ad 102 in scope 812, which is the most efficient eligible placement ($8.92 cost per outcome). Scope 813 is ineligible for further spend due to a $0 max spend limit. Paid orders are deduplicated by order ID as per the campaign criteria."
+  }
+}

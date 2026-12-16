@@ -1,0 +1,252 @@
+{
+  "case_id": "case_143",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "summary": "Lovable · Get first-time builders to publish a working project"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_143",
+        "as_of": "2026-02-04"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_143",
+        "as_of": "2026-02-04",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_143",
+        "as_of": "2026-02-04"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_24",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_143",
+        "ad_id": "ad_113"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_143",
+        "ad_id": "ad_114"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8506,
+      "cached_input_tokens": 0,
+      "output_tokens": 1421,
+      "thinking_tokens": 0,
+      "latency_ms": 3440.1,
+      "estimated_standard_cost_usd": 0.001419,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_143",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1385"
+        },
+        "allocation_usd": 82.0
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1386"
+        },
+        "allocation_usd": 63.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1385"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 442
+        },
+        "spend_usd": 516.95,
+        "qualifying_outcomes": 85
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1386"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 470
+        },
+        "spend_usd": 516.95,
+        "qualifying_outcomes": 55
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_114",
+        "element": "workflow check placement",
+        "proposed_change": "Move the workflow verification check prompt earlier in the video timeline (e.g., at 00:02-00:04) to test if early exposure improves post-publish verification success rates and completion quality.",
+        "reference": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "reason": "Draft creative question asks when the workflow check should appear in the ad.",
+        "source_id": "ad_114"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm 1: Standard workflow check placement (current)",
+          "Arm 2: Earlier workflow check placement"
+        ],
+        "varied": [
+          "Timestamp of the workflow check appearance in the video ad"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Platform",
+          "Base offer",
+          "Overall video duration"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the variant if cost per verified first published working project decreases while keeping post_publish_verification_failure_rate <= 10.0%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_143",
+        "detail": "Client question and $145 budget specification."
+      },
+      {
+        "source_id": "campaign_24",
+        "detail": "Campaign objectives and success criteria for first-time builders."
+      },
+      {
+        "source_id": "scope_1385",
+        "detail": "Northeast YouTube mobile scope details."
+      },
+      {
+        "source_id": "scope_1386",
+        "detail": "West Coast YouTube mobile scope details."
+      },
+      {
+        "source_id": "ad-limit_498",
+        "detail": "Current signed spend clearance of $82 for ad_113."
+      },
+      {
+        "source_id": "ad-limit_499",
+        "detail": "Current signed spend clearance of $63 for ad_114."
+      },
+      {
+        "source_id": "ad_113",
+        "detail": "Ad variant 113 creative and inspection details."
+      },
+      {
+        "source_id": "ad_114",
+        "detail": "Ad variant 114 creative and inspection details."
+      }
+    ],
+    "rationale": "The client has a remaining budget of $145, which is fully allocated to next week's budget based on current signed spend clearances ($82 for ad_113 in scope_1385 and $63 for ad_114 in scope_1386). Both ads meet the secondary verification failure limit (<10.0%). To test the second variant regarding when the workflow check should appear, a proposed A/B test evaluates shifting the verification check timestamp while holding the audience and base creative fixed."
+  }
+}

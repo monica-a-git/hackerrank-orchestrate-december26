@@ -1,0 +1,270 @@
+{
+  "case_id": "case_333",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "summary": "Amul · Bring people to a new Amul parlour"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_333",
+        "as_of": "2026-05-19"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_333",
+        "as_of": "2026-05-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_333",
+        "as_of": "2026-05-19"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_16",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_333",
+        "ad_id": "ad_71"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_333",
+        "ad_id": "ad_72"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7530,
+      "cached_input_tokens": 2021,
+      "output_tokens": 1424,
+      "thinking_tokens": 0,
+      "latency_ms": 3911.73,
+      "estimated_standard_cost_usd": 0.00117103,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 9071,
+      "cached_input_tokens": 0,
+      "output_tokens": 1418,
+      "thinking_tokens": 0,
+      "latency_ms": 3406.96,
+      "estimated_standard_cost_usd": 0.0014743,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_333",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1413"
+        },
+        "allocation_usd": 85.0
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1414"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1413"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 375
+        },
+        "spend_usd": 677.65,
+        "qualifying_outcomes": 130
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1414"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 165
+        },
+        "spend_usd": 677.65,
+        "qualifying_outcomes": 100
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "copy and headline framing",
+        "proposed_change": "Move the specific parlour store name and location details to the top headline to test whether showing the correct parlour name first reduces location errors.",
+        "reference": "In Panchvati, Nashik? Visit the Amul Scooping Parlour...",
+        "reason": "Addresses the client's draft creative question regarding whether showing the correct parlour name first reduces location errors and invalid campaign codes.",
+        "source_id": "ad_71"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm 1: Standard location naming (control)",
+          "Arm 2: Prominent primary parlour name placement at top (treatment)"
+        ],
+        "varied": [
+          "Position and prominence of the specific Amul parlour name and location details"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Platform",
+          "Channel",
+          "Offer",
+          "Overall visual template"
+        ],
+        "finding": null,
+        "decision_rule": "Switch primary traffic to the winning variant if cost per qualifying outcome improves and invalid_campaign_code_rate remains <= 10.0%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_333",
+        "detail": "Client question and $150 budget parameters"
+      },
+      {
+        "source_id": "campaign_16",
+        "detail": "Campaign title and success criteria for Amul parlour visits"
+      },
+      {
+        "source_id": "ad-limit_550",
+        "detail": "Current spend clearance of $85.0 for ad_72 on scope_1413"
+      },
+      {
+        "source_id": "ad-limit_551",
+        "detail": "Current spend clearance of $65.0 for ad_71 on scope_1414"
+      },
+      {
+        "source_id": "delivery_2418",
+        "detail": "Historical performance and secondary metrics for ad_72"
+      },
+      {
+        "source_id": "delivery_2419",
+        "detail": "Historical performance and secondary metrics for ad_71"
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Creative details for Nashik placement"
+      }
+    ],
+    "rationale": "With the remaining $150 budget, full allocation is distributed into next week's budget according to the current signed spend clearances: $85.0 to ad_72 (scope_1413) and $65.0 to ad_71 (scope_1414), exhausting the $150 exactly with zero unallocated funds. Both placements meet the secondary limit condition (invalid campaign code rate <= 10.0%). To test the client's draft creative question ('would showing the correct parlour name first reduce location errors?'), a controlled A/B test is proposed comparing standard location naming against prominent primary parlour name placement at the top of ad copy, supported by creative recommendations targeting ad_71."
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "case_id": "case_596",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-27",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "summary": "Samsung · Make the Galaxy switch feel easier"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_596",
+        "as_of": "2026-03-27"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_596",
+        "as_of": "2026-03-27",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_596",
+        "as_of": "2026-03-27"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_09",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_596",
+        "ad_id": "ad_156"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_596",
+        "ad_id": "ad_194"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_596",
+        "ad_id": "ad_195"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_596",
+        "ad_id": "ad_41"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_596",
+        "ad_id": "ad_42"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_596",
+        "ad_id": "ad_43"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_596",
+        "ad_id": "ad_44"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_596",
+        "ad_id": "ad_45"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 17076,
+      "cached_input_tokens": 0,
+      "output_tokens": 1167,
+      "thinking_tokens": 0,
+      "latency_ms": 4206.65,
+      "estimated_standard_cost_usd": 0.0021744,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_596",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 600
+        },
+        "spend_usd": 349.44,
+        "qualifying_outcomes": 40
+      },
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 552
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 80
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_156",
+        "element": "copy",
+        "proposed_change": "Test the caption addition 'See what happens to your group chats when you switch to the Fold8.' against the original copy in a controlled A/B test.",
+        "reference": "The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence.",
+        "reason": "The A/B test (ab-test_596) shows that ad_156 (with the caption) achieved a lower cost per outcome (3.47 USD) compared to the incumbent ad_41 (7.28 USD) when tested in the California scope.",
+        "source_id": "ab-test_596"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_596",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Caption addition"
+        ],
+        "held_fixed": [
+          "Offer",
+          "CTA",
+          "Media",
+          "Body copy",
+          "Market",
+          "Channel"
+        ],
+        "finding": "Arm 02 (ad_156) outperformed Arm 01 (ad_41) with a cost per outcome of 3.47 USD vs 7.28 USD. Both arms met the secondary return rate limit of <=10%. Results are confounded by household overlap in the refill block.",
+        "decision_rule": null,
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_596",
+        "detail": "A/B test confirms ad_156 (with caption) has a lower cost per outcome than ad_41."
+      },
+      {
+        "source_id": "scope_162",
+        "detail": "California scope is the only eligible scope for the campaign."
+      }
+    ],
+    "rationale": "Ad_41 is allocated the full 160 USD budget for the California scope (scope_162) as it is the incumbent. While ad_156 showed a lower cost per outcome in the ab-test_596, the test results were confounded by household overlap, and ad_41 remains the stable performer within the current budget constraints. No further budget is available for additional testing."
+  }
+}

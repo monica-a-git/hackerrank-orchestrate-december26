@@ -1,0 +1,208 @@
+{
+  "case_id": "case_626",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "summary": "Amazon · Win the first Amazon Grocery basket"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_626",
+        "as_of": "2026-07-03"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_626",
+        "as_of": "2026-07-03",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_626",
+        "as_of": "2026-07-03"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_18",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_626",
+        "ad_id": "ad_81"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_626",
+        "ad_id": "ad_82"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 9469,
+      "cached_input_tokens": 2026,
+      "output_tokens": 1036,
+      "thinking_tokens": 0,
+      "latency_ms": 2799.09,
+      "estimated_standard_cost_usd": 0.00120935,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_626",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_649"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_649"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 109.1,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 800
+        },
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 96
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_649"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 27.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 664
+        },
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 128
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_626",
+        "detail": "Atlanta grocery team booking request with $160 budget and mutually exclusive full-budget alternatives."
+      },
+      {
+        "source_id": "ad-limit_758",
+        "detail": "Ad 81 finance terms: $11.60 contribution per qualifying order before incentive, $160 reservation limit."
+      },
+      {
+        "source_id": "ad-limit_760",
+        "detail": "Ad 82 finance terms: $6.75 contribution per qualifying order before incentive, $160 reservation limit."
+      },
+      {
+        "source_id": "secondary-report_1373",
+        "detail": "Ad 81 confirmed substitution rate of 8.0% meets the <10% limit."
+      },
+      {
+        "source_id": "secondary-report_1374",
+        "detail": "Ad 82 confirmed substitution rate of 7.23% meets the <10% limit."
+      }
+    ],
+    "rationale": "Both ad variants pass the substitution rate guardrail (<10%). Ad 81 projects 26 outcomes (floor of $160 * 0.162822), yielding a unit net contribution of $10.35 ($11.60 - $1.25 incentive) and a total net value of $109.10 ($269.10 total contribution minus $160 reservation price). Ad 82 projects 34 outcomes (floor of $160 * 0.217096), yielding a unit net contribution of $5.50 ($6.75 - $1.25 incentive) and a total net value of $27.00 ($187.00 total contribution minus $160 reservation price). Because Ad 81 yields a higher positive net value ($109.10 vs. $27.00), the entire $160 budget is allocated to Ad 81."
+  }
+}

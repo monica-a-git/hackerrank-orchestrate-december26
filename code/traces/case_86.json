@@ -1,0 +1,331 @@
+{
+  "case_id": "case_86",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "summary": "Hershey’s · Sell the new HERSHEY’S Creme Bars"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_86",
+        "as_of": "2026-05-07"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_86",
+        "as_of": "2026-05-07",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_86",
+        "as_of": "2026-05-07"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_27",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_86",
+        "ad_id": "ad_127"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_86",
+        "ad_id": "ad_128"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_86",
+        "ad_id": "ad_129"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_86",
+        "ad_id": "ad_130"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_86",
+        "ad_id": "ad_183"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_86",
+        "ad_id": "ad_208"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_86",
+        "ad_id": "ad_209"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 16249,
+      "cached_input_tokens": 0,
+      "output_tokens": 1713,
+      "thinking_tokens": 0,
+      "latency_ms": 4345.27,
+      "estimated_standard_cost_usd": 0.0023101,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_86",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 101
+      },
+      {
+        "ad_variant_id": "ad_209",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 75
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_208",
+        "element": "opening second visual and framing",
+        "proposed_change": "Introduce the bar with the train rider visibly holding it in the opening second (00:00-00:01) to comply with commuter-story placement requirements, avoiding isolated pack shots.",
+        "reference": "00:00-00:01",
+        "reason": "Signed trafficking handoff requires the commuter-story placement to show the train rider visibly holding the bar rather than an isolated pack shot.",
+        "source_id": "video-segment_606"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_86",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm_02 (ad_208) achieved a lower cost per outcome ($7.84 vs $10.55) and a lower substitution rate (6.52% vs 7.41%) compared to arm_01 (ad_209). Both arms met the secondary limit of <= 10%.",
+        "decision_rule": "",
+        "estimated_cost_usd": 1582.88,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening second visual framing of the train rider holding the product vs alternate pacing"
+        ],
+        "held_fixed": [
+          "Audience, placement, offer, destination, CTA, and brand messaging"
+        ],
+        "finding": "",
+        "decision_rule": "Switch to the winning variant if cost_per_outcome decreases while featured_bar_substitution_rate remains <= 10%.",
+        "estimated_cost_usd": 160,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_86",
+        "detail": "Client request and parameters for Northeast retail partner campaign."
+      },
+      {
+        "source_id": "campaign_27",
+        "detail": "Campaign brief defining success criteria and budget guidelines."
+      },
+      {
+        "source_id": "scope_1106",
+        "detail": "Eligible scope in the US Northeast for YouTube in-feed mobile iOS."
+      },
+      {
+        "source_id": "ad-limit_867",
+        "detail": "Signed trafficking handoff and placement rules for ad_208."
+      },
+      {
+        "source_id": "ad-limit_868",
+        "detail": "Signed trafficking handoff and placement rules for ad_209."
+      },
+      {
+        "source_id": "ab-test_86",
+        "detail": "Completed A/B test comparing ad_208 and ad_209."
+      },
+      {
+        "source_id": "delivery_1995",
+        "detail": "Delivery metrics for ad_208 showing 101 qualifying outcomes and $7.84 cost per outcome."
+      },
+      {
+        "source_id": "delivery_1996",
+        "detail": "Delivery metrics for ad_209 showing 75 qualifying outcomes and $10.55 cost per outcome."
+      },
+      {
+        "source_id": "video-segment_606",
+        "detail": "Video segment metrics for ad_208 during opening second."
+      }
+    ],
+    "rationale": "For case_86, ad_208 is allocated the full $160 budget within scope_1106, as it outperformed ad_209 in the completed A/B test (ab-test_86) with a lower cost per outcome ($7.84 vs $10.55) while satisfying the secondary substitution rate limit (6.52% <= 10%). The delivered opening matches the approved commuter-story placement context requiring the train rider to visibly hold the bar (verified via video-segment_606 and ad-limit_867). The A/B test results support allocating rollout budget to ad_208. A follow-up test refining the opening second framing is proposed, keeping audience, offer, destination, and CTA fixed."
+  }
+}

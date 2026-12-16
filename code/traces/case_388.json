@@ -1,0 +1,314 @@
+{
+  "case_id": "case_388",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "summary": "Flipkart · Turn a Flipkart app visit into a first order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_388",
+        "as_of": "2026-11-19"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_388",
+        "as_of": "2026-11-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_388",
+        "as_of": "2026-11-19"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_19",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 13
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_388",
+        "ad_id": "ad_216"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_388",
+        "ad_id": "ad_217"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_388",
+        "ad_id": "ad_88"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_388",
+        "ad_id": "ad_90"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_388",
+        "ad_id": "ad_91"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 13695,
+      "cached_input_tokens": 0,
+      "output_tokens": 1721,
+      "thinking_tokens": 0,
+      "latency_ms": 4476.06,
+      "estimated_standard_cost_usd": 0.0020579,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_388",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1273"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1273"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 469
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 93
+      },
+      {
+        "ad_variant_id": "ad_217",
+        "scope": {
+          "scope_id": "scope_1273"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 448
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 69
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_216",
+        "element": "ad_copy",
+        "proposed_change": "Test a localized CTA framing or value emphasis in English body copy while keeping the current visual asset, offer, destination, and button fixed.",
+        "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "reason": "The signed trafficking handoff and placement approval restrict live delivery to the English body copy variant (ad_216) rather than the Telugu variant (ad_217).",
+        "source_id": "ad_216"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_388",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Language of body copy (ad_217 in Telugu vs ad_216 in English)"
+        ],
+        "held_fixed": [
+          "Eligible randomized audience",
+          "Placement",
+          "Delivery dates",
+          "Qualifying cohort",
+          "Offer",
+          "Destination"
+        ],
+        "finding": "The English body copy variant (ad_216) achieved a superior cost per qualifying outcome ($5.47 vs $7.38 for ad_217) while both met the secondary delivery failure rate limit (<10%). Due to signed trafficking handoffs requiring English body copy for the active inventory, ad_216 is selected for rollout.",
+        "decision_rule": "",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (ad_216 English copy)",
+          "Variant (English copy with refined sub-headline framing)"
+        ],
+        "varied": [
+          "Sub-headline framing or hook text"
+        ],
+        "held_fixed": [
+          "Currently approved cue, audience, placement, offer, destination, and CTA"
+        ],
+        "finding": "",
+        "decision_rule": "Switch to the variant if cost per qualifying outcome improves by >= 5% while maintaining first_order_delivery_failure_rate <= 10%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_388",
+        "detail": "Client request and campaign parameters for Hyderabad account."
+      },
+      {
+        "source_id": "campaign_19",
+        "detail": "Campaign brief for Flipkart first-order app campaign."
+      },
+      {
+        "source_id": "scope_1273",
+        "detail": "Hyderabad Facebook feed mobile iOS scope eligible for allocation."
+      },
+      {
+        "source_id": "ad-limit_915",
+        "detail": "Signed trafficking handoff restricting live delivery to English body copy for ad_216."
+      },
+      {
+        "source_id": "ad-limit_916",
+        "detail": "Signed trafficking handoff for ad_217."
+      },
+      {
+        "source_id": "ab-test_388",
+        "detail": "Completed A/B test comparison between ad_216 and ad_217."
+      },
+      {
+        "source_id": "delivery_2226",
+        "detail": "Performance delivery record for ad_216."
+      },
+      {
+        "source_id": "delivery_2227",
+        "detail": "Performance delivery record for ad_217."
+      },
+      {
+        "source_id": "ad_216",
+        "detail": "Creative inspection for winning English variant."
+      },
+      {
+        "source_id": "ad_217",
+        "detail": "Creative inspection for Telugu variant."
+      }
+    ],
+    "rationale": "The Hyderabad account comparison between near-identical assets ad_216 and ad_217 demonstrates that the English body copy variant (ad_216) outperformed ad_217 with a lower cost per qualifying outcome ($5.47 vs $7.38), while both successfully met the secondary delivery failure rate limit. Furthermore, the signed placement handoff requires the English body copy for the active inventory. Therefore, the full $120 budget is allocated to ad_216 in scope_1273. A follow-up A/B test on rollout-ready creative is proposed keeping the audience, placement, offer, destination, and CTA fixed."
+  }
+}

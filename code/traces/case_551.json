@@ -1,0 +1,196 @@
+{
+  "case_id": "case_551",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-10",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "summary": "Cursor · Get developers to review their first Cursor agent change"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_551",
+        "as_of": "2026-10-10"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_551",
+        "as_of": "2026-10-10",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_551",
+        "as_of": "2026-10-10"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_29",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_551",
+        "ad_id": "ad_135"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_551",
+        "ad_id": "ad_136"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8149,
+      "cached_input_tokens": 0,
+      "output_tokens": 831,
+      "thinking_tokens": 0,
+      "latency_ms": 2168.09,
+      "estimated_standard_cost_usd": 0.0011473,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_551",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_613"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_613"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false,
+          "numerator": 26,
+          "denominator": 200
+        },
+        "spend_usd": 307.74,
+        "qualifying_outcomes": 66
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_613"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 260
+        },
+        "spend_usd": 307.74,
+        "qualifying_outcomes": 51
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_551",
+        "detail": "Client request to allocate $125 budget for first submitted reviews under a 12% failure rate limit."
+      },
+      {
+        "source_id": "scope_613",
+        "detail": "Eligible scope in the US Northeast for desktop Linux developers."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Ad variant ad_135 fails the secondary guardrail with a 13% first exercise test failure rate."
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Ad variant ad_136 passes the secondary guardrail with a 10% failure rate and meets all criteria."
+      }
+    ],
+    "rationale": "Ad variant ad_135 must be excluded from allocation because its first exercise test failure rate of 13% exceeds the strict 12% client limit. Therefore, the entire $125 budget is allocated to ad_136 in scope_613, which successfully meets the secondary guardrail with a 10% failure rate."
+  }
+}

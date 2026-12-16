@@ -1,0 +1,299 @@
+{
+  "case_id": "case_50",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "summary": "IKEA · Get the free wall-anchoring kit"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_50",
+        "as_of": "2026-01-27"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_50",
+        "as_of": "2026-01-27",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_50",
+        "as_of": "2026-01-27"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_01",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_50",
+        "ad_id": "ad_01"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_50",
+        "ad_id": "ad_05"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 0,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.8-flash",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        },
+        {
+          "model": "gemini-3.8-flash",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        },
+        {
+          "model": "gemini-3.8-flash",
+          "api_key_index": 2,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        }
+      ],
+      "input_tokens": 8059,
+      "cached_input_tokens": 0,
+      "output_tokens": 1821,
+      "thinking_tokens": 1337,
+      "latency_ms": 49510.64,
+      "estimated_standard_cost_usd": 0.0103127,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_50",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "allocation_usd": 47
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_288"
+        },
+        "allocation_usd": 68
+      }
+    ],
+    "unallocated_budget_usd": 51,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 48
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 21
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 56
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 28
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_288"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 45
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 15
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_05",
+        "element": "ad_copy",
+        "proposed_change": "Surface the eligible dresser model check in the ad copy before users request a free kit (e.g., 'Own an eligible IKEA dresser? Check your model first, then request your free wall-anchoring kit.').",
+        "reference": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+        "reason": "ad_05 in New York City (scope_287) failed the kit_eligibility_rejection_rate limit (14.29% > 12%) because its copy lacks an eligibility check.",
+        "source_id": "ad_05"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_05_control",
+          "ad_05_model_check"
+        ],
+        "varied": [
+          "Ad copy surfacing the eligible dresser model check before requesting a free kit"
+        ],
+        "held_fixed": [
+          "New York City (scope_287)",
+          "image creative",
+          "audience",
+          "media spend ($22 per arm)"
+        ],
+        "finding": null,
+        "decision_rule": "Adopt the model-check copy if confirmed cost_per_outcome is <= control ($3.25) and kit_eligibility_rejection_rate is <= 12%.",
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 51,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_50",
+        "detail": "Total budget is $166 with objective cost_per_outcome and secondary limit kit_eligibility_rejection_rate <= 12%."
+      },
+      {
+        "source_id": "scope_287",
+        "detail": "New York City scope has max_spend_usd of $99."
+      },
+      {
+        "source_id": "scope_288",
+        "detail": "Chicago scope has max_spend_usd of $68."
+      },
+      {
+        "source_id": "ad-limit_10",
+        "detail": "Caps ad_01 in scope_287 at $47; sets NYC test slot on Jan 28 at $22/arm + $6 setup ($50 total), 15 recipients/arm at 18/day (1 delivery day) + 2 review days."
+      },
+      {
+        "source_id": "delivery_750",
+        "detail": "ad_01 in scope_287 achieved $4.33 cost_per_outcome and 8.33% rejection rate (meets <= 12%)."
+      },
+      {
+        "source_id": "delivery_751",
+        "detail": "ad_05 in scope_288 achieved $6.07 cost_per_outcome and 8.89% rejection rate (meets <= 12%)."
+      },
+      {
+        "source_id": "delivery_752",
+        "detail": "ad_05 in scope_287 achieved $3.25 cost_per_outcome but failed secondary limit at 14.29% (> 12%)."
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "ad_05 copy omits the eligible dresser model check."
+      }
+    ],
+    "rationale": "We reserve $47 for ad_01 in New York City (capped by ad-limit_10) and $68 for ad_05 in Chicago (capped by scope_288), leaving $51 unallocated; ad_05 in New York City is excluded because its 14.29% rejection rate exceeds the 12% limit. The proposed NYC copy test costs $50 ($22 x 2 arms + $6 setup), which fits within the $51 unallocated budget. Starting January 28 (day zero), 15 recipients per arm at 18/day requires 1 delivery day plus 2 review days, yielding a result date of January 31, which meets the January 31 deadline."
+  }
+}

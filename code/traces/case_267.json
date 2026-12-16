@@ -1,0 +1,222 @@
+{
+  "case_id": "case_267",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-21",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "summary": "NVIDIA · Get infrastructure teams to download the AI factory guide"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_267",
+        "as_of": "2026-08-21"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_267",
+        "as_of": "2026-08-21",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_267",
+        "as_of": "2026-08-21"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_10",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_267",
+        "ad_id": "ad_46"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_267",
+        "ad_id": "ad_47"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_267",
+        "ad_id": "ad_49"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7184,
+      "cached_input_tokens": 0,
+      "output_tokens": 987,
+      "thinking_tokens": 0,
+      "latency_ms": 2473.32,
+      "estimated_standard_cost_usd": 0.0011132,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_267",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 180
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 147
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "ad_copy",
+        "proposed_change": "Ensure copy explicitly includes the cost and capacity sizing guide message to satisfy placement approval requirements.",
+        "reference": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+        "reason": "Placement approval requires the shipped creative to use the cost and capacity sizing guide message.",
+        "source_id": "ad_47"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_267",
+        "detail": "Client question and constraints specifying placement review requirements and success criteria."
+      },
+      {
+        "source_id": "campaign_10",
+        "detail": "Campaign brief outlining objectives and budget."
+      },
+      {
+        "source_id": "scope_1194",
+        "detail": "Eligible scope for US Northeast Facebook feed deployment."
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Ad variant featuring explicit cost and capacity messaging in compliance with placement rules."
+      },
+      {
+        "source_id": "delivery_2120",
+        "detail": "Historical performance and secondary metric compliance for ad_47."
+      }
+    ],
+    "rationale": "Under the placement review guidelines requiring the shipped creative to explicitly use the cost and capacity sizing guide message, ad_47 is selected as it directly incorporates cost and capacity considerations in its copy ('Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations...'). Ad_46 focuses on systems and infrastructure choices rather than explicitly detailing cost and capacity sizing. Therefore, the full USD 120 budget is allocated to ad_47 under scope_1194, satisfying all guardrails and passing secondary metrics."
+  }
+}

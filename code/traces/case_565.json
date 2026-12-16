@@ -1,0 +1,258 @@
+{
+  "case_id": "case_565",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "summary": "LinkedIn · Get B2B marketers to launch their first LinkedIn ad"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_565",
+        "as_of": "2026-08-28"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_565",
+        "as_of": "2026-08-28",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_565",
+        "as_of": "2026-08-28"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_28",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_565",
+        "ad_id": "ad_131"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_565",
+        "ad_id": "ad_132"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_565",
+        "ad_id": "ad_184"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8769,
+      "cached_input_tokens": 0,
+      "output_tokens": 1505,
+      "thinking_tokens": 0,
+      "latency_ms": 3467.82,
+      "estimated_standard_cost_usd": 0.0014789,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_565",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 315
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 55
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 570
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 110
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_565",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm 02 (ad_184) achieved a lower cost per outcome ($5.60 vs $11.20) and a confirmed secondary failure rate of 8.77% (meeting the <=10% limit), outperforming the control arm 01 (ad_131). The independent post-flight roster reconciliation confirmed valid disjoint subject assignments across both arms.",
+        "decision_rule": "Select the variant with the lower cost per verified first campaign published while maintaining a first sandbox publish failure rate <= 10.0%.",
+        "estimated_cost_usd": 615.9,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_565",
+        "detail": "Client request and parameters for Texas B2B marketer LinkedIn campaign financing."
+      },
+      {
+        "source_id": "campaign_28",
+        "detail": "Campaign brief for getting B2B marketers to publish their first LinkedIn ad in the sandbox."
+      },
+      {
+        "source_id": "scope_239",
+        "detail": "Eligible scope in Texas for LinkedIn desktop feed with max spend of $120."
+      },
+      {
+        "source_id": "scope_240",
+        "detail": "Ineligible scope in New York."
+      },
+      {
+        "source_id": "delivery_693",
+        "detail": "Delivery data and metrics for control ad_131 in scope_239."
+      },
+      {
+        "source_id": "delivery_694",
+        "detail": "First treatment delivery data for ad_184 in scope_239."
+      },
+      {
+        "source_id": "delivery_695",
+        "detail": "Second treatment delivery data for ad_184 in scope_239."
+      },
+      {
+        "source_id": "ab-test_565",
+        "detail": "A/B test readout comparing ad_131 (arm_01) and ad_184 (arm_02)."
+      },
+      {
+        "source_id": "secondary-report_791",
+        "detail": "Confirmed secondary failure rate for ad_131 meeting the limit."
+      },
+      {
+        "source_id": "secondary-report_792",
+        "detail": "Confirmed secondary failure rate for delivery 694 of ad_184."
+      },
+      {
+        "source_id": "secondary-report_793",
+        "detail": "Confirmed secondary failure rate for delivery 695 of ad_184."
+      }
+    ],
+    "rationale": "Texas should finance the newer LinkedIn sandbox ad (ad_184) for the next enrollment, allocating the full $120 budget to scope_239. Reconstruction of the assigned-arm readout (ab-test_565) confirms that ad_184 (Arm 02) successfully passed publication verification and outperformed the control ad_131 (Arm 01) with a superior cost per outcome ($5.60 vs $11.20) while safely satisfying the secondary failure rate limit of 8.77% (<= 10.0%). First-publication verification checks have passed for both candidate ads, establishing ad_184 as the optimal choice."
+  }
+}

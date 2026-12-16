@@ -1,0 +1,298 @@
+{
+  "case_id": "case_598",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "summary": "DailyObjects · Sell the Stack Leatherette case"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_598",
+        "as_of": "2026-05-13"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_598",
+        "as_of": "2026-05-13",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_598",
+        "as_of": "2026-05-13"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_07",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_598",
+        "ad_id": "ad_33"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_598",
+        "ad_id": "ad_34"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8803,
+      "cached_input_tokens": 0,
+      "output_tokens": 1630,
+      "thinking_tokens": 0,
+      "latency_ms": 4199.98,
+      "estimated_standard_cost_usd": 0.0015323,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10874,
+      "cached_input_tokens": 0,
+      "output_tokens": 1680,
+      "thinking_tokens": 0,
+      "latency_ms": 3682.26,
+      "estimated_standard_cost_usd": 0.0017594,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 6 validation errors for CampaignPlan\ndecision_metrics.2.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.2.primary.limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.2.primary.meets_limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.2.primary.numerator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.2.primary.denominator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.2.secondary\n  Field required [type=missing, input_value={'ad_variant_id': 'ad_34'...e, 'denominator': None}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_598",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_303"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_304"
+        },
+        "allocation_usd": 82.0
+      }
+    ],
+    "unallocated_budget_usd": 65.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_303"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 47
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 20
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_303"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 12.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 55
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 27
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_304"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 44
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 14
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_33",
+        "element": "copy and carousel opening slide",
+        "proposed_change": "Incorporate an explicit phone-model compatibility check step before color selection in the opening hook copy and visual card.",
+        "reference": "Slide 1 / ad_copy: 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.'",
+        "reason": "Addresses the client objective to test whether leading explicitly with phone model compatibility verification reduces return rates and improves conversion confidence.",
+        "source_id": "ad_33"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Standard color-first prompt)",
+          "Variant (Compatibility-first verification prompt)"
+        ],
+        "varied": [
+          "Initial headline and opening slide framing emphasizing phone model compatibility check prior to color selection"
+        ],
+        "held_fixed": [
+          "Audience targeting in Mumbai",
+          "Placement",
+          "Product imagery",
+          "Pricing and offer"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the compatibility-first creative variant if it achieves a lower cost per retained eligible order while maintaining an eligible case return rate at or below 10%.",
+        "estimated_cost_usd": 56.0,
+        "available_for_test_usd": 65.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_598",
+        "detail": "Client request and parameters for budget allocation and A/B test assessment."
+      },
+      {
+        "source_id": "campaign_07",
+        "detail": "Campaign brief for DailyObjects Stack Leatherette case."
+      },
+      {
+        "source_id": "scope_303",
+        "detail": "Mumbai scope configuration and maximum spend limits."
+      },
+      {
+        "source_id": "scope_304",
+        "detail": "Delhi NCR scope configuration and maximum spend limits."
+      },
+      {
+        "source_id": "ad-limit_34",
+        "detail": "Signed placement clearance limiting ad_33 spend in scope_303 to USD 60."
+      },
+      {
+        "source_id": "delivery_774",
+        "detail": "Performance and confirmed secondary return rate for ad_33 in Mumbai (meets limit)."
+      },
+      {
+        "source_id": "delivery_775",
+        "detail": "Performance and confirmed secondary return rate for ad_34 in Delhi NCR (meets limit)."
+      },
+      {
+        "source_id": "delivery_776",
+        "detail": "Performance for ad_34 in Mumbai showing secondary return rate exceeding the 10% limit (fails limit)."
+      }
+    ],
+    "rationale": "We funded the approved rollout placements up to their applicable caps ($60 for ad_33 in Mumbai under ad-limit_34, and $82 for ad_34 in Delhi NCR under scope_304), totaling $142 and leaving an unallocated balance of $65. Ad_34 in Mumbai was excluded due to failing the secondary return rate limit of 10% (achieving 12.73%). Using the remaining $65 balance, we assessed a proposed A/B test in Mumbai to evaluate leading with phone model compatibility before color selection; this test requires $56 ($20 per arm across 2 arms plus a $16 setup fee), which fits comfortably within the available unallocated budget and satisfies the decision deadline."
+  }
+}

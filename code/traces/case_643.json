@@ -1,0 +1,313 @@
+{
+  "case_id": "case_643",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-24",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "summary": "Stripe · Get merchants to complete their first Payment Link checkout"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_643",
+        "as_of": "2026-10-24"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_643",
+        "as_of": "2026-10-24",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_643",
+        "as_of": "2026-10-24"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_23",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 11
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_643",
+        "ad_id": "ad_107"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_643",
+        "ad_id": "ad_108"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_643",
+        "ad_id": "ad_109"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_643",
+        "ad_id": "ad_110"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_643",
+        "ad_id": "ad_111"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_643",
+        "ad_id": "ad_112"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_643",
+        "ad_id": "ad_177"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_643",
+        "ad_id": "ad_178"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_643",
+        "ad_id": "ad_191"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_643",
+        "ad_id": "ad_204"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_643",
+        "ad_id": "ad_205"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 22338,
+      "cached_input_tokens": 2038,
+      "output_tokens": 1058,
+      "thinking_tokens": 0,
+      "latency_ms": 3660.49,
+      "estimated_standard_cost_usd": 0.00250415,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_643",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1464"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1464"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.99,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 101
+        },
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 14
+      },
+      {
+        "ad_variant_id": "ad_191",
+        "scope": {
+          "scope_id": "scope_1464"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 100
+        },
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 28
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_643",
+        "detail": "Client request for US Eastern Payment Link rollout evaluating English (ad_107) and Spanish (ad_191) variants."
+      },
+      {
+        "source_id": "delivery_2485",
+        "detail": "English variant ad_107 has confirmed primary cost per outcome of $8.05 and a confirmed secondary misrouting rate of 0.99% (1/101)."
+      },
+      {
+        "source_id": "delivery_2486",
+        "detail": "Spanish variant ad_191 has pending secondary misrouting rate status (1 misroute out of 98 adjudicated checkouts, 2 unresolved in a 100-checkout cohort)."
+      },
+      {
+        "source_id": "secondary-report_2497",
+        "detail": "Spanish variant secondary report shows pending status with denominator 100 and settles on 2026-10-26."
+      }
+    ],
+    "rationale": "For the Spanish variant (ad_191), the audit records 1 misroute among 98 adjudicated checkouts out of a 100-checkout cohort, with 2 unresolved. Assuming each unresolved checkout can add at most one misroute, the best-case misrouting rate is 1.0% (1/100) and the worst-case rate is 3.0% (3/100). Because the worst-case rate of 3.0% exceeds the 2% limit and its secondary metric status is pending until settlement on 2026-10-26, ad_191 cannot be funded today under the strict cutoff rules. The option can tolerate at most 1 additional misroute among the 2 unresolved checkouts to stay at or below the 2% limit (2 misroutes out of 100 = 2.0%). Therefore, today's $140 budget is allocated entirely to the English variant (ad_107), which has a confirmed secondary misrouting rate of 0.99% (meeting the <=2% limit) and confirmed eligibility."
+  }
+}

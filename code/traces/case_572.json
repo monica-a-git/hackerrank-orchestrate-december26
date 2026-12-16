@@ -1,0 +1,222 @@
+{
+  "case_id": "case_572",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "summary": "LinkedIn · Get B2B marketers to launch their first LinkedIn ad"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_572",
+        "as_of": "2026-08-27"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_572",
+        "as_of": "2026-08-27",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_572",
+        "as_of": "2026-08-27"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_28",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_572",
+        "ad_id": "ad_131"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_572",
+        "ad_id": "ad_132"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_572",
+        "ad_id": "ad_134"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 7461,
+      "cached_input_tokens": 0,
+      "output_tokens": 983,
+      "thinking_tokens": 0,
+      "latency_ms": 3034.05,
+      "estimated_standard_cost_usd": 0.0011393,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_572",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 306
+        },
+        "spend_usd": 457.8,
+        "qualifying_outcomes": 54
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 378
+        },
+        "spend_usd": 457.8,
+        "qualifying_outcomes": 54
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_132",
+        "element": "ad_copy",
+        "proposed_change": "Place the draft-to-publish sandbox walkthrough copy before the high-level benefit statement.",
+        "reference": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "reason": "Placement approval requires the shipped creative to lead with first sandbox publish walkthrough copy.",
+        "source_id": "ad_132"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_572",
+        "detail": "Client question and constraints for case_572."
+      },
+      {
+        "source_id": "scope_1337",
+        "detail": "Eligible scope in Texas with max spend of 120 USD."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Ad variant 131 copy and details."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Ad variant 132 copy, lower failure rate (6.35%), and selected placement."
+      },
+      {
+        "source_id": "delivery_2316",
+        "detail": "Historical delivery and secondary performance for ad_132."
+      }
+    ],
+    "rationale": "Under the placement review and budget cap of USD 120 for scope_1337, ad_132 is selected because it achieves a superior secondary metric performance (6.35% failure rate) compared to ad_131 (7.84%). The draft-to-publish copy step should appear before the high-level benefit per placement approval requirements."
+  }
+}

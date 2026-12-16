@@ -1,0 +1,369 @@
+{
+  "case_id": "case_246",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-08",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "summary": "Cursor · Get developers to review their first Cursor agent change"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_246",
+        "as_of": "2026-10-08"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_246",
+        "as_of": "2026-10-08",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_246",
+        "as_of": "2026-10-08"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_29",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_246",
+        "ad_id": "ad_135"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_246",
+        "ad_id": "ad_136"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_246",
+        "ad_id": "ad_137"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_246",
+        "ad_id": "ad_138"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_246",
+        "ad_id": "ad_185"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_246",
+        "ad_id": "ad_186"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_246",
+        "ad_id": "ad_206"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_246",
+        "ad_id": "ad_207"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 17837,
+      "cached_input_tokens": 0,
+      "output_tokens": 1797,
+      "thinking_tokens": 0,
+      "latency_ms": 4552.99,
+      "estimated_standard_cost_usd": 0.0025025,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 19879,
+      "cached_input_tokens": 0,
+      "output_tokens": 1775,
+      "thinking_tokens": 0,
+      "latency_ms": 3351.78,
+      "estimated_standard_cost_usd": 0.0026979,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 3 validation errors for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.meets_limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_246",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1190"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1190"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 402
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 31
+      },
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1190"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 414
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 42
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_207",
+        "element": "visual hook and framing",
+        "proposed_change": "Test an opening shot that directly features the open laptop interface in the first second (00:00–00:01) to increase early engagement while keeping the rest of the green-sweater interview framing and CTA fixed.",
+        "reference": "00:00–00:01.0",
+        "reason": "Video segment metrics show higher CTA click-through in subsequent seconds (00:01.0–00:02.1 yielding 0.73 clicks per 100 starts) compared to the initial opening frame.",
+        "source_id": "video-segment_592"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_246",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Presentation format and CTA differ between ad_207 (arm_01) and ad_206 (arm_02)."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates, qualifying cohort, offer, and destination."
+        ],
+        "finding": "Arm 01 (ad_207) achieved a superior cost per outcome of $11.27 with a failure rate of 8.70% (meeting the <12% limit), outperforming Arm 02 (ad_206, cost per outcome $15.26, failure rate 8.96%).",
+        "decision_rule": "",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_control",
+          "arm_treatment"
+        ],
+        "varied": [
+          "Opening video frame (adding a direct laptop screen view at 00:00–00:01)"
+        ],
+        "held_fixed": [
+          "Audience, Northeast LinkedIn feed placement, offer, destination, and CTA"
+        ],
+        "finding": "",
+        "decision_rule": "Switch to treatment if cost per qualifying first-submitted review decreases while maintaining first_exercise_test_failure_rate <= 12%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_246",
+        "detail": "Client request details and constraints for Northeast Cursor account."
+      },
+      {
+        "source_id": "campaign_29",
+        "detail": "Campaign brief outlining success criteria and budget rules."
+      },
+      {
+        "source_id": "scope_1190",
+        "detail": "Eligible scope for US Northeast LinkedIn feed."
+      },
+      {
+        "source_id": "ad-limit_855",
+        "detail": "Signed trafficking handoff and max spend cap for ad_206."
+      },
+      {
+        "source_id": "ad-limit_856",
+        "detail": "Signed trafficking handoff and max spend cap for ad_207."
+      },
+      {
+        "source_id": "delivery_2113",
+        "detail": "Delivery and performance record for ad_206."
+      },
+      {
+        "source_id": "delivery_2114",
+        "detail": "Delivery and performance record for ad_207."
+      },
+      {
+        "source_id": "ab-test_246",
+        "detail": "Completed A/B test comparison between ad_206 and ad_207."
+      },
+      {
+        "source_id": "video-segment_591",
+        "detail": "Video segment metrics for ad_207."
+      },
+      {
+        "source_id": "video-segment_592",
+        "detail": "Video segment metrics showing higher engagement in seconds 01.0-02.1 for ad_207."
+      }
+    ],
+    "rationale": "The Northeast Cursor account (scope_1190) is allocated its full $125 budget to the winning variant ad_207, which achieved a confirmed cost per outcome of $11.27 and a passing first exercise test failure rate of 8.70% in the analyzed A/B test (ab-test_246). Ad_206 is deprioritized due to its higher cost per outcome of $15.26. Review of delivery playback and video segment metrics (video-segment_592) confirms clearance under ad-limit_856 and identifies an opportunity to test an early laptop-focused opening frame. One first submitted review is counted following the assigned agent change test."
+  }
+}

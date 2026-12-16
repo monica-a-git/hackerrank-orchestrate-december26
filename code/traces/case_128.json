@@ -1,0 +1,271 @@
+{
+  "case_id": "case_128",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "summary": "Target · Sell more Apple gifts"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_128",
+        "as_of": "2026-12-19"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_128",
+        "as_of": "2026-12-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_128",
+        "as_of": "2026-12-19"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_02",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_128",
+        "ad_id": "ad_09"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_128",
+        "ad_id": "ad_10"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_128",
+        "ad_id": "ad_11"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_128",
+        "ad_id": "ad_145"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10763,
+      "cached_input_tokens": 0,
+      "output_tokens": 1464,
+      "thinking_tokens": 0,
+      "latency_ms": 3566.53,
+      "estimated_standard_cost_usd": 0.0016619,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_128",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 637
+        },
+        "spend_usd": 814.87,
+        "qualifying_outcomes": 91
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": null
+        },
+        "spend_usd": 814.87,
+        "qualifying_outcomes": 154
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_145",
+        "element": "copy",
+        "proposed_change": "Keep the opening line 'Check holiday pickup availability for this Apple Watch before you order.' permanently on ad_145 once its secondary fulfillment window settles.",
+        "reference": "Ad copy opening line for ad_145",
+        "reason": "Arm B generated 154 confirmed qualifying outcomes compared to 91 for control ad_09 in scope_133.",
+        "source_id": "ad_145"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_128",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to existing ad copy ('Check holiday pickup availability for this Apple Watch before you order.')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm A (ad_09) achieved 91 outcomes with a confirmed secondary late_gift_fulfillment_rate of 5.49% (meeting the <= 6% limit). Arm B (ad_145) achieved 154 outcomes, but its secondary metric status is pending settlement on 2026-12-23. Because the decision deadline is 2026-12-22 and domain rules prohibit funding placements with pending secondary metrics, ad_145 cannot be applied in Twin Cities before the next flight.",
+        "decision_rule": "Switch to ad_145 if its secondary fulfillment rate confirms <= 6% upon settlement.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_128",
+        "detail": "Client request and parameters for case_128 including decision deadline of 2026-12-22."
+      },
+      {
+        "source_id": "campaign_02",
+        "detail": "Campaign brief for Target selling Apple gifts."
+      },
+      {
+        "source_id": "ab-test_128",
+        "detail": "A/B test comparison report for ad_09 vs ad_145 in scope_133."
+      },
+      {
+        "source_id": "delivery_532",
+        "detail": "Control delivery metrics for ad_09 showing 91 qualifying outcomes and confirmed secondary rate."
+      },
+      {
+        "source_id": "delivery_533",
+        "detail": "Treatment delivery metrics for ad_145 showing 154 qualifying outcomes and pending secondary rate."
+      },
+      {
+        "source_id": "secondary-report_621",
+        "detail": "Confirmed secondary report for ad_09."
+      },
+      {
+        "source_id": "secondary-report_622",
+        "detail": "Pending secondary report for ad_145 settling on 2026-12-23."
+      }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_145) in Twin Cities before the next flight because its secondary late gift fulfillment rate is currently pending settlement until 2026-12-23, which falls after the decision deadline of 2026-12-22. Domain rules strictly prohibit funding placements with pending secondary metrics. Therefore, the budget is fully allocated to the safe control variant ad_09, which meets all guardrails with a confirmed 5.49% late fulfillment rate."
+  }
+}

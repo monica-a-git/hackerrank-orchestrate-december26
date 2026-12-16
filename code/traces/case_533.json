@@ -1,0 +1,295 @@
+{
+  "case_id": "case_533",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "summary": "Samsung · Make the Galaxy switch feel easier"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_533",
+        "as_of": "2026-03-24"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_533",
+        "as_of": "2026-03-24",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_533",
+        "as_of": "2026-03-24"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_09",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_533",
+        "ad_id": "ad_41"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_533",
+        "ad_id": "ad_42"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_533",
+        "ad_id": "ad_44"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_533",
+        "ad_id": "ad_45"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 12835,
+      "cached_input_tokens": 2032,
+      "output_tokens": 1531,
+      "thinking_tokens": 0,
+      "latency_ms": 4008.59,
+      "estimated_standard_cost_usd": 0.0017435,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_533",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1443"
+        },
+        "allocation_usd": 90
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 360
+        },
+        "spend_usd": 1121.01,
+        "qualifying_outcomes": 242
+      },
+      {
+        "ad_variant_id": "ad_45",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 105,
+          "denominator": 700
+        },
+        "spend_usd": 1121.01,
+        "qualifying_outcomes": 330
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1443"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 585
+        },
+        "spend_usd": 1121.01,
+        "qualifying_outcomes": 165
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_41",
+        "element": "product_demo",
+        "proposed_change": "Move the detailed workflow demonstration earlier in the video timeline to test if showing the workflow earlier increases qualified orders.",
+        "reference": "00:05-00:10",
+        "reason": "Test whether earlier feature demonstration improves conversion without violating return rate guardrails.",
+        "source_id": "ad_41"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Standard workflow timing)",
+          "Variant (Earlier workflow demonstration)"
+        ],
+        "varied": [
+          "Timing of product workflow demonstration"
+        ],
+        "held_fixed": [
+          "Audience scope",
+          "Placement",
+          "Offer",
+          "Spend"
+        ],
+        "finding": "Test is awaiting approval and does not affect today's spend allocation.",
+        "decision_rule": "Switch if primary cost per outcome improves while secondary eligible_fold8_return_rate remains <= 10%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 10,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_533",
+        "detail": "Client request and question parameters."
+      },
+      {
+        "source_id": "ad-limit_606",
+        "detail": "Current spend clearance cap of $60 for ad_41 in scope_1442."
+      },
+      {
+        "source_id": "ad-limit_607",
+        "detail": "Current spend clearance cap of $90 for ad_42 in scope_1443."
+      },
+      {
+        "source_id": "delivery_2451",
+        "detail": "Performance metrics and return rate compliance for ad_41."
+      },
+      {
+        "source_id": "delivery_2452",
+        "detail": "Performance metrics and return rate compliance for ad_42."
+      },
+      {
+        "source_id": "delivery_2453",
+        "detail": "ad_45 fails the secondary return rate limit of 10% (15% return rate)."
+      }
+    ],
+    "rationale": "To split the $160 budget across the two approved markets, we allocate $60 to ad_41 in California (scope_1442) and $90 to ad_42 in Texas (scope_1443) based on active spend limits and guardrail compliance, leaving $10 unallocated. Ad_45 is excluded because its return rate of 15% exceeds the 10% limit. The proposed creative test regarding earlier workflow demonstration is awaiting approval and should not affect today's spend allocations."
+  }
+}

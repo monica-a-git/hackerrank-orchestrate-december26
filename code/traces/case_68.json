@@ -1,0 +1,257 @@
+{
+  "case_id": "case_68",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-27",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "summary": "Nike · Sell the Air Monarch IV on and off the field"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_68",
+        "as_of": "2026-09-27"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_68",
+        "as_of": "2026-09-27",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_68",
+        "as_of": "2026-09-27"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_20",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_68",
+        "ad_id": "ad_92"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_68",
+        "ad_id": "ad_93"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_68",
+        "ad_id": "ad_95"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 9462,
+      "cached_input_tokens": 0,
+      "output_tokens": 1576,
+      "thinking_tokens": 1368,
+      "latency_ms": 12460.3,
+      "estimated_standard_cost_usd": 0.0101986,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_68",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 416
+        },
+        "spend_usd": 885.82,
+        "qualifying_outcomes": 195
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 816
+        },
+        "spend_usd": 885.82,
+        "qualifying_outcomes": 143
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_92",
+        "element": "image",
+        "proposed_change": "Add a bold, centered typographic headline above the Air Monarch IV sneaker (e.g., highlighting size availability or everyday trainer durability) while keeping the clean studio product shot and no-discount offer.",
+        "reference": "Bold, elegant serif typography reading 'Up to 40% off select styles' centered above gift-wrapped shopping bags",
+        "reason": "Adapts the prominent centered typographic visual hook from peer ad_95 into a controlled test without importing its 40% promotional discount.",
+        "source_id": "ad_95"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_92_control",
+          "ad_92_typographic_hook"
+        ],
+        "varied": [
+          "Centered typographic headline above the sneaker"
+        ],
+        "held_fixed": [
+          "scope_1092 (California, mobile iOS, Facebook feed)",
+          "Product image and no-discount offer",
+          "Equal arm spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the typographic hook variant only if it achieves a lower confirmed cost_per_outcome on retained_eligible_air_monarch_iv_order than ad_92_control while maintaining eligible_air_monarch_iv_return_rate <= 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_68",
+        "detail": "Budget is $125 USD, optimizing cost_per_outcome on retained_eligible_air_monarch_iv_order with eligible_air_monarch_iv_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1092",
+        "detail": "Eligible California scope with max_spend_usd of 125.0."
+      },
+      {
+        "source_id": "scope_1093",
+        "detail": "Ineligible New York scope (eligible: 0), excluded from allocation."
+      },
+      {
+        "source_id": "delivery_1974",
+        "detail": "ad_92 in scope_1092 achieved $4.54 cost_per_outcome (195 retained orders on $885.82 spend)."
+      },
+      {
+        "source_id": "secondary-report_2041",
+        "detail": "ad_92 in scope_1092 has a confirmed return rate of 6.25% (26/416 <= 10%)."
+      },
+      {
+        "source_id": "delivery_1975",
+        "detail": "ad_93 in scope_1092 achieved $6.19 cost_per_outcome (143 retained orders on $885.82 spend) with 7.35% return rate."
+      },
+      {
+        "source_id": "delivery_1977",
+        "detail": "Peer New Balance delivery tracked engagement_interaction (1,269) and verified_in_store_footwear_sale (72) with unavailable retained-order and return-rate metrics."
+      },
+      {
+        "source_id": "ad_95",
+        "detail": "Peer creative bundles a 40% off storewide holiday offer and uses bold centered serif typography above gift bags as its visual hook."
+      }
+    ],
+    "rationale": "Allocate the full $125 budget to ad_92 in eligible scope_1092, which delivers the lowest confirmed cost per retained Air Monarch IV order ($4.54 vs. $6.19 for ad_93) while passing the <= 10% return-rate guardrail (6.25%); scope_1093 is ineligible. Do not use New Balance (delivery_1977 / ad_95) to set an engagement target because it measures in-store sales and engagement interactions rather than retained online orders, lacks a return-rate guardrail, and bundles a 40% discount. Instead, borrow only ad_95's bold centered typographic hook above the product for a controlled follow-up test on ad_92."
+  }
+}

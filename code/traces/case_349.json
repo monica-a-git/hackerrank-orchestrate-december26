@@ -1,0 +1,204 @@
+{
+  "case_id": "case_349",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "summary": "Postman · Get more platform engineering guide downloads"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_349",
+        "as_of": "2026-02-20"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_349",
+        "as_of": "2026-02-20",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_349",
+        "as_of": "2026-02-20"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_05",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_349",
+        "ad_id": "ad_24"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_349",
+        "ad_id": "ad_25"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7350,
+      "cached_input_tokens": 0,
+      "output_tokens": 922,
+      "thinking_tokens": 0,
+      "latency_ms": 2440.69,
+      "estimated_standard_cost_usd": 0.0011038,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_349",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_507"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_507"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 77.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": false,
+          "numerator": 93,
+          "denominator": 120
+        },
+        "spend_usd": 631.08,
+        "qualifying_outcomes": 126
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_507"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 80.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": true,
+          "numerator": 104,
+          "denominator": 130
+        },
+        "spend_usd": 631.08,
+        "qualifying_outcomes": 90
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_349",
+        "detail": "Client request and guardrail constraints for case_349."
+      },
+      {
+        "source_id": "scope_507",
+        "detail": "Eligible US scope for LinkedIn feed delivery."
+      },
+      {
+        "source_id": "delivery_1086",
+        "detail": "Delivery metrics and secondary report for ad_24 showing 77.5% audited audience share (failing the 80% limit)."
+      },
+      {
+        "source_id": "delivery_1087",
+        "detail": "Delivery metrics and secondary report for ad_25 showing 80.0% audited audience share (passing the 80% limit)."
+      },
+      {
+        "source_id": "secondary-report_2501",
+        "detail": "Audited intended audience share report for ad_24."
+      },
+      {
+        "source_id": "secondary-report_2502",
+        "detail": "Audited intended audience share report for ad_25."
+      }
+    ],
+    "rationale": "Ad_24 is disqualified from funding because its intended audience share of delivered guides is 77.5%, failing the mandatory 80% guardrail limit. Therefore, the entire $140 budget is allocated to ad_25, which successfully meets the 80% audience share threshold with an 80.0% audited rate."
+  }
+}

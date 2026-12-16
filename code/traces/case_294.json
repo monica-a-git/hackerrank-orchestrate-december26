@@ -1,0 +1,275 @@
+{
+  "case_id": "case_294",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "summary": "AT&T · Switch the whole household"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_294",
+        "as_of": "2026-03-14"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_294",
+        "as_of": "2026-03-14",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_294",
+        "as_of": "2026-03-14"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_06",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_294",
+        "ad_id": "ad_152"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_294",
+        "ad_id": "ad_28"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_294",
+        "ad_id": "ad_29"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 9038,
+      "cached_input_tokens": 0,
+      "output_tokens": 1545,
+      "thinking_tokens": 0,
+      "latency_ms": 4285.32,
+      "estimated_standard_cost_usd": 0.0015218,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_294",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_152",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_152",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 381
+        },
+        "spend_usd": 621.54,
+        "qualifying_outcomes": 162
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 245
+        },
+        "spend_usd": 621.54,
+        "qualifying_outcomes": 78
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_152",
+        "element": "copy",
+        "proposed_change": "Retain the winning opening copy line 'Check all four devices before you start switching your household.' and 'Learn More' CTA across regional expansions (e.g., Houston).",
+        "reference": "Check all four devices before you start switching your household.",
+        "reason": "A/B test ab-test_294 proves this creative edit successfully improved qualifying outcomes and lowered cost per outcome compared to the control (ad_28).",
+        "source_id": "ad_152"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_294",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to existing ad copy (‘Check all four devices before you start switching your household.’) and changed CTA from ‘Shop Now’ to ‘Learn More’."
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend."
+        ],
+        "finding": "Arm B (ad_152) achieved 162 qualifying outcomes at a cost per outcome of $3.84 and a number transfer failure rate of 8.66% (meeting the <=10% limit), outperforming control arm_01 (ad_28, which yielded 78 outcomes at $7.97 per outcome and an 8.57% failure rate).",
+        "decision_rule": "Select the variant with the lowest confirmed cost per outcome while meeting the secondary failure rate limit.",
+        "estimated_cost_usd": 1243.08,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_294",
+        "detail": "Client case details and budget constraints."
+      },
+      {
+        "source_id": "campaign_06",
+        "detail": "Campaign background and success criteria."
+      },
+      {
+        "source_id": "scope_150",
+        "detail": "Eligible scope in Dallas-Fort Worth."
+      },
+      {
+        "source_id": "scope_151",
+        "detail": "Ineligible scope in Houston."
+      },
+      {
+        "source_id": "delivery_558",
+        "detail": "Delivery data for control ad_28."
+      },
+      {
+        "source_id": "delivery_559",
+        "detail": "Delivery data for treatment ad_152."
+      },
+      {
+        "source_id": "ab-test_294",
+        "detail": "A/B test comparison between ad_28 and ad_152."
+      },
+      {
+        "source_id": "secondary-report_648",
+        "detail": "Secondary transfer failure rate metric for ad_28."
+      },
+      {
+        "source_id": "secondary-report_649",
+        "detail": "Secondary transfer failure rate metric for ad_152."
+      },
+      {
+        "source_id": "ad_152",
+        "detail": "Winning treatment creative inspection."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Control creative inspection."
+      }
+    ],
+    "rationale": "The account team can claim that adding the qualifying checklist opening line and updating the CTA to 'Learn More' (ad_152) successfully improved household switching performance, yielding 162 qualifying outcomes at $3.84 per outcome compared to the control's $7.97, while comfortably meeting the <=10% number transfer failure rate limit (8.66%). We can repeat this winning creative edit in eligible matching scopes such as Houston once eligible. Following the greedy allocation baseline, the full $145 budget is allocated to ad_152 in scope_150."
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "case_id": "case_459",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "summary": "Postman · Get more platform engineering guide downloads"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_459",
+        "as_of": "2026-02-22"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_459",
+        "as_of": "2026-02-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_459",
+        "as_of": "2026-02-22"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_05",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_459",
+        "ad_id": "ad_149"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_459",
+        "ad_id": "ad_150"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_459",
+        "ad_id": "ad_210"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_459",
+        "ad_id": "ad_211"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_459",
+        "ad_id": "ad_24"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_459",
+        "ad_id": "ad_25"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_459",
+        "ad_id": "ad_26"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_459",
+        "ad_id": "ad_27"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11502,
+      "cached_input_tokens": 0,
+      "output_tokens": 1070,
+      "thinking_tokens": 0,
+      "latency_ms": 3554.22,
+      "estimated_standard_cost_usd": 0.0015782,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_459",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1306"
+        },
+        "allocation_usd": 110
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1306"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 43
+        },
+        "spend_usd": 74.04,
+        "qualifying_outcomes": 14
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_1306"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 47
+        },
+        "spend_usd": 74.04,
+        "qualifying_outcomes": 10
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_24",
+        "element": "copy",
+        "proposed_change": "Test a variation of the opening hook to emphasize 'API ownership' vs 'API sprawl' to see if it improves click-through rates.",
+        "reference": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "reason": "The current ad performs well, but testing the primary hook against the secondary value proposition could optimize the cost per outcome.",
+        "source_id": "ad_24"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Current Copy)",
+          "Variant (Ownership-focused Copy)"
+        ],
+        "varied": [
+          "Opening hook copy"
+        ],
+        "held_fixed": [
+          "Placement",
+          "Audience",
+          "Creative visual",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to variant if cost_per_outcome is lower and failed_guide_delivery_rate <= 8%.",
+        "estimated_cost_usd": 44,
+        "available_for_test_usd": 30,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_701",
+        "detail": "Defines the testing slot requirements and timeline for the US general guide."
+      },
+      {
+        "source_id": "delivery_2271",
+        "detail": "Confirms ad_24 is the top-performing eligible ad in scope_1306."
+      }
+    ],
+    "rationale": "Ad_24 is the most efficient eligible ad in the US scope (cost_per_outcome $5.29 vs $7.40). The proposed opening-copy test is feasible by the February 25 deadline (result date Feb 24), but the $44 estimated cost exceeds the $30 unallocated budget, making it currently unfunded. The allocation prioritizes the high-performing ad_24 up to its $110 limit."
+  }
+}

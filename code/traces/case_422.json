@@ -1,0 +1,200 @@
+{
+  "case_id": "case_422",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "summary": "IKEA · Get the free wall-anchoring kit"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_422",
+        "as_of": "2026-01-27"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_422",
+        "as_of": "2026-01-27",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_422",
+        "as_of": "2026-01-27"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_01",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_422",
+        "ad_id": "ad_01"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_422",
+        "ad_id": "ad_05"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 1,
+          "reason": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+          "status_code": 503,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 6566,
+      "cached_input_tokens": 4035,
+      "output_tokens": 792,
+      "thinking_tokens": 0,
+      "latency_ms": 2306.3,
+      "estimated_standard_cost_usd": 0.00067077,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_422",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_547"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_547"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 105
+        },
+        "spend_usd": 83.53,
+        "qualifying_outcomes": 20
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_547"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 81
+        },
+        "spend_usd": 83.53,
+        "qualifying_outcomes": 11
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_422",
+        "detail": "Client requests full $120 budget commitment for confirmed eligible kit requests under 3-day deadline."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Ad 01 delivers superior confirmed cost per outcome ($4.18) with passing eligibility rejection rate (9.52%)."
+      },
+      {
+        "source_id": "delivery_1146",
+        "detail": "Confirmed 20 qualifying outcomes meeting the client threshold of at least 9 confirmed outcomes."
+      }
+    ],
+    "rationale": "We can fully commit the remaining $120 budget today to ad_01 within scope_547. Ad 01 has a proven, confirmed cost per outcome of $4.18 and a kit eligibility rejection rate of 9.52% (well below the 12% ceiling), successfully fulfilling the requirement of at least 9 confirmed outcomes."
+  }
+}

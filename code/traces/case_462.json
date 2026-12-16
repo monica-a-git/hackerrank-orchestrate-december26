@@ -1,0 +1,242 @@
+{
+  "case_id": "case_462",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "summary": "Target · Sell more Apple gifts"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_462",
+        "as_of": "2026-12-17"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_462",
+        "as_of": "2026-12-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_462",
+        "as_of": "2026-12-17"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_02",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_462",
+        "ad_id": "ad_09"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_462",
+        "ad_id": "ad_10"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_462",
+        "ad_id": "ad_11"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "api_key_index": 0,
+          "reason": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+          "status_code": 503,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 9777,
+      "cached_input_tokens": 0,
+      "output_tokens": 1042,
+      "thinking_tokens": 0,
+      "latency_ms": 3967.53,
+      "estimated_standard_cost_usd": 0.0013945,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_462",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_939"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_938"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 176,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 1.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 561
+        },
+        "spend_usd": 994.18,
+        "qualifying_outcomes": 176
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_939"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 110,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 711
+        },
+        "spend_usd": 994.18,
+        "qualifying_outcomes": 110
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_11",
+        "element": "copy",
+        "proposed_change": "Test adding a 'Holiday Pickup' urgency badge to the AirPods Max 2 creative to align with the successful local pickup messaging observed in the Twin Cities scope.",
+        "reference": "AirPods Max 2",
+        "reason": "The current creative lacks the explicit pickup urgency that drove performance in the Twin Cities scope before the operational cutoff.",
+        "source_id": "ad_11"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Current)",
+          "Holiday Pickup Badge"
+        ],
+        "varied": [
+          "Visual overlay/badge"
+        ],
+        "held_fixed": [
+          "Copy",
+          "CTA",
+          "Audience",
+          "Placement"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to variant if net_fulfilled_featured_apple_unit count increases by >5% while maintaining late_gift_fulfillment_rate <= 6%.",
+        "estimated_cost_usd": 63,
+        "available_for_test_usd": 63,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_355",
+        "detail": "Ad 09 in scope 938 is restricted to 0 spend due to updated operations approval."
+      },
+      {
+        "source_id": "ad-limit_357",
+        "detail": "Ad 11 in scope 939 has 62 USD of approved local backup capacity."
+      }
+    ],
+    "rationale": "Ad 09 is ineligible for further spend due to an active operational limit (ad-limit_355). Ad 11 is the only eligible candidate with remaining capacity (ad-limit_357), allowing for the full 62 USD allocation. The remaining 63 USD is unallocated as no other eligible scopes or ads currently pass the operational compliance requirements."
+  }
+}

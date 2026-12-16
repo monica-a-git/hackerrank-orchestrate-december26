@@ -1,0 +1,320 @@
+{
+  "case_id": "case_477",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "summary": "Starbucks · From ad click to first app order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_477",
+        "as_of": "2026-06-04"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_477",
+        "as_of": "2026-06-04",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_477",
+        "as_of": "2026-06-04"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_03",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_477",
+        "ad_id": "ad_12"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_477",
+        "ad_id": "ad_13"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_477",
+        "ad_id": "ad_14"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_477",
+        "ad_id": "ad_146"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_477",
+        "ad_id": "ad_15"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_477",
+        "ad_id": "ad_16"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_477",
+        "ad_id": "ad_17"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_477",
+        "ad_id": "ad_192"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_477",
+        "ad_id": "ad_193"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 17656,
+      "cached_input_tokens": 0,
+      "output_tokens": 1175,
+      "thinking_tokens": 0,
+      "latency_ms": 3293.57,
+      "estimated_standard_cost_usd": 0.0022356,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 18954,
+      "cached_input_tokens": 2037,
+      "output_tokens": 1162,
+      "thinking_tokens": 0,
+      "latency_ms": 3069.4,
+      "estimated_standard_cost_usd": 0.00220743,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.unit_or_unit_type\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_477",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_568"
+        },
+        "allocation_usd": 57.0
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_568"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 187,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 770
+        },
+        "spend_usd": 1183.49,
+        "qualifying_outcomes": 187
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_568"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 253,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 99,
+          "denominator": 1254
+        },
+        "spend_usd": 1183.49,
+        "qualifying_outcomes": 253
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_477",
+        "detail": "Seattle budget and rule to select at most one block based on projected outcomes."
+      },
+      {
+        "source_id": "ad-limit_721",
+        "detail": "Signed indivisible booking quote of $57 for ad_13 in scope_568."
+      },
+      {
+        "source_id": "ad-limit_719",
+        "detail": "Signed indivisible booking quote of $116 for ad_12 in scope_568."
+      },
+      {
+        "source_id": "delivery_1178",
+        "detail": "Historical delivery for ad_13 showing 253 outcomes for $1183.49 spend and 7.89% uninstall rate."
+      },
+      {
+        "source_id": "delivery_1179",
+        "detail": "Historical delivery for ad_12 showing 187 outcomes for $1183.49 spend and 7.14% uninstall rate."
+      },
+      {
+        "source_id": "secondary-report_1247",
+        "detail": "Confirmed seven-day uninstall rate for ad_13 meeting the 10% limit."
+      },
+      {
+        "source_id": "secondary-report_1248",
+        "detail": "Confirmed seven-day uninstall rate for ad_12 meeting the 10% limit."
+      }
+    ],
+    "rationale": "Seattle has two eligible fixed pickup bookings (`ad_13` at $57 and `ad_12` at $116) and can reserve at most one block within the $130 budget and 10% uninstall ceiling. Projecting outcomes using historical delivery data (ad_13: floor(57 / 1183.49 * 253) = 12 outcomes; ad_12: floor(116 / 1183.49 * 187) = 18 outcomes), ad_12 yields more projected outcomes. However, ad_12's quote of $116 exceeds the remaining unallocated budget after reserving ad_13, or if evaluating mutually exclusive complete blocks, ad_13 is fully funded at its signed amount of $57 while leaving $73 unallocated because reserving ad_12 ($116) would exceed the total $130 budget. Both ads meet the secondary uninstall rate limit (7.89% and 7.14% respectively)."
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "case_id": "case_382",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-23",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "summary": "Stripe · Get merchants to complete their first Payment Link checkout"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_382",
+        "as_of": "2026-10-23"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_382",
+        "as_of": "2026-10-23",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_382",
+        "as_of": "2026-10-23"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_23",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 11
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_382",
+        "ad_id": "ad_107"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_382",
+        "ad_id": "ad_108"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_382",
+        "ad_id": "ad_109"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_382",
+        "ad_id": "ad_110"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_382",
+        "ad_id": "ad_111"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_382",
+        "ad_id": "ad_112"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_382",
+        "ad_id": "ad_177"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_382",
+        "ad_id": "ad_178"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_382",
+        "ad_id": "ad_191"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_382",
+        "ad_id": "ad_204"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_382",
+        "ad_id": "ad_205"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 22090,
+      "cached_input_tokens": 0,
+      "output_tokens": 885,
+      "thinking_tokens": 0,
+      "latency_ms": 2899.15,
+      "estimated_standard_cost_usd": 0.002563,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_382",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_525"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_525"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_attempt_assigned_test_link_share",
+          "value": 95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 95,
+          "meets_limit": true,
+          "numerator": 95,
+          "denominator": 100
+        },
+        "spend_usd": 632.03,
+        "qualifying_outcomes": 91
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_525"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_attempt_assigned_test_link_share",
+          "value": 91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 95,
+          "meets_limit": false,
+          "numerator": 91,
+          "denominator": 100
+        },
+        "spend_usd": 632.03,
+        "qualifying_outcomes": 119
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_382",
+        "detail": "Client request for one US Eastern Payment Link booking requiring clean live-mode audit and first-attempt routing audit meeting a 95% floor."
+      },
+      {
+        "source_id": "scope_525",
+        "detail": "Eligible US Eastern scope with a max spend of USD 140.0."
+      },
+      {
+        "source_id": "delivery_1113",
+        "detail": "Ad 107 historical delivery achieving a confirmed 95% first-attempt assigned test link share (95/100) and zero live-mode misroutes."
+      },
+      {
+        "source_id": "delivery_1114",
+        "detail": "Ad 108 historical delivery failing the secondary limit with a 91% first-attempt assigned test link share (91/100)."
+      }
+    ],
+    "rationale": "Allocated the full USD 140 budget to ad_107 in scope_525 because it successfully meets the 95% secondary limit for first-attempt assigned test link share (95/100) and maintains zero live-mode misroutes. Ad_108 is excluded from funding because its first-attempt share is 91%, which falls below the mandatory 95% floor."
+  }
+}

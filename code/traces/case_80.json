@@ -1,0 +1,278 @@
+{
+  "case_id": "case_80",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-24",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "summary": "Stripe · Get merchants to complete their first Payment Link checkout"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_80",
+        "as_of": "2026-10-24"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_80",
+        "as_of": "2026-10-24",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_80",
+        "as_of": "2026-10-24"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_23",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 11
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_80",
+        "ad_id": "ad_107"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_80",
+        "ad_id": "ad_108"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_80",
+        "ad_id": "ad_109"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_80",
+        "ad_id": "ad_110"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_80",
+        "ad_id": "ad_178"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 14549,
+      "cached_input_tokens": 0,
+      "output_tokens": 1292,
+      "thinking_tokens": 0,
+      "latency_ms": 3466.64,
+      "estimated_standard_cost_usd": 0.0019717,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_80",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_178",
+        "scope": {
+          "scope_id": "scope_221"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_221"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.99,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 303
+        },
+        "spend_usd": 369.9,
+        "qualifying_outcomes": 42
+      },
+      {
+        "ad_variant_id": "ad_178",
+        "scope": {
+          "scope_id": "scope_221"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 315
+        },
+        "spend_usd": 369.9,
+        "qualifying_outcomes": 84
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_80",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy ('Open the assigned Payment Link in test mode before starting checkout.') and changed CTA from 'Sign Up' to 'Learn More'."
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_178) achieved 84 qualifying outcomes at a cost per outcome of $4.40 compared to Arm A (ad_107) at $8.81, isolating the creative edit's positive impact on test-mode checkouts. Both arms successfully met the secondary live-mode misrouting rate limit (<2%).",
+        "decision_rule": "",
+        "estimated_cost_usd": 369.9,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_80",
+        "detail": "Client request and parameters for case_80."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Campaign brief for campaign_23."
+      },
+      {
+        "source_id": "scope_221",
+        "detail": "Eligible scope for US Eastern small merchants."
+      },
+      {
+        "source_id": "ab-test_80",
+        "detail": "A/B test isolating the creative edit between ad_107 and ad_178."
+      },
+      {
+        "source_id": "delivery_666",
+        "detail": "Delivery and performance metrics for control ad_107."
+      },
+      {
+        "source_id": "delivery_667",
+        "detail": "Delivery and performance metrics for treatment ad_178."
+      },
+      {
+        "source_id": "secondary-report_761",
+        "detail": "Secondary misrouting rate confirmation for delivery_666."
+      },
+      {
+        "source_id": "secondary-report_762",
+        "detail": "Secondary misrouting rate confirmation for delivery_667."
+      }
+    ],
+    "rationale": "Based on A/B test ab-test_80, we can claim that adding the opening instruction ('Open the assigned Payment Link in test mode before starting checkout.') and updating the CTA to 'Learn More' (ad_178) successfully halved the cost per outcome from $8.81 to $4.40 while maintaining a safe live-mode misrouting rate (0.95%). This creative edit can be repeated across similar merchant acquisition workflows in other regions. Following the baseline, the entire $140 budget is allocated to the winning treatment ad_178 in scope_221."
+  }
+}

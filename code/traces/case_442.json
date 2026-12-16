@@ -1,0 +1,348 @@
+{
+  "case_id": "case_442",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "summary": "Starbucks · From ad click to first app order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_442",
+        "as_of": "2026-06-02"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_442",
+        "as_of": "2026-06-02",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_442",
+        "as_of": "2026-06-02"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_03",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_442",
+        "ad_id": "ad_12"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_442",
+        "ad_id": "ad_13"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 2
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_442",
+        "ad_id": "ad_14"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_442",
+        "ad_id": "ad_146"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_442",
+        "ad_id": "ad_15"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_442",
+        "ad_id": "ad_16"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_442",
+        "ad_id": "ad_17"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_442",
+        "ad_id": "ad_192"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_442",
+        "ad_id": "ad_193"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 17823,
+      "cached_input_tokens": 0,
+      "output_tokens": 1767,
+      "thinking_tokens": 0,
+      "latency_ms": 4798.01,
+      "estimated_standard_cost_usd": 0.0024891,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 19669,
+      "cached_input_tokens": 2037,
+      "output_tokens": 1310,
+      "thinking_tokens": 0,
+      "latency_ms": 3543.98,
+      "estimated_standard_cost_usd": 0.00233812,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "decision_metrics (ad_13, scope_293) secondary.name='seven_day_uninstall_path' != secondary_metric 'seven_day_uninstall_rate'"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_442",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "allocation_usd": 42.0
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_294"
+        },
+        "allocation_usd": 58.0
+      }
+    ],
+    "unallocated_budget_usd": 20.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 30,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 12.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 58
+        },
+        "spend_usd": 105.0,
+        "qualifying_outcomes": 30
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 23,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 50
+        },
+        "spend_usd": 105.0,
+        "qualifying_outcomes": 23
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_294"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 18,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 48
+        },
+        "spend_usd": 105.0,
+        "qualifying_outcomes": 18
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_442",
+        "detail": "Question provides three fixed booking options totaling $120 and specifies fixed projected counts and uninstall caps."
+      },
+      {
+        "source_id": "scope_293",
+        "detail": "Seattle scope permits ad_13 up to its active ad limit of $62."
+      },
+      {
+        "source_id": "scope_294",
+        "detail": "Boston scope permits ad_12 up to $64."
+      },
+      {
+        "source_id": "delivery_759",
+        "detail": "Seattle ad_13 meets the uninstall limits with an 8.0% historical uninstall rate."
+      },
+      {
+        "source_id": "delivery_760",
+        "detail": "Boston ad_12 meets the uninstall limits with an 8.33% historical uninstall rate."
+      },
+      {
+        "source_id": "delivery_761",
+        "detail": "Seattle ad_12 fails the secondary limit with a 12.07% uninstall rate."
+      }
+    ],
+    "rationale": "With a $120 budget and three fixed, non-proratable booking options, we evaluate compliance with the 10% overall uninstall limit and 12% per-market uninstall cap. The standalone Seattle video option ($60 spend) projects 3 uninstalls from 20 installs (15.0%), violating the 12% market cap. The standalone Boston text option ($60 spend) is valid, but booking both standalone options exceeds our $120 budget. The two-market bundle option allocates $42 to Seattle ad_13 and $58 to Boston ad_12 ($100 total spend), yielding 17 qualifying orders while projecting an 8.33% uninstall rate in Seattle (1/12) and 5.56% in Boston (1/18), successfully meeting all market and overall secondary limits. Therefore, we book the two-market bundle for $100 and leave $20 unallocated."
+  }
+}

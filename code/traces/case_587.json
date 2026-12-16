@@ -1,0 +1,200 @@
+{
+  "case_id": "case_587",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-11",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "summary": "Fanout · Publish the first cross-post"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_587",
+        "as_of": "2026-04-11"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_587",
+        "as_of": "2026-04-11",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_587",
+        "as_of": "2026-04-11"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_13",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_587",
+        "ad_id": "ad_58"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_587",
+        "ad_id": "ad_61"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 7489,
+      "cached_input_tokens": 0,
+      "output_tokens": 978,
+      "thinking_tokens": 0,
+      "latency_ms": 2628.6,
+      "estimated_standard_cost_usd": 0.0011401,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_587",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1351"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1351"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 288
+        },
+        "spend_usd": 338.94,
+        "qualifying_outcomes": 90
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1351"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 306
+        },
+        "spend_usd": 338.94,
+        "qualifying_outcomes": 66
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_587",
+        "detail": "Client question regarding past campaign benchmark and placement allocation."
+      },
+      {
+        "source_id": "delivery_2334",
+        "detail": "Past campaign report (delivery_2334) in US Pacific showing different audience eligibility and cannot serve as a direct benchmark."
+      },
+      {
+        "source_id": "delivery_2332",
+        "detail": "Ad 58 in scope_1351 achieved a confirmed cost per outcome of $3.77 with a publication failure rate of 10.42%."
+      },
+      {
+        "source_id": "delivery_2333",
+        "detail": "Ad 61 in scope_1351 achieved a confirmed cost per outcome of $5.14 with a publication failure rate of 9.8%."
+      },
+      {
+        "source_id": "scope_1351",
+        "detail": "Eligible scope for the current campaign with a max spend of $135.00."
+      }
+    ],
+    "rationale": "The past campaign report from delivery_2334 cannot serve as a usable direct benchmark because it ran in a different region (US Pacific, scope_1352) with ineligible status for the current client scope, and delivery_2335 is incomplete/unavailable. For the current active scope (scope_1351), Ad 58 outperforms Ad 61 with a lower confirmed cost per outcome ($3.77 vs $5.14) while satisfying the secondary publication failure rate limit of 12%. Therefore, the full $135 budget is allocated to Ad 58 in scope_1351."
+  }
+}

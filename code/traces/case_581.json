@@ -1,0 +1,251 @@
+{
+  "case_id": "case_581",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-18",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "summary": "Red Bull · Get Red Bull into the festive shop"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_581",
+        "as_of": "2026-12-18"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_581",
+        "as_of": "2026-12-18",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_581",
+        "as_of": "2026-12-18"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_15",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_581",
+        "ad_id": "ad_67"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_581",
+        "ad_id": "ad_68"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_581",
+        "ad_id": "ad_70"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 8489,
+      "cached_input_tokens": 0,
+      "output_tokens": 1129,
+      "thinking_tokens": 0,
+      "latency_ms": 3115.2,
+      "estimated_standard_cost_usd": 0.0013005,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 9742,
+      "cached_input_tokens": 0,
+      "output_tokens": 1097,
+      "thinking_tokens": 0,
+      "latency_ms": 2627.9,
+      "estimated_standard_cost_usd": 0.001413,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.pressumed_spend_usd\n  Extra inputs are not permitted [type=extra_forbidden, input_value=609.76, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_581",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 480
+        },
+        "spend_usd": 609.76,
+        "qualifying_outcomes": 136
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 400
+        },
+        "spend_usd": 609.76,
+        "qualifying_outcomes": 136
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_68",
+        "element": "ad copy",
+        "proposed_change": "Incorporate retailer availability framing before the festive montage to align directly with pickup intent.",
+        "reference": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+        "reason": "Ad 68 explicitly addresses retail availability and stock check framing in its copy, matching the placement review requirement.",
+        "source_id": "ad_68"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_581",
+        "detail": "Client request and constraints for case_581."
+      },
+      {
+        "source_id": "scope_1344",
+        "detail": "Eligible Greater London Facebook mobile scope with $145 max spend."
+      },
+      {
+        "source_id": "scope_1345",
+        "detail": "Ineligible West Midlands tablet scope."
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Campaign ad variant 67 focusing on holiday get-togethers."
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Campaign ad variant 68 focusing on weekend drink pickup and retail stock availability."
+      },
+      {
+        "source_id": "delivery_2325",
+        "detail": "Delivery performance for ad_67 showing confirmed primary and secondary metrics."
+      },
+      {
+        "source_id": "delivery_2326",
+        "detail": "Delivery performance for ad_68 showing confirmed primary and secondary metrics."
+      }
+    ],
+    "rationale": "Under the placement review and prompt requirements emphasizing retailer availability and stock check framing, ad_68 is the correct candidate to fund as its copy explicitly asks 'Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.' Both ad_67 and ad_68 meet the primary and secondary guardrails under scope_1344, but ad_68 specifically answers the prompt's condition regarding retail availability preceding the montage. Therefore, the full $145 budget for scope_1344 is allocated to ad_68."
+  }
+}

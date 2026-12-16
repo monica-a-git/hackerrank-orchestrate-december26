@@ -1,0 +1,196 @@
+{
+  "case_id": "case_362",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-07",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "summary": "Apple · Get more shoppers to price a phone trade-in"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_362",
+        "as_of": "2026-11-07"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_362",
+        "as_of": "2026-11-07",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 6,
+        "scope_ad_pairs": 6,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_362",
+        "as_of": "2026-11-07"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_08",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_362",
+        "ad_id": "ad_37"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_362",
+        "ad_id": "ad_38"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9525,
+      "cached_input_tokens": 0,
+      "output_tokens": 893,
+      "thinking_tokens": 0,
+      "latency_ms": 2429.29,
+      "estimated_standard_cost_usd": 0.0013097,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_362",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_874"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_874"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 705
+        },
+        "spend_usd": 684.08,
+        "qualifying_outcomes": 120
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_874"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 546
+        },
+        "spend_usd": 684.08,
+        "qualifying_outcomes": 56
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_362",
+        "detail": "Client request specifies a budget of USD 155 and success event as the first completed eligible trade-in estimate."
+      },
+      {
+        "source_id": "scope_874",
+        "detail": "Eligible scope in California for mobile iOS users with a max spend of USD 155."
+      },
+      {
+        "source_id": "delivery_1656",
+        "detail": "Ad 37 delivered in scope_874 with a confirmed cost per outcome of USD 5.70 and invalid estimate rate of 5.67%."
+      },
+      {
+        "source_id": "delivery_1657",
+        "detail": "Ad 38 delivered in scope_874 with a confirmed cost per outcome of USD 12.22 and invalid estimate rate of 5.13%."
+      }
+    ],
+    "rationale": "The next spend should be backed by Ad 37 in scope_874, as it achieved the most efficient qualified delivery with a cost per completed eligible trade-in estimate of USD 5.70 compared to Ad 38's USD 12.22, while comfortably meeting the invalid estimate rate secondary limit of <=8%. The breakdown by ad variant within the eligible California mobile iOS scope matters most for efficiency. The full USD 155 budget is allocated to Ad 37."
+  }
+}

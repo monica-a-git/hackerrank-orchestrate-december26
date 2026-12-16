@@ -1,0 +1,242 @@
+{
+  "case_id": "case_482",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "summary": "CHAGEE · Sell the new tiramisu teas"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_482",
+        "as_of": "2026-07-22"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_482",
+        "as_of": "2026-07-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 2
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_482",
+        "as_of": "2026-07-22"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_22",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_482",
+        "ad_id": "ad_101"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_482",
+        "ad_id": "ad_102"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_482",
+        "ad_id": "ad_105"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9220,
+      "cached_input_tokens": 2026,
+      "output_tokens": 1229,
+      "thinking_tokens": 0,
+      "latency_ms": 3217.6,
+      "estimated_standard_cost_usd": 0.00126165,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_482",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "allocation_usd": 67.0
+      }
+    ],
+    "unallocated_budget_usd": 68.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 303
+        },
+        "spend_usd": 540.0,
+        "qualifying_outcomes": 48
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 324
+        },
+        "spend_usd": 454.72,
+        "qualifying_outcomes": 0
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "copy and visual composition",
+        "proposed_change": "Test an updated framing or hero image focusing specifically on the Da Hong Pao tea variant's layered ingredients and clearer call-to-action.",
+        "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "reason": "Ad ad_102 achieved zero fulfilled qualifying outcomes despite significant historical spend.",
+        "source_id": "ad_102"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (ad_102 current creative)",
+          "Variant (ad_102 revised copy and hero framing)"
+        ],
+        "varied": [
+          "creative framing and visual composition"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "budget",
+          "offer"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the revised creative if primary cost_per_outcome is confirmed and secondary paid_pickup_cancellation_rate <= 8.0%.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 68.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_482",
+        "detail": "Client question and constraints regarding ad_102 and fulfilled paid featured tiramisu drink orders."
+      },
+      {
+        "source_id": "ad-limit_113",
+        "detail": "Governing ad limit for ad_101 capping spend at USD 67.0."
+      },
+      {
+        "source_id": "delivery_1188",
+        "detail": "Historical performance for ad_101 showing confirmed cost per outcome of USD 11.25 and 48 qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_1187",
+        "detail": "Historical performance for ad_102 showing zero qualifying outcomes and unavailable primary metric status."
+      }
+    ],
+    "rationale": "We commit USD 67.0 to ad_101 under scope_574, fully utilizing its active ad limit, while leaving USD 68.0 unallocated from the total USD 135.0 budget. Ad_102 recorded a settled count of zero fulfilled qualifying outcomes and is therefore eligible for a follow-up creative test. We recommend proposing a controlled creative test for ad_102, which fits within the available testing allowance and unallocated budget."
+  }
+}

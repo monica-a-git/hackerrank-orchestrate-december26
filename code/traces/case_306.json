@@ -1,0 +1,200 @@
+{
+  "case_id": "case_306",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "summary": "DraftKings · Get football fans through their first app session"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_306",
+        "as_of": "2026-09-19"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_306",
+        "as_of": "2026-09-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_306",
+        "as_of": "2026-09-19"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_14",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_306",
+        "ad_id": "ad_63"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_306",
+        "ad_id": "ad_64"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 8250,
+      "cached_input_tokens": 0,
+      "output_tokens": 877,
+      "thinking_tokens": 0,
+      "latency_ms": 2612.41,
+      "estimated_standard_cost_usd": 0.0011758,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_306",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 546
+        },
+        "spend_usd": 1292.2,
+        "qualifying_outcomes": 266
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 672
+        },
+        "spend_usd": 1292.2,
+        "qualifying_outcomes": 210
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_306",
+        "detail": "Client request and parameters for case_306."
+      },
+      {
+        "source_id": "delivery_2172",
+        "detail": "Reference delivery extract used for review."
+      },
+      {
+        "source_id": "delivery_2169",
+        "detail": "Confirmed past performance for ad_63 in scope_1232."
+      },
+      {
+        "source_id": "delivery_2170",
+        "detail": "Confirmed past performance for ad_64 in scope_1232."
+      },
+      {
+        "source_id": "scope_1232",
+        "detail": "The only eligible scope for this campaign."
+      }
+    ],
+    "rationale": "Delivery reference delivery_2172 (scope_1231) yielded unavailable metrics and is ineligible, so past campaign reports from other scopes/regions cannot serve as direct viable benchmarks without matching eligibility. Spending should be allocated to eligible scope scope_1232, specifically to ad_63 which achieves a superior confirmed cost per outcome ($4.86) while comfortably meeting the secondary limit. Following the greedy allocation baseline, the full budget of $140 is allocated to ad_63 in scope_1232."
+  }
+}

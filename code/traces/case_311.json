@@ -1,0 +1,196 @@
+{
+  "case_id": "case_311",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "summary": "LinkedIn · Get B2B marketers to launch their first LinkedIn ad"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_311",
+        "as_of": "2026-08-25"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_311",
+        "as_of": "2026-08-25",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_311",
+        "as_of": "2026-08-25"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_28",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_311",
+        "ad_id": "ad_131"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_311",
+        "ad_id": "ad_132"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 6561,
+      "cached_input_tokens": 0,
+      "output_tokens": 864,
+      "thinking_tokens": 0,
+      "latency_ms": 2411.52,
+      "estimated_standard_cost_usd": 0.0010017,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_311",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 151
+        },
+        "spend_usd": 104.7,
+        "qualifying_outcomes": null
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 86
+        },
+        "spend_usd": 104.7,
+        "qualifying_outcomes": 10
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_311",
+        "detail": "Client requested committing the last $120 today with at least 8 confirmed outcomes required before funding unproven options."
+      },
+      {
+        "source_id": "ad-limit_102",
+        "detail": "Ad ad_132 has an active spend limit ceiling of $60.0 on scope_486."
+      },
+      {
+        "source_id": "delivery_1055",
+        "detail": "Ad ad_132 has 10 confirmed qualifying outcomes and a confirmed cost per outcome of $10.47."
+      },
+      {
+        "source_id": "delivery_1054",
+        "detail": "Ad ad_131 has a pending primary outcome status."
+      }
+    ],
+    "rationale": "We can allocate $60.0 today to ad_132, which meets the requirement of having at least 8 confirmed outcomes (10 confirmed qualifying outcomes) and adheres to its active spend limit ceiling of $60.0. Ad ad_131 remains pending on its primary outcome and cannot be funded for unproven performance. The remaining $60.0 of the $120 request is left unallocated due to ad spend caps."
+  }
+}

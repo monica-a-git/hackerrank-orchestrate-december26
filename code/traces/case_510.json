@@ -1,0 +1,212 @@
+{
+  "case_id": "case_510",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "summary": "LinkedIn · Get B2B marketers to launch their first LinkedIn ad"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_510",
+        "as_of": "2026-08-29"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_510",
+        "as_of": "2026-08-29",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_510",
+        "as_of": "2026-08-29"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_28",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_510",
+        "ad_id": "ad_131"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_510",
+        "ad_id": "ad_132"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 7037,
+      "cached_input_tokens": 2019,
+      "output_tokens": 1011,
+      "thinking_tokens": 0,
+      "latency_ms": 2752.58,
+      "estimated_standard_cost_usd": 0.00095668,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_510",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_590"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_590"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 11,
+          "denominator": 100
+        },
+        "spend_usd": 272.1,
+        "qualifying_outcomes": 60
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_590"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 250
+        },
+        "spend_usd": 272.1,
+        "qualifying_outcomes": 45
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_510",
+        "detail": "Client request and constraints for case_510."
+      },
+      {
+        "source_id": "campaign_28",
+        "detail": "Campaign brief for campaign_28."
+      },
+      {
+        "source_id": "scope_590",
+        "detail": "Eligible scope for Texas."
+      },
+      {
+        "source_id": "scope_591",
+        "detail": "Ineligible scope for New York."
+      },
+      {
+        "source_id": "delivery_1212",
+        "detail": "Historical delivery for ad_131 showing failure rate of 11.0% (exceeding the 10% limit)."
+      },
+      {
+        "source_id": "delivery_1213",
+        "detail": "Historical delivery for ad_132 showing failure rate of 8.0% (meeting the <10% limit)."
+      },
+      {
+        "source_id": "secondary-report_1281",
+        "detail": "Secondary metric report confirming ad_131 failure rate is 11% (fails guardrail)."
+      },
+      {
+        "source_id": "secondary-report_1282",
+        "detail": "Secondary metric report confirming ad_132 failure rate is 8% (passes guardrail)."
+      }
+    ],
+    "rationale": "Ad_131 fails the required guardrail with a first sandbox publish failure rate of 11.0%, exceeding the maximum allowable limit of 10%. Therefore, ad_132 is the only creative that complies with the secondary metric constraint while earning the next $120 within scope_590 (Texas). The entire $120 budget is allocated to ad_132 with $0 unallocated."
+  }
+}

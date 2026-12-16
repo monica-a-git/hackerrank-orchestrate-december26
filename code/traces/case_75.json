@@ -1,0 +1,209 @@
+{
+  "case_id": "case_75",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "summary": "Ramp · Get finance teams to attend a Ramp AI-spend demo"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_75",
+        "as_of": "2026-01-15"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_75",
+        "as_of": "2026-01-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_75",
+        "as_of": "2026-01-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_12",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_75",
+        "ad_id": "ad_161"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_75",
+        "ad_id": "ad_54"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_75",
+        "ad_id": "ad_55"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.6-flash",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 8906,
+      "cached_input_tokens": 0,
+      "output_tokens": 946,
+      "thinking_tokens": 0,
+      "latency_ms": 6559.15,
+      "estimated_standard_cost_usd": 0.0050368,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_75",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 124
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 159
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_638",
+        "detail": "Governing ad limit for ad_54 requiring cost ownership breakdown artwork and low-commitment Learn More action."
+      },
+      {
+        "source_id": "ad-limit_641",
+        "detail": "Governing ad limit for ad_55 requiring cost ownership breakdown artwork and low-commitment Learn More action."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Ad 54 features CTA 'Learn More' and visual breakdown 'See spend by team, project or key where available', fully matching active placement sign-off ad-limit_638."
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Ad 55 features CTA 'Request a demo', violating the low-commitment 'Learn More' action required by active placement sign-off ad-limit_641."
+      }
+    ],
+    "rationale": "Reconciling the active signed placement note (ad-limit_638 / ad-limit_641) requires an awareness placement showing team/project/key ownership breakdown while keeping the low-commitment 'Learn More' action. Ad_54 matches both requirements (showing 'See spend by team, project or key where available' with a 'Learn More' button), whereas ad_55 uses a high-commitment 'Request a demo' CTA. The visual breakdown text ('See spend by team, project or key where available') must survive any artwork refresh. Each qualified demo attended by a qualifying company is credited toward the primary cost-per-outcome metric."
+  }
+}

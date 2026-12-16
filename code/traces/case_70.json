@@ -1,0 +1,224 @@
+{
+  "case_id": "case_70",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "summary": "Nike · Sell the Air Monarch IV on and off the field"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_70",
+        "as_of": "2026-09-23"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_70",
+        "as_of": "2026-09-23",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_70",
+        "as_of": "2026-09-23"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_20",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_70",
+        "ad_id": "ad_92"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_70",
+        "ad_id": "ad_93"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_70",
+        "ad_id": "ad_95"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.6-flash",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-4-hydrogen",
+          "api_key_index": 2,
+          "reason": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+          "status_code": 503,
+          "action": "cooldown"
+        },
+        {
+          "model": "gemini-3.6-flash",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        }
+      ],
+      "input_tokens": 8650,
+      "cached_input_tokens": 0,
+      "output_tokens": 898,
+      "thinking_tokens": 0,
+      "latency_ms": 5162.13,
+      "estimated_standard_cost_usd": 0.00484,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_70",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_351"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_351"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 38
+        },
+        "spend_usd": 79.45,
+        "qualifying_outcomes": 19
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_351"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 39
+        },
+        "spend_usd": 79.45,
+        "qualifying_outcomes": 10
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_70",
+        "detail": "Client requested allocation of remaining $125 budget prior to decision deadline."
+      },
+      {
+        "source_id": "delivery_846",
+        "detail": "ad_92 generated 19 confirmed qualifying outcomes with $4.18 cost per outcome and 7.89% return rate."
+      },
+      {
+        "source_id": "delivery_847",
+        "detail": "ad_93 generated 10 confirmed qualifying outcomes with $7.95 cost per outcome."
+      },
+      {
+        "source_id": "ad-limit_73",
+        "detail": "ad_93 is restricted by an active ad spend cap of $62.00."
+      }
+    ],
+    "rationale": "We can fully commit the remaining $125 budget to ad_92 in scope_351. Both ad_92 and ad_93 meet the client's threshold of at least 8 confirmed qualifying outcomes (19 and 10 respectively) and pass the secondary return rate limit (7.89% and 7.69% <= 10.0%). ad_92 delivers a significantly superior cost per outcome ($4.18 vs $7.95) and is unconstrained by spend limits, unlike ad_93 which has an active $62.00 cap."
+  }
+}

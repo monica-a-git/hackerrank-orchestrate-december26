@@ -1,0 +1,217 @@
+{
+  "case_id": "case_380",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "summary": "Cadbury · Secret Santa Postal Service"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_380",
+        "as_of": "2026-12-11"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_380",
+        "as_of": "2026-12-11",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_380",
+        "as_of": "2026-12-11"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_04",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_380",
+        "ad_id": "ad_20"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_380",
+        "ad_id": "ad_21"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_380",
+        "ad_id": "ad_23"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 10477,
+      "cached_input_tokens": 2028,
+      "output_tokens": 998,
+      "thinking_tokens": 0,
+      "latency_ms": 2559.98,
+      "estimated_standard_cost_usd": 0.0012948,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_380",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_521"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_521"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 88.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 85.0,
+          "meets_limit": true,
+          "numerator": 106,
+          "denominator": 120
+        },
+        "spend_usd": 538.79,
+        "qualifying_outcomes": 56
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_521"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 81.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 85.0,
+          "meets_limit": false,
+          "numerator": 98,
+          "denominator": 120
+        },
+        "spend_usd": 538.79,
+        "qualifying_outcomes": 84
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_380",
+        "detail": "Case parameters requiring audited poster share of at least 85% for Greater London scope."
+      },
+      {
+        "source_id": "scope_521",
+        "detail": "Eligible Greater London YouTube in-feed mobile scope with a max spend of USD 135.0."
+      },
+      {
+        "source_id": "delivery_1107",
+        "detail": "Ad 21 performance with 56 qualifying outcomes and a confirmed secondary rate of 88.33% meeting the 85% limit."
+      },
+      {
+        "source_id": "delivery_1108",
+        "detail": "Ad 23 performance with 84 qualifying outcomes but a secondary rate of 81.67% failing the 85% limit."
+      },
+      {
+        "source_id": "secondary-report_2513",
+        "detail": "Audited secondary report confirming Ad 21 achieves an approved poster share of 88.33% (106/120)."
+      },
+      {
+        "source_id": "secondary-report_2514",
+        "detail": "Audited secondary report confirming Ad 23 achieves an approved poster share of 81.67% (98/120)."
+      }
+    ],
+    "rationale": "Ad 23 achieves a lower cost per outcome but fails the mandatory 85% approved poster share threshold with an audited rate of 81.67%. Ad 21 meets the threshold with 88.33% approved poster share and is the only eligible, guardrail-compliant cut available for the Greater London scope. Therefore, the full USD 135 budget is allocated to Ad 21."
+  }
+}

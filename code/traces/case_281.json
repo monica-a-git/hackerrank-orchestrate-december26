@@ -1,0 +1,262 @@
+{
+  "case_id": "case_281",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "summary": "Cursor · Get developers to review their first Cursor agent change"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_281",
+        "as_of": "2026-10-06"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_281",
+        "as_of": "2026-10-06",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_281",
+        "as_of": "2026-10-06"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_29",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_281",
+        "ad_id": "ad_135"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_281",
+        "ad_id": "ad_136"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8646,
+      "cached_input_tokens": 0,
+      "output_tokens": 1313,
+      "thinking_tokens": 0,
+      "latency_ms": 2880.37,
+      "estimated_standard_cost_usd": 0.0013898,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10025,
+      "cached_input_tokens": 0,
+      "output_tokens": 1315,
+      "thinking_tokens": 0,
+      "latency_ms": 3022.58,
+      "estimated_standard_cost_usd": 0.0015285,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Invalid JSON output: Expecting property name enclosed in double quotes: line 36 column 9 (char 805)"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_281",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "allocation_usd": 62.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 512
+        },
+        "spend_usd": 440.28,
+        "qualifying_outcomes": 0
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 344
+        },
+        "spend_usd": 522.84,
+        "qualifying_outcomes": 44
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_135",
+        "element": "hook_and_framing",
+        "proposed_change": "Revise opening hook and framing to incorporate clearer call-to-action messaging regarding starter repository setup and test verification.",
+        "reference": "00:00-00:03",
+        "reason": "Current cohort for ad_135 has a settled count of zero qualifying outcomes, indicating disappointing launch performance.",
+        "source_id": "ad_135"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_current_hook",
+          "arm_02_revised_hook"
+        ],
+        "varied": [
+          "opening hook and framing"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to revised creative if primary cost per outcome is confirmed and secondary first_exercise_test_failure_rate remains <= 12.0%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 63.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_281",
+        "detail": "Client question and account constraints regarding ad_135 review."
+      },
+      {
+        "source_id": "campaign_29",
+        "detail": "Campaign criteria and success metrics for Cursor agent-change reviews."
+      },
+      {
+        "source_id": "scope_469",
+        "detail": "Eligible delivery scope in US Northeast."
+      },
+      {
+        "source_id": "ad-limit_100",
+        "detail": "Active max spend cap of USD 62.0 for ad_136."
+      },
+      {
+        "source_id": "delivery_1028",
+        "detail": "Delivery metrics for ad_135 showing zero qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_1029",
+        "detail": "Delivery metrics for ad_136 showing 44 qualifying outcomes at USD 11.88 cost per outcome."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Creative inspection and video transcript for ad_135."
+      }
+    ],
+    "rationale": "Following the disappointing launch of ad_135—which recorded zero qualifying outcomes—we commit the remaining active cap of $62.00 to the passing ad_136 under scope_469, leaving $63.00 unallocated out of the $125.00 budget. Because ad_135's current cohort has a settled count of zero qualifying outcomes, we recommend a follow-up creative test for ad_135. The proposed creative test fits within the available unallocated budget and meets the decision deadline."
+  }
+}

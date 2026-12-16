@@ -1,0 +1,213 @@
+{
+  "case_id": "case_522",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "summary": "Nike · Sell the Air Monarch IV on and off the field"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_522",
+        "as_of": "2026-09-23"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_522",
+        "as_of": "2026-09-23",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_522",
+        "as_of": "2026-09-23"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_20",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_522",
+        "ad_id": "ad_92"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_522",
+        "ad_id": "ad_93"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_522",
+        "ad_id": "ad_95"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8683,
+      "cached_input_tokens": 0,
+      "output_tokens": 898,
+      "thinking_tokens": 0,
+      "latency_ms": 2475.84,
+      "estimated_standard_cost_usd": 0.0012275,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_522",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 76
+        },
+        "spend_usd": 81.98,
+        "qualifying_outcomes": null
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 52
+        },
+        "spend_usd": 81.98,
+        "qualifying_outcomes": 10
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_522",
+        "detail": "Client request to commit remaining budget with a requirement of at least 8 confirmed outcomes before funding unproven options."
+      },
+      {
+        "source_id": "ad-limit_116",
+        "detail": "Active spend ceiling of USD 62.0 for ad_93 in scope_600."
+      },
+      {
+        "source_id": "delivery_1227",
+        "detail": "ad_92 has pending outcomes (outcome review open)."
+      },
+      {
+        "source_id": "delivery_1228",
+        "detail": "ad_93 has 10 confirmed qualifying outcomes, satisfying the minimum 8 confirmed outcomes threshold."
+      },
+      {
+        "source_id": "secondary-report_1297",
+        "detail": "ad_93 confirmed return rate of 7.69%, meeting the <= 10% limit."
+      }
+    ],
+    "rationale": "We can commit USD 62.00 of the requested $125 today to ad_93 under scope_600, which has achieved 10 confirmed qualifying outcomes (satisfying the requirement of at least 8 confirmed outcomes) and a compliant return rate of 7.69% within its active spend ceiling. Ad_92 cannot be funded because its qualifying outcomes remain pending. The remaining USD 63.00 is left unallocated."
+  }
+}

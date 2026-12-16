@@ -1,0 +1,308 @@
+{
+  "case_id": "case_161",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-26",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "summary": "Nike · Sell the Air Monarch IV on and off the field"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_161",
+        "as_of": "2026-09-26"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_161",
+        "as_of": "2026-09-26",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_161",
+        "as_of": "2026-09-26"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_20",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_161",
+        "ad_id": "ad_173"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_161",
+        "ad_id": "ad_218"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_161",
+        "ad_id": "ad_219"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_161",
+        "ad_id": "ad_92"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_161",
+        "ad_id": "ad_93"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_161",
+        "ad_id": "ad_94"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_161",
+        "ad_id": "ad_95"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_161",
+        "ad_id": "ad_96"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 12548,
+      "cached_input_tokens": 0,
+      "output_tokens": 1389,
+      "thinking_tokens": 0,
+      "latency_ms": 3739.17,
+      "estimated_standard_cost_usd": 0.0018104,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_161",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 10.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 57,
+          "denominator": 545
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 113
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 535
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 65
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_173",
+        "element": "copy",
+        "proposed_change": "Refine the size check framing in the caption to reduce customer order friction without increasing the 10% return rate ceiling.",
+        "reference": "Check available Air Monarch IV sizes before ordering.",
+        "reason": "The tested size message variant (ad_173) improved primary cost per outcome to $5.65 but breached the secondary return rate limit at 10.46%.",
+        "source_id": "ad_173"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_161",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The caption adds 'Check available Air Monarch IV sizes before ordering.' before the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm 02 (ad_173) achieved a lower primary cost per outcome ($5.65 vs $9.83) and produced 113 qualifying outcomes, but failed the secondary return rate limit with 10.46% (exceeding the 10.0% ceiling). Arm 01 (ad_92) successfully met the secondary limit at 9.35%.",
+        "decision_rule": "Switch to variant if primary cost improves while secondary return rate remains <= 10.0%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_161",
+        "detail": "Client question and constraints specifying a 10% return rate limit and budget of USD 125."
+      },
+      {
+        "source_id": "ab-test_161",
+        "detail": "Completed A/B comparison results for ad_92 and ad_173."
+      },
+      {
+        "source_id": "delivery_647",
+        "detail": "Control delivery metrics for ad_92 confirming 9.35% return rate and meeting limit."
+      },
+      {
+        "source_id": "delivery_648",
+        "detail": "Treatment delivery metrics for ad_173."
+      },
+      {
+        "source_id": "delivery_649",
+        "detail": "Treatment return reconciliation for ad_173 confirming 10.46% return rate exceeding the limit."
+      }
+    ],
+    "rationale": "The completed A/B comparison (ab-test_161) demonstrates that the proposed size message variant (ad_173) successfully improves the primary cost per outcome to $5.65 (compared to $9.83 for control ad_92), but fails the secondary return rate threshold at 10.46% (against a 10.0% limit). Consequently, ad_173 cannot go live due to guardrail non-compliance, and the entire USD 125 budget is allocated to the compliant control variant ad_92. The test supports the effectiveness of sizing information for driving order volume, but highlights the need to refine messaging to mitigate return risk."
+  }
+}

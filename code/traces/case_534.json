@@ -1,0 +1,229 @@
+{
+  "case_id": "case_534",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "summary": "LinkedIn · Get B2B marketers to launch their first LinkedIn ad"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_534",
+        "as_of": "2026-08-29"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_534",
+        "as_of": "2026-08-29",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_534",
+        "as_of": "2026-08-29"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_28",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_534",
+        "ad_id": "ad_131"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_534",
+        "ad_id": "ad_132"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 7849,
+      "cached_input_tokens": 2022,
+      "output_tokens": 971,
+      "thinking_tokens": 0,
+      "latency_ms": 2528.24,
+      "estimated_standard_cost_usd": 0.00102165,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8884,
+      "cached_input_tokens": 2025,
+      "output_tokens": 956,
+      "thinking_tokens": 0,
+      "latency_ms": 2797.85,
+      "estimated_standard_cost_usd": 0.00111892,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "decision_metrics scope 'scope_1331`' does not belong to case 'case_534'"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_534",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1331"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1331"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 240
+        },
+        "spend_usd": 678.9,
+        "qualifying_outcomes": 90
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1331"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 260
+        },
+        "spend_usd": 678.9,
+        "qualifying_outcomes": 70
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_534",
+        "detail": "Client request and campaign parameters for case_534."
+      },
+      {
+        "source_id": "delivery_2307",
+        "detail": "Past campaign report reference extract (delivery_2307) from scope_1332 showing verified first sandbox campaign published."
+      },
+      {
+        "source_id": "delivery_2305",
+        "detail": "Eligible delivery for ad_131 in scope_1331 meeting guardrails."
+      },
+      {
+        "source_id": "delivery_2306",
+        "detail": "Eligible delivery for ad_132 in scope_1331 meeting guardrails."
+      },
+      {
+        "source_id": "scope_1331",
+        "detail": "Eligible scope for Texas new advertiser teams with a max spend cap of USD 120."
+      }
+    ],
+    "rationale": "The past campaign extract (delivery_2307) provides a useful reference benchmark showing a confirmed cost per outcome of USD 5.71 and a passing failure rate of 8.0%, but it belongs to an ineligible scope and cannot be funded directly. For the first verified sandbox campaigns published, spending should be allocated exclusively to eligible scope_1331 where ad_131 outperforms ad_132 with a lower cost per outcome ($7.54 vs. $9.70) while successfully meeting the secondary failure rate limit of <10%. The entire $120 budget is allocated to ad_131 in scope_1331."
+  }
+}

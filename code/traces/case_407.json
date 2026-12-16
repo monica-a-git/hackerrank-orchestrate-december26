@@ -1,0 +1,245 @@
+{
+  "case_id": "case_407",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "summary": "Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_407",
+        "as_of": "2026-12-18"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_407",
+        "as_of": "2026-12-18",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_407",
+        "as_of": "2026-12-18"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_11",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_407",
+        "ad_id": "ad_50"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_407",
+        "ad_id": "ad_51"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_407",
+        "ad_id": "ad_53"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10091,
+      "cached_input_tokens": 0,
+      "output_tokens": 1280,
+      "thinking_tokens": 0,
+      "latency_ms": 3488.93,
+      "estimated_standard_cost_usd": 0.0015211,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_407",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1279"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1279"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 1315.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 364
+        },
+        "spend_usd": 686.49,
+        "qualifying_outcomes": 77
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1279"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 1315.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 427
+        },
+        "spend_usd": 686.49,
+        "qualifying_outcomes": 77
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_51",
+        "element": "copy and messaging",
+        "proposed_change": "Add an explicit late gift delivery promise callout to address late gift shoppers during the holiday window.",
+        "reference": "Ad copy: 'Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.'",
+        "reason": "Testing a delivery promise callout can further improve conversion and ease anxiety for late gift shoppers while maintaining compliance with the Country Home requirement.",
+        "source_id": "ad_51"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Standard Country Home ad)",
+          "Variant (Country Home ad with late gift delivery promise callout)"
+        ],
+        "varied": [
+          "Late gift delivery promise callout in ad copy"
+        ],
+        "held_fixed": [
+          "Audience scope (scope_1279)",
+          "Country Home playset creative",
+          "Platform and placement"
+        ],
+        "finding": null,
+        "decision_rule": "If the variant increases net value per spend while keeping the late gift delivery rate at or below the 8.0% limit, adopt the delivery promise callout for all remaining holiday inventory.",
+        "estimated_cost_usd": 125.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_407",
+        "detail": "Client request and constraints for case_407 including placement approval rules."
+      },
+      {
+        "source_id": "campaign_11",
+        "detail": "Campaign brief for Barnes & Noble Calico Critters playset campaign."
+      },
+      {
+        "source_id": "scope_1279",
+        "detail": "Eligible scope for US Northeast adults featuring a max spend of USD 125."
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Country Home playset ad meeting placement review requirements and outperforming ad_50 on late gift delivery rate (4.92%)."
+      },
+      {
+        "source_id": "delivery_2236",
+        "detail": "Historical delivery and secondary metric performance for ad_51."
+      }
+    ],
+    "rationale": "Under the placement review requiring Country Home play-focused creative, ad_51 is the correct eligible ad to fund since it features the Red Roof Country Home playset and satisfies all guardrails. Ad_51 is preferred over ad_50 because it achieved a lower late gift delivery rate (4.92% vs 5.77%). The full USD 125 budget is allocated to ad_51 under scope_1279. Adding a delivery promise callout via a proposed A/B test can further help late gift shoppers, though the test is currently deferred due to zero unallocated budget."
+  }
+}

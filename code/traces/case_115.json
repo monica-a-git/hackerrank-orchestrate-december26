@@ -1,0 +1,209 @@
+{
+  "case_id": "case_115",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "summary": "Target · Sell more Apple gifts"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_115",
+        "as_of": "2026-12-17"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_115",
+        "as_of": "2026-12-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_115",
+        "as_of": "2026-12-17"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_02",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_115",
+        "ad_id": "ad_09"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_115",
+        "ad_id": "ad_10"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_115",
+        "ad_id": "ad_11"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.6-flash",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 9767,
+      "cached_input_tokens": 0,
+      "output_tokens": 917,
+      "thinking_tokens": 0,
+      "latency_ms": 7421.31,
+      "estimated_standard_cost_usd": 0.0052226,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_115",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_704"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_704"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 128.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 1.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 408
+        },
+        "spend_usd": 801.44,
+        "qualifying_outcomes": 128
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_705"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 80.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 553
+        },
+        "spend_usd": 801.44,
+        "qualifying_outcomes": 80
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_155",
+        "detail": "Active governing ad limit for ad_09 in scope_704 sets maximum spend at $125.00."
+      },
+      {
+        "source_id": "ad-limit_156",
+        "detail": "Future limit announced for 2026-12-21 is post-cutoff and not active today."
+      },
+      {
+        "source_id": "delivery_1391",
+        "detail": "ad_09 achieved 128 qualifying outcomes with a 1.96% late fulfillment rate, passing secondary requirements."
+      },
+      {
+        "source_id": "delivery_1392",
+        "detail": "ad_11 achieved 80 qualifying outcomes with a 2.53% late fulfillment rate."
+      }
+    ],
+    "rationale": "Both ad_09 (scope_704) and ad_11 (scope_705) pass the secondary guardrail (late gift fulfillment rate <= 6%). ad_09 is selected as it delivers a higher outcome rate (128 net fulfilled units vs 80 for ad_11 at equal historic spend). The entire $125 budget is allocated to ad_09 up to its active operating limit (ad-limit_155). Future capacity announced for December 21 (ad-limit_156) is post-cutoff and cannot be used before the current operating cutoff."
+  }
+}

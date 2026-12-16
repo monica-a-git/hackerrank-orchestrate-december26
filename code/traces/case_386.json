@@ -1,0 +1,282 @@
+{
+  "case_id": "case_386",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-21",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "summary": "Stripe · Get merchants to complete their first Payment Link checkout"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_386",
+        "as_of": "2026-10-21",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_386",
+        "as_of": "2026-10-21"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_23",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 11
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_386",
+        "ad_id": "ad_107"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_386",
+        "ad_id": "ad_108"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_386",
+        "ad_id": "ad_109"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_386",
+        "ad_id": "ad_110"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 12717,
+      "cached_input_tokens": 0,
+      "output_tokens": 1533,
+      "thinking_tokens": 0,
+      "latency_ms": 4013.78,
+      "estimated_standard_cost_usd": 0.0018849,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_386",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1419"
+        },
+        "allocation_usd": 80.0
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1420"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1419"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 655
+        },
+        "spend_usd": 434.05,
+        "qualifying_outcomes": 125
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1420"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 545
+        },
+        "spend_usd": 434.05,
+        "qualifying_outcomes": 95
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_108",
+        "element": "copy and opening framing",
+        "proposed_change": "Test incorporating test-mode checkouts explicitly before the first payment interaction to evaluate impact on merchant onboarding conversion.",
+        "reference": "ad_108",
+        "reason": "Draft creative question asks whether test mode should be shown before the first payment interaction.",
+        "source_id": "ad_108"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control: Standard Payment Link workflow without upfront test mode prompt",
+          "Variant: Payment Link workflow featuring an explicit test mode prompt before the first payment interaction"
+        ],
+        "varied": [
+          "Test mode instruction placement before first payment interaction"
+        ],
+        "held_fixed": [
+          "Audience scope",
+          "Platform",
+          "Offer",
+          "Spend level"
+        ],
+        "finding": "The test is awaiting approval. Once approved, evaluate impact on cost per completed test checkout while keeping live_mode_misrouting_rate <= 2%.",
+        "decision_rule": "Switch to the variant if it achieves a lower cost per completed test checkout while maintaining live_mode_misrouting_rate <= 2%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_386",
+        "detail": "Client has $140 left for next week's budget supporting first completed test-mode checkouts."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Campaign targets small merchants to complete their first Stripe Payment Link checkout in test mode."
+      },
+      {
+        "source_id": "scope_1419",
+        "detail": "US Eastern scope eligible for ad_107 with active spend clearance."
+      },
+      {
+        "source_id": "scope_1420",
+        "detail": "US Pacific scope eligible for ad_108 with active spend clearance."
+      },
+      {
+        "source_id": "ad-limit_562",
+        "detail": "Current signed spend clearance for ad_107 is $80.00."
+      },
+      {
+        "source_id": "ad-limit_563",
+        "detail": "Current signed spend clearance for ad_108 is $60.00."
+      },
+      {
+        "source_id": "delivery_2424",
+        "detail": "ad_107 confirmed 125 qualifying outcomes with 0% live mode misrouting."
+      },
+      {
+        "source_id": "delivery_2425",
+        "detail": "ad_108 confirmed 95 qualifying outcomes with 0% live mode misrouting."
+      },
+      {
+        "source_id": "ad_108",
+        "detail": "Ad variant available for testing draft creative question regarding test mode placement."
+      }
+    ],
+    "rationale": "The client has $140 left in total budget, which is fully allocated across the current active spend clearances: $80.00 to ad_107 in scope_1419 and $60.00 to ad_108 in scope_1420, summing to the exact $140 request budget with zero unallocated dollars. Both variants meet the live mode misrouting rate guardrail (<2%). To test the second variant regarding whether test mode should be shown before the first payment interaction, a controlled A/B test is proposed comparing the standard workflow against an explicit upfront test-mode prompt, measuring cost per completed test checkout."
+  }
+}

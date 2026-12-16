@@ -1,0 +1,246 @@
+{
+  "case_id": "case_72",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "summary": "Flipkart · Turn a Flipkart app visit into a first order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_72",
+        "as_of": "2026-11-21",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_72",
+        "as_of": "2026-11-21"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_19",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 13
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_72",
+        "ad_id": "ad_85"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_72",
+        "ad_id": "ad_86"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_72",
+        "ad_id": "ad_88"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_72",
+        "ad_id": "ad_91"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.6-flash",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-4-hydrogen",
+          "api_key_index": 2,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        },
+        {
+          "model": "gemini-3.6-flash",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        }
+      ],
+      "input_tokens": 11087,
+      "cached_input_tokens": 0,
+      "output_tokens": 1083,
+      "thinking_tokens": 0,
+      "latency_ms": 7251.13,
+      "estimated_standard_cost_usd": 0.0060336,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_72",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 224
+        },
+        "spend_usd": 768.74,
+        "qualifying_outcomes": 147
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 406
+        },
+        "spend_usd": 768.74,
+        "qualifying_outcomes": 119
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_85",
+        "element": "copy",
+        "proposed_change": "Test prominent feature badges such as Free Delivery, Cash-on-Delivery, and Easy Returns directly in the ad copy alongside the welcome offer.",
+        "reference": "Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns",
+        "reason": "Peer ad ad_91 from Meesho successfully highlighted risk-reducing delivery and payment trust badges (Free Delivery, COD, Easy Returns) alongside its main promotional offer.",
+        "source_id": "ad_91"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_72",
+        "detail": "Client request and evaluation parameters."
+      },
+      {
+        "source_id": "delivery_1981",
+        "detail": "Historical performance of ad_85 in scope_1097 showing CPO of $5.23."
+      },
+      {
+        "source_id": "delivery_1984",
+        "detail": "Reference extract delivery_1984 for Meesho peer ad_91 showing 7,868 engagement interactions and 154 qualifying outcomes."
+      },
+      {
+        "source_id": "ad_91",
+        "detail": "Peer creative inspection showing trust badges in ad copy (Free Delivery, COD, Easy Returns)."
+      }
+    ],
+    "rationale": "No, we cannot use Meesho to set an engagement target for the next creative test because Meesho's delivery_1984 measured engagement interactions (clicks and reactions) whereas Flipkart's campaign success event is strictly first paid delivered eligible app orders. Among eligible client options, allocating the $120 budget to ad_85 in scope_1097 makes the most sense due to its lower confirmed cost per outcome ($5.23 vs $6.46 for ad_86) while passing the secondary metric threshold (6.25% <= 10%). From peer ad_91 (delivery_1984), we recommend borrowing the explicit trust badges ('Free Delivery 💸 Cash-on-delivery ↩️ Easy returns') to test in Flipkart's copy to lower friction for first-time shoppers."
+  }
+}

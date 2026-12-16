@@ -1,0 +1,196 @@
+{
+  "case_id": "case_555",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "summary": "DraftKings · Get football fans through their first app session"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_555",
+        "as_of": "2026-09-15"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_555",
+        "as_of": "2026-09-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_555",
+        "as_of": "2026-09-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_14",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_555",
+        "ad_id": "ad_63"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_555",
+        "ad_id": "ad_64"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 7027,
+      "cached_input_tokens": 2019,
+      "output_tokens": 847,
+      "thinking_tokens": 0,
+      "latency_ms": 2524.69,
+      "estimated_standard_cost_usd": 0.00089008,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_555",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_619"
+        },
+        "allocation_usd": 70.0
+      }
+    ],
+    "unallocated_budget_usd": 70.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_619"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 130
+        },
+        "spend_usd": 110.92,
+        "qualifying_outcomes": null
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_619"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 100
+        },
+        "spend_usd": 110.92,
+        "qualifying_outcomes": 12
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_555",
+        "detail": "Client requested allocation of the remaining $140 budget for eligible first app opens before the deadline."
+      },
+      {
+        "source_id": "ad-limit_120",
+        "detail": "Ad ad_64 has an active governing spend limit ceiling of $70.00."
+      },
+      {
+        "source_id": "delivery_1257",
+        "detail": "Ad ad_63 has a pending primary outcome status, making it ineligible for further funding per constraints."
+      },
+      {
+        "source_id": "delivery_1258",
+        "detail": "Ad ad_64 is confirmed with 12 qualifying outcomes and a cost per outcome of $9.24."
+      }
+    ],
+    "rationale": "We can commit $70.00 of the requested $140 today to ad_64, which has a confirmed cost per outcome of $9.24 and meets all secondary eligibility limits. Ad_63 cannot be funded because its primary outcome status remains pending. The remaining $70.00 of the budget must stay unallocated due to ad_64's active spend limit ceiling."
+  }
+}

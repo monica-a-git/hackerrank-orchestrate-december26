@@ -1,0 +1,303 @@
+{
+  "case_id": "case_618",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "summary": "Samsung · Make the Galaxy switch feel easier"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_618",
+        "as_of": "2026-03-24"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_618",
+        "as_of": "2026-03-24",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_618",
+        "as_of": "2026-03-24"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_09",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_618",
+        "ad_id": "ad_41"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_618",
+        "ad_id": "ad_42"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_618",
+        "ad_id": "ad_44"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_618",
+        "ad_id": "ad_45"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 12850,
+      "cached_input_tokens": 0,
+      "output_tokens": 1736,
+      "thinking_tokens": 0,
+      "latency_ms": 3797.27,
+      "estimated_standard_cost_usd": 0.0019794,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_618",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1447"
+        },
+        "allocation_usd": 95.0
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1448"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1447"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 504
+        },
+        "spend_usd": 1671.74,
+        "qualifying_outcomes": 308
+      },
+      {
+        "ad_variant_id": "ad_45",
+        "scope": {
+          "scope_id": "scope_1447"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 15.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 168,
+          "denominator": 1120
+        },
+        "spend_usd": 1671.74,
+        "qualifying_outcomes": 420
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1448"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 1050
+        },
+        "spend_usd": 1671.74,
+        "qualifying_outcomes": 210
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_41",
+        "element": "copy and visual framing",
+        "proposed_change": "Introduce the exact workflow and feature compatibility details earlier in the video (around timestamp 00:03-00:05) to test if demonstrating chat carryover earlier increases qualified retained orders.",
+        "reference": "00:03-00:05",
+        "reason": "Addresses whether showing the exact workflow earlier changes qualified orders while holding audience and placement fixed.",
+        "source_id": "ad_41"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm 1: Standard workflow timing (current ad_41)",
+          "Arm 2: Early workflow demonstration (00:03-00:05)"
+        ],
+        "varied": [
+          "Timing of workflow and feature demonstration"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the early workflow variant if cost per retained Fold8 switcher order decreases and eligible_fold8_return_rate remains <= 10%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_618",
+        "detail": "Client question and budget parameters for $160 split across approved markets."
+      },
+      {
+        "source_id": "ad-limit_614",
+        "detail": "Current signed spend clearance of $95.00 for ad_41 in scope_1447."
+      },
+      {
+        "source_id": "ad-limit_615",
+        "detail": "Current signed spend clearance of $90.00 for ad_42 in scope_1448."
+      },
+      {
+        "source_id": "secondary-report_2470",
+        "detail": "Confirmed return rate of 5.56% for ad_41 meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_2471",
+        "detail": "Confirmed return rate of 6.67% for ad_42 meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_2472",
+        "detail": "Confirmed return rate of 15.0% for ad_45 failing the <=10% limit."
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Eligible campaign ad for California scope_1447."
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Eligible campaign ad for Texas scope_1448."
+      }
+    ],
+    "rationale": "To split the $160 budget across the two approved markets, we allocate $95.00 to ad_41 in California (scope_1447) up to its active spend clearance limit, and the remaining $65.00 to ad_42 in Texas (scope_1448). Ad_45 is excluded because its return rate of 15.0% exceeds the 10% secondary limit. The draft creative comparison ('would showing the exact workflow earlier change qualified orders?') is currently awaiting approval and should not affect today's spend allocation. A proposed creative comparison is recommended to test workflow timing without altering current active delivery."
+  }
+}

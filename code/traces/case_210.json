@@ -1,0 +1,249 @@
+{
+  "case_id": "case_210",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "summary": "Cursor · Get developers to review their first Cursor agent change"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_210",
+        "as_of": "2026-10-06"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_210",
+        "as_of": "2026-10-06",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_210",
+        "as_of": "2026-10-06"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_29",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_210",
+        "ad_id": "ad_135"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_210",
+        "ad_id": "ad_136"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 8643,
+      "cached_input_tokens": 2024,
+      "output_tokens": 1333,
+      "thinking_tokens": 0,
+      "latency_ms": 4134.93,
+      "estimated_standard_cost_usd": 0.0012457,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_210",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "allocation_usd": 62.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 640
+        },
+        "spend_usd": 587.85,
+        "qualifying_outcomes": null
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 430
+        },
+        "spend_usd": 698.05,
+        "qualifying_outcomes": 55
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_135",
+        "element": "visual and hook framing",
+        "proposed_change": "Incorporate explicit starter repository demo footage and product UI into the opening hook (00:00-00:03) rather than pure interview Q&A.",
+        "reference": "00:00-00:03",
+        "reason": "Current cohort outcome count is pending review settlement with zero confirmed conversions in scope_427, indicating weak conversion pull from abstract interview framing.",
+        "source_id": "ad_135"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_abstract_hook",
+          "arm_02_product_ui_hook"
+        ],
+        "varied": [
+          "opening hook and visual demonstration"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to product-ui hook if primary cost_per_outcome is lower and secondary first_exercise_test_failure_rate remains <= 12%.",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 63.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_210",
+        "detail": "Client request and account note regarding ad_135 cohort and creative review."
+      },
+      {
+        "source_id": "campaign_29",
+        "detail": "Campaign brief for Cursor agent-change reviews."
+      },
+      {
+        "source_id": "scope_427",
+        "detail": "Eligible delivery scope in US Northeast."
+      },
+      {
+        "source_id": "ad-limit_90",
+        "detail": "Active spend ceiling of USD 62.0 for ad_136 in scope_427."
+      },
+      {
+        "source_id": "delivery_964",
+        "detail": "Delivery and pending outcome status for ad_135 in scope_427."
+      },
+      {
+        "source_id": "delivery_965",
+        "detail": "Confirmed delivery performance for ad_136 in scope_427."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Creative inspection details for ad_135 video."
+      }
+    ],
+    "rationale": "We commit USD 62.0 to ad_136 under its active ad limit in scope_427, leaving USD 63.0 unallocated from the total budget of USD 125. ad_135 cannot be funded further because its primary outcome report is pending with a settled count of zero for the current cohort. Because the current cohort for ad_135 has a settled count of zero, a follow-up creative test is recommended to revise the opening hook from an abstract interview to concrete product UI, though it is deferred as its estimated cost exceeds the available unallocated budget."
+  }
+}

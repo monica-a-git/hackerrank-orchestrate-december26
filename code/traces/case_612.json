@@ -1,0 +1,386 @@
+{
+  "case_id": "case_612",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "summary": "AT&T · Switch the whole household"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_612",
+        "as_of": "2026-03-13"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_612",
+        "as_of": "2026-03-13",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_612",
+        "as_of": "2026-03-13"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_06",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_612",
+        "ad_id": "ad_151"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_612",
+        "ad_id": "ad_152"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_612",
+        "ad_id": "ad_196"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_612",
+        "ad_id": "ad_197"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_612",
+        "ad_id": "ad_28"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_612",
+        "ad_id": "ad_29"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_612",
+        "ad_id": "ad_30"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_612",
+        "ad_id": "ad_31"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 16136,
+      "cached_input_tokens": 2035,
+      "output_tokens": 1961,
+      "thinking_tokens": 0,
+      "latency_ms": 4965.91,
+      "estimated_standard_cost_usd": 0.00224537,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 18277,
+      "cached_input_tokens": 2036,
+      "output_tokens": 1948,
+      "thinking_tokens": 0,
+      "latency_ms": 4323.28,
+      "estimated_standard_cost_usd": 0.0024542,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 2 validation errors for CampaignPlan\ndecision_metrics.1.primary.numerator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.denominator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_612",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_196",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 31.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 340
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 19
+      },
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 23.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 372
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 26
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_197",
+        "element": "CTA button and final payoff segment",
+        "proposed_change": "Test updating the 'Shop Now' CTA button to 'Learn More' to evaluate conversion impact on household plan comparisons.",
+        "reference": "00:08.6–00:10.3",
+        "reason": "Arm 01 (ad_197) achieved superior efficiency ($23.07 cost per outcome vs $31.57 for ad_196) and lower transfer failure rate (6.45% vs 7.35%), and testing CTA framing isolates consumer intent.",
+        "source_id": "video-segment_538"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_612",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA button ('Shop Now' in ad_197 vs 'Learn More' in ad_196)"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 01 (ad_197) delivered 26 qualifying outcomes at $23.07 cost per outcome and a 6.45% transfer failure rate, meeting the <=10% secondary limit. Arm 02 (ad_196) delivered 19 qualifying outcomes at $31.57 cost per outcome and a 7.35% transfer failure rate, also meeting the limit. Audience, placement, and offer were held fixed while CTA and presentation details varied.",
+        "decision_rule": "Select ad_197 for rollout due to superior cost per outcome, while keeping audience, offer, placement, and destination fixed.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA button text ('Shop Now' vs 'Learn More')"
+        ],
+        "held_fixed": [
+          "Audience (Dallas-Fort Worth households)",
+          "placement (Instagram feed)",
+          "offer ($25/mo per line for 4 lines)",
+          "destination",
+          "creative hook ('Same phones. New plan.')"
+        ],
+        "finding": "",
+        "decision_rule": "Switch rollout entirely to the arm achieving lower cost per outcome while maintaining transfer failure rate <=10%.",
+        "estimated_cost_usd": 145,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_612",
+        "detail": "Request parameters for AT&T Dallas-Fort Worth four-line placement."
+      },
+      {
+        "source_id": "campaign_06",
+        "detail": "Campaign brief outlining success criteria and primary/secondary metrics."
+      },
+      {
+        "source_id": "scope_1371",
+        "detail": "Eligible DFW Instagram feed scope with $145 spend cap."
+      },
+      {
+        "source_id": "ad-limit_801",
+        "detail": "Signed trafficking handoff and limit for ad_196."
+      },
+      {
+        "source_id": "ad-limit_802",
+        "detail": "Signed trafficking handoff and limit for ad_197."
+      },
+      {
+        "source_id": "delivery_2360",
+        "detail": "Delivery metrics and video segment reports for ad_196."
+      },
+      {
+        "source_id": "delivery_2361",
+        "detail": "Delivery metrics and video segment reports for ad_197."
+      },
+      {
+        "source_id": "delivery_2362",
+        "detail": "Houston delivery record (ineligible scope_1372)."
+      },
+      {
+        "source_id": "ab-test_612",
+        "detail": "Completed A/B test comparison between ad_197 and ad_196."
+      },
+      {
+        "source_id": "secondary-report_2371",
+        "detail": "Transfer failure rate for ad_196 (7.35%)."
+      },
+      {
+        "source_id": "secondary-report_2372",
+        "detail": "Transfer failure rate for ad_197 (6.45%)."
+      },
+      {
+        "source_id": "video-segment_538",
+        "detail": "Timestamp metrics for ad_197 playback."
+      }
+    ],
+    "rationale": "In the Dallas–Fort Worth Instagram feed placement (scope_1371), ad_197 outperformed ad_196 with a lower cost per outcome ($23.07 vs $31.57) and superior transfer failure rate (6.45% vs 7.35%), both well within the 10% limit. Under the signed handoffs and active ad limits, the full $145 budget is reserved for the winning variant ad_197, leaving $0 unallocated. The completed A/B test (ab-test_612) isolated CTA and presentation differences while holding audience and offer fixed, and a follow-up test on CTA button copy is proposed."
+  }
+}

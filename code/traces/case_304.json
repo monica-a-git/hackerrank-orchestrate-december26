@@ -1,0 +1,242 @@
+{
+  "case_id": "case_304",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "summary": "Bose · Sell the Bose Coastal Collection before it sells out"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_304",
+        "as_of": "2026-06-19"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_304",
+        "as_of": "2026-06-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_304",
+        "as_of": "2026-06-19"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_26",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_304",
+        "ad_id": "ad_123"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_304",
+        "ad_id": "ad_124"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_304",
+        "ad_id": "ad_126"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 8343,
+      "cached_input_tokens": 0,
+      "output_tokens": 1145,
+      "thinking_tokens": 0,
+      "latency_ms": 3035.13,
+      "estimated_standard_cost_usd": 0.0012923,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_304",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1227"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1227"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3132.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 360
+        },
+        "spend_usd": 395.22,
+        "qualifying_outcomes": 84
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1227"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3132.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 310
+        },
+        "spend_usd": 395.22,
+        "qualifying_outcomes": 84
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_124",
+        "element": "opening shot / title card",
+        "proposed_change": "Incorporate real-time or prominent SKU stock availability messaging prior to the main collection title card.",
+        "reference": "00:00-00:03",
+        "reason": "Testing SKU availability before the collection message may improve purchase urgency and return performance.",
+        "source_id": "ad_124"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Standard Opening)",
+          "Variant (SKU Availability First)"
+        ],
+        "varied": [
+          "Placement of SKU availability versus collection title message at opening"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Platform",
+          "Budget",
+          "Core Audio/Visual Assets"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to Variant if net value per spend increases and coastal collection return rate remains <= 8.0%.",
+        "estimated_cost_usd": 155.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_304",
+        "detail": "Client request and constraints for case_304"
+      },
+      {
+        "source_id": "scope_1227",
+        "detail": "Eligible scope in New York meeting placement criteria"
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "QuietComfort Headphones Coastal Collection ad meeting placement approval and lower return rate"
+      },
+      {
+        "source_id": "delivery_2164",
+        "detail": "Delivery metrics for ad_124 showing valid net value and return rate"
+      }
+    ],
+    "rationale": "Under the placement review requiring QuietComfort Coastal Collection headphones creative, ad_124 is fully compliant and outperforms ad_123 in return rate (4.84% vs 5.0%). Therefore, the full $155 budget is allocated to ad_124 under scope_1227. Putting actual SKU availability before the collection message in the opening frames (00:00-00:03) is recommended as a testable creative edit to assess impact on conversion urgency."
+  }
+}

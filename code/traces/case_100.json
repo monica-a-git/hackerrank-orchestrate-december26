@@ -1,0 +1,305 @@
+{
+  "case_id": "case_100",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "summary": "Hershey’s · Sell the new HERSHEY’S Creme Bars"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_100",
+        "as_of": "2026-05-05"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_100",
+        "as_of": "2026-05-05",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_100",
+        "as_of": "2026-05-05"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_27",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_100",
+        "ad_id": "ad_127"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_100",
+        "ad_id": "ad_128"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_100",
+        "ad_id": "ad_129"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.8-flash",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        },
+        {
+          "model": "gemini-3.8-flash",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        }
+      ],
+      "input_tokens": 10354,
+      "cached_input_tokens": 0,
+      "output_tokens": 1663,
+      "thinking_tokens": 0,
+      "latency_ms": 3973.0,
+      "estimated_standard_cost_usd": 0.0017006,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_100",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "allocation_usd": 95
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1384"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 815
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 140
+      },
+      {
+        "ad_variant_id": "ad_129",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 78,
+          "denominator": 507
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 196
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1384"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 840
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 91
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_127",
+        "element": "opening shot / first-flavor focus",
+        "proposed_change": "Isolate the first-flavor shot to feature a single creme bar variant prominently in the opening seconds.",
+        "reference": "00:00-00:03",
+        "reason": "Test whether an isolated first-flavor shot improves qualified orders while maintaining substitution rate limits.",
+        "source_id": "ad_127"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_multi_flavor",
+          "arm_02_isolated_first_flavor"
+        ],
+        "varied": [
+          "opening shot flavor focus"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch rollout allocation to the isolated first-flavor creative if cost per retained order decreases and featured bar substitution rate remains <= 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_100",
+        "detail": "Client budget request of $160 across Northeast and Midwest scopes."
+      },
+      {
+        "source_id": "scope_1383",
+        "detail": "Northeast scope eligible for ad_127 and ad_129."
+      },
+      {
+        "source_id": "scope_1384",
+        "detail": "Midwest scope eligible for ad_128."
+      },
+      {
+        "source_id": "ad-limit_494",
+        "detail": "Active ad limit for ad_127 capped at $95.00."
+      },
+      {
+        "source_id": "ad-limit_495",
+        "detail": "Active ad limit for ad_128 capped at $90.00."
+      },
+      {
+        "source_id": "delivery_2378",
+        "detail": "ad_127 achieved cost_per_outcome of $4.73 and substitution rate of 7.98% (meets limit)."
+      },
+      {
+        "source_id": "delivery_2379",
+        "detail": "ad_128 achieved cost_per_outcome of $7.27 and substitution rate of 7.62% (meets limit)."
+      },
+      {
+        "source_id": "delivery_2380",
+        "detail": "ad_129 failed substitution rate limit at 15.38% and is excluded from funding."
+      }
+    ],
+    "rationale": "To split the $160 budget across the two approved markets, we allocate $95.00 to ad_127 in the Northeast (scope_1383) up to its active ad limit (ad-limit_494) and the remaining $65.00 to ad_128 in the Midwest (scope_1384). Ad_129 is excluded because its substitution rate (15.38%) exceeds the 10% limit. The proposed creative comparison ('could an isolated first-flavor shot improve qualified orders?') is currently awaiting approval and should not affect today's spend or rollout allocations."
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "case_id": "case_57",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "summary": "AT&T · Switch the whole household"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_57",
+        "as_of": "2026-03-15"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_57",
+        "as_of": "2026-03-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_57",
+        "as_of": "2026-03-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_06",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_57",
+        "ad_id": "ad_28"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_57",
+        "ad_id": "ad_29"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 8409,
+      "cached_input_tokens": 0,
+      "output_tokens": 1262,
+      "thinking_tokens": 890,
+      "latency_ms": 7023.18,
+      "estimated_standard_cost_usd": 0.0079027,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_57",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1085"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1085"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 180
+        },
+        "spend_usd": 428.28,
+        "qualifying_outcomes": 84
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1085"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 240
+        },
+        "spend_usd": 428.28,
+        "qualifying_outcomes": 68
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_57",
+        "detail": "Request sets USD 145 budget, cost_per_outcome objective, and <=10% number_transfer_failure_rate limit."
+      },
+      {
+        "source_id": "delivery_1967",
+        "detail": "Reference extract in ineligible scope_1084 has unavailable primary and secondary metrics."
+      },
+      {
+        "source_id": "outcome-report_4134",
+        "detail": "delivery_1967 only recorded 1,044 outbound_click events, not four-line activations with completed ports."
+      },
+      {
+        "source_id": "scope_1084",
+        "detail": "Ineligible scope (eligible=0) for delivery_1967."
+      },
+      {
+        "source_id": "scope_1085",
+        "detail": "Only eligible scope (eligible=1) with a USD 145 max_spend_usd cap."
+      },
+      {
+        "source_id": "delivery_1964",
+        "detail": "ad_28 in scope_1085 achieved $5.10 cost per outcome (84 outcomes on $428.28 spend)."
+      },
+      {
+        "source_id": "secondary-report_2032",
+        "detail": "ad_28 in scope_1085 passed the guardrail at 6.67% number_transfer_failure_rate (12/180)."
+      },
+      {
+        "source_id": "delivery_1965",
+        "detail": "ad_29 in scope_1085 achieved $6.30 cost per outcome (68 outcomes on $428.28 spend) and 6.67% failure rate."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Selected campaign ad variant with the lowest confirmed cost per outcome in scope_1085."
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Passing campaign ad variant in scope_1085 with higher cost per outcome than ad_28."
+      }
+    ],
+    "rationale": "No, delivery_1967 does not provide a usable benchmark because it is in an ineligible scope (scope_1084) and only reported outbound_click funnel events (1,044 clicks) with unavailable four-line activation outcomes and unavailable number_transfer_failure_rate. In the only eligible scope (scope_1085, capped at USD 145), both ad_28 and ad_29 pass the <=10% number_transfer_failure_rate guardrail at 6.67%. Allocate the full USD 145 budget to ad_28 in scope_1085, as it achieved a better confirmed cost per outcome ($5.10 vs. $6.30 for ad_29)."
+  }
+}

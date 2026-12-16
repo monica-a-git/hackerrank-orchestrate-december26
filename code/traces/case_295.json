@@ -1,0 +1,208 @@
+{
+  "case_id": "case_295",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "summary": "IKEA · Get the free wall-anchoring kit"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_295",
+        "as_of": "2026-01-30"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_295",
+        "as_of": "2026-01-30",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 6,
+        "scope_ad_pairs": 6,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_295",
+        "as_of": "2026-01-30"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_01",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_295",
+        "ad_id": "ad_01"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_295",
+        "ad_id": "ad_05"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 9611,
+      "cached_input_tokens": 2027,
+      "output_tokens": 945,
+      "thinking_tokens": 0,
+      "latency_ms": 2772.21,
+      "estimated_standard_cost_usd": 0.00118708,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_295",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_828"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_828"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 77,
+          "denominator": 833
+        },
+        "spend_usd": 441.21,
+        "qualifying_outcomes": 119
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_828"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 511
+        },
+        "spend_usd": 441.21,
+        "qualifying_outcomes": 63
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_295",
+        "detail": "Client request specifies a budget of USD 120 for verified eligible kit requests."
+      },
+      {
+        "source_id": "scope_828",
+        "detail": "Eligible scope for New York City mobile Facebook feed audience (45-54) with a max spend of USD 120.0."
+      },
+      {
+        "source_id": "delivery_1586",
+        "detail": "Ad ad_01 achieved a confirmed cost per outcome of USD 3.71 with a kit eligibility rejection rate of 9.24%."
+      },
+      {
+        "source_id": "delivery_1587",
+        "detail": "Ad ad_05 achieved a confirmed cost per outcome of USD 7.00 with a kit eligibility rejection rate of 9.59%."
+      },
+      {
+        "source_id": "secondary-report_1655",
+        "detail": "Confirmed secondary metric report for ad_01 showing 77 rejections out of 833 starts."
+      }
+    ],
+    "rationale": "The next spend should be backed entirely by ad_01 in scope_828, as it delivers the most efficient qualified delivery with a confirmed cost per outcome of USD 3.71 compared to ad_05's USD 7.00. Both ads meet the secondary kit eligibility rejection rate limit of 12%. The breakdown that matters is the eligible campaign scope level (New York City mobile), where fulfillment confirmation verifies each unique kit request once."
+  }
+}

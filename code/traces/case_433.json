@@ -1,0 +1,289 @@
+{
+  "case_id": "case_433",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "summary": "Postman · Get more platform engineering guide downloads"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_433",
+        "as_of": "2026-02-22"
+      },
+      "summary": {
+        "scopes": 4,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_433",
+        "as_of": "2026-02-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_433",
+        "as_of": "2026-02-22"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_05",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_433",
+        "ad_id": "ad_149"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_433",
+        "ad_id": "ad_150"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_433",
+        "ad_id": "ad_210"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_433",
+        "ad_id": "ad_211"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_433",
+        "ad_id": "ad_24"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_433",
+        "ad_id": "ad_25"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_433",
+        "ad_id": "ad_26"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_433",
+        "ad_id": "ad_27"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 11490,
+      "cached_input_tokens": 2030,
+      "output_tokens": 1087,
+      "thinking_tokens": 0,
+      "latency_ms": 2874.68,
+      "estimated_standard_cost_usd": 0.00143155,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_433",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_253"
+        },
+        "allocation_usd": 110.0
+      }
+    ],
+    "unallocated_budget_usd": 30.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_253"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 18
+        },
+        "spend_usd": 90.0,
+        "qualifying_outcomes": 17
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_24",
+        "element": "copy",
+        "proposed_change": "Test an opening line specifically tailored to platform engineering leads to evaluate engagement lift before rolling out further spend.",
+        "reference": "Teams building the same API twice?",
+        "reason": "Aligns the hook directly with platform engineering leads while keeping the general PDF and current CTA intact.",
+        "source_id": "ad_24"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "standard_arm",
+          "accelerated_arm"
+        ],
+        "varied": [
+          "test inventory delivery speed and pricing structure"
+        ],
+        "held_fixed": [
+          "general PDF version",
+          "US population rules",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Choose the largest feasible slot (standard vs. accelerated) that meets the cost and secondary delivery rate limits, provided its result date is on or before February 25, 2026.",
+        "estimated_cost_usd": 28.0,
+        "available_for_test_usd": 30.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_433",
+        "detail": "Client request and parameters for US general-guide rollout and A/B test design."
+      },
+      {
+        "source_id": "campaign_05",
+        "detail": "Campaign brief outlining success criteria, qualifying outcomes, and total budget."
+      },
+      {
+        "source_id": "scope_253",
+        "detail": "Eligible scope for US platform engineering leads on Facebook feed."
+      },
+      {
+        "source_id": "ad-limit_698",
+        "detail": "Active ad limits and slot specifications for standard and accelerated testing inventories starting Feb 22."
+      },
+      {
+        "source_id": "delivery_715",
+        "detail": "Past delivery metrics for ad_24 showing confirmed primary and secondary performance."
+      },
+      {
+        "source_id": "ad_24",
+        "detail": "Ad variant used for the general guide rollout retaining the general PDF and current CTA."
+      }
+    ],
+    "rationale": "Postman's US general-guide rollout allocates $110.00 to ad_24 in scope_253, leaving $30.00 unallocated from the $140.00 budget. For the A/B test design targeting platform engineering leads, both standard ($28 total, starting Feb 22 with 2 days delivery and 2 days review, resulting in Feb 26) and accelerated ($22 total, starting Feb 22 with 1 day delivery and 2 days review, resulting in Feb 25) inventories were evaluated. The accelerated slot fits the February 25 deadline exactly (result date Feb 25) and fits within the $30.00 available testing allowance (unallocated budget), making it the selected feasible slot."
+  }
+}

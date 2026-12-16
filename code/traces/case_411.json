@@ -1,0 +1,288 @@
+{
+  "case_id": "case_411",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "summary": "Flipkart · Turn a Flipkart app visit into a first order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_411",
+        "as_of": "2026-11-20",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_411",
+        "as_of": "2026-11-20"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_19",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 13
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_411",
+        "ad_id": "ad_171"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_411",
+        "ad_id": "ad_85"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_411",
+        "ad_id": "ad_86"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_411",
+        "ad_id": "ad_88"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_411",
+        "ad_id": "ad_91"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11979,
+      "cached_input_tokens": 2031,
+      "output_tokens": 1480,
+      "thinking_tokens": 0,
+      "latency_ms": 3788.42,
+      "estimated_standard_cost_usd": 0.00163758,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_411",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_171",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_171",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 726
+        },
+        "spend_usd": 640.8,
+        "qualifying_outcomes": 168
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 660
+        },
+        "spend_usd": 640.8,
+        "qualifying_outcomes": 84
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_171",
+        "element": "copy",
+        "proposed_change": "Retain the opening line focusing on PIN-code delivery checks before browsing the first-order offer.",
+        "reference": "Check delivery for your PIN code before browsing the first-order offer.",
+        "reason": "A/B test ab-test_411 demonstrates that adding this opening line to ad_171 compared to control ad_85 successfully reduced cost per qualifying outcome from $7.63 to $3.81 while maintaining delivery failure rates.",
+        "source_id": "ad_171"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_411",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy ('Check delivery for your PIN code before browsing the first-order offer.')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_171) achieved 168 qualifying outcomes at $3.81 per outcome with a 9.09% delivery failure rate, whereas Arm A (ad_85) achieved 84 qualifying outcomes at $7.63 per outcome with a 9.09% delivery failure rate. Both arms met the secondary limit of <=10%. The test successfully isolated the single copy edit.",
+        "decision_rule": "Select ad variant with lowest confirmed cost per qualifying outcome while meeting the secondary failure rate limit.",
+        "estimated_cost_usd": 1281.6,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_411",
+        "detail": "Client request details, budget, and success criteria."
+      },
+      {
+        "source_id": "campaign_19",
+        "detail": "Campaign brief outlining objectives, qualifying outcomes, and budget constraints."
+      },
+      {
+        "source_id": "scope_202",
+        "detail": "Eligible scope in Hyderabad with $120 max spend."
+      },
+      {
+        "source_id": "delivery_637",
+        "detail": "Delivery and performance metrics for control ad_85."
+      },
+      {
+        "source_id": "delivery_638",
+        "detail": "Delivery and performance metrics for treatment ad_171."
+      },
+      {
+        "source_id": "ab-test_411",
+        "detail": "A/B test comparing ad_85 and ad_171 in Hyderabad."
+      },
+      {
+        "source_id": "ad_171",
+        "detail": "Winning creative featuring the PIN-code delivery check opening line."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Control creative copy."
+      }
+    ],
+    "rationale": "We can claim that adding the specific opening line ('Check delivery for your PIN code before browsing the first-order offer.') to the ad copy—tested via ab-test_411—doubled qualifying outcomes and halved the cost per qualifying outcome from $7.63 to $3.81 while keeping the delivery failure rate at 9.09% (meeting the <=10% limit). This creative edit can be repeated across serviceable pin codes and regional app acquisition campaigns targeting new shoppers. Budget is fully allocated to the winning treatment ad_171 within scope_202."
+  }
+}

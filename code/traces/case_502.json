@@ -1,0 +1,221 @@
+{
+  "case_id": "case_502",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-31",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "summary": "IKEA · Get the free wall-anchoring kit"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_502",
+        "as_of": "2026-01-31"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_502",
+        "as_of": "2026-01-31",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_502",
+        "as_of": "2026-01-31"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_01",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_502",
+        "ad_id": "ad_01"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_502",
+        "ad_id": "ad_05"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8206,
+      "cached_input_tokens": 2023,
+      "output_tokens": 930,
+      "thinking_tokens": 0,
+      "latency_ms": 2361.85,
+      "estimated_standard_cost_usd": 0.00104088,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 9206,
+      "cached_input_tokens": 0,
+      "output_tokens": 930,
+      "thinking_tokens": 0,
+      "latency_ms": 2284.73,
+      "estimated_standard_cost_usd": 0.0012926,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "decision_metrics (ad_05, scope_1321) primary.value=5.34 != computed 7.12"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_502",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1321"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1321"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 176
+        },
+        "spend_usd": 341.72,
+        "qualifying_outcomes": 64
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_1321"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 195
+        },
+        "spend_usd": 341.72,
+        "qualifying_outcomes": 48
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_502",
+        "detail": "Client request and review parameters specifying delivery_2294 as a reference extract."
+      },
+      {
+        "source_id": "delivery_2294",
+        "detail": "Past campaign report reference extract (delivery_2294) showing unavailable primary and secondary metrics due to incomplete data."
+      },
+      {
+        "source_id": "delivery_2291",
+        "detail": "Eligible scope delivery report for ad_01 showing confirmed cost per outcome of $5.34 and meeting the rejection rate limit."
+      },
+      {
+        "source_id": "delivery_2292",
+        "detail": "Eligible scope delivery report for ad_05 showing confirmed cost per outcome of $7.12 and meeting the rejection rate limit."
+      },
+      {
+        "source_id": "scope_1321",
+        "detail": "The only eligible scope for New York City households with a max spend of $120.0."
+      }
+    ],
+    "rationale": "Reference extract delivery_2294 is incomplete and yields unavailable metrics, so past campaign reports do not provide a reliable benchmark for this client review. Verified spending is allocated entirely to eligible scope scope_1321 using ad_01, which achieved a superior confirmed cost per outcome of $5.34 and a 9.09% kit eligibility rejection rate (meeting the <=12% limit), up to the $120.0 budget cap."
+  }
+}

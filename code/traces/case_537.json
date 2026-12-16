@@ -1,0 +1,236 @@
+{
+  "case_id": "case_537",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-14",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "summary": "Ramp · Get finance teams to attend a Ramp AI-spend demo"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_537",
+        "as_of": "2026-01-14"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_537",
+        "as_of": "2026-01-14",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_537",
+        "as_of": "2026-01-14"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_12",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_537",
+        "ad_id": "ad_54"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_537",
+        "ad_id": "ad_55"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8309,
+      "cached_input_tokens": 0,
+      "output_tokens": 1300,
+      "thinking_tokens": 0,
+      "latency_ms": 3295.2,
+      "estimated_standard_cost_usd": 0.0013509,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_537",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_997"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 256
+        },
+        "spend_usd": 480.15,
+        "qualifying_outcomes": 35
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 15.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 135
+        },
+        "spend_usd": 480.15,
+        "qualifying_outcomes": 65
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_997"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 25.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 51,
+          "denominator": 288
+        },
+        "spend_usd": 510.15,
+        "qualifying_outcomes": 20
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_537",
+        "detail": "Request specifies budget of USD 130 and success event attended_qualified_token_spend_demo."
+      },
+      {
+        "source_id": "scope_996",
+        "detail": "Approved Northeast market with max spend USD 65."
+      },
+      {
+        "source_id": "scope_997",
+        "detail": "Approved West Coast market with max spend USD 35."
+      },
+      {
+        "source_id": "delivery_1830",
+        "detail": "Ad ad_55 achieved a cost per outcome of USD 7.39 with a meeting no-show rate of 15.56% in scope_996."
+      },
+      {
+        "source_id": "delivery_1831",
+        "detail": "Ad ad_55 achieved a cost per outcome of USD 25.51 with a meeting no-show rate of 17.71% in scope_997."
+      },
+      {
+        "source_id": "ad-limit_415",
+        "detail": "Governing ad limit capping ad_55 spend at USD 65 in scope_996."
+      }
+    ],
+    "rationale": "Creative ad_55 should be funded across both approved markets as it delivers superior performance with a lower cost per attended qualified demo ($7.39 in the US Northeast vs. $13.72 for ad_54, and $25.51 on the West Coast) while meeting the no-show rate threshold below 20%. We allocate the maximum available room in each approved market ($65 in scope_996 and $35 in scope_997), totaling $100 in allocations and leaving $30 unallocated from the $130 budget."
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "case_id": "case_251",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-08",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "summary": "Hershey’s · Sell the new HERSHEY’S Creme Bars"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_251",
+        "as_of": "2026-05-08"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_251",
+        "as_of": "2026-05-08",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_251",
+        "as_of": "2026-05-08"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_27",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_251",
+        "ad_id": "ad_127"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_251",
+        "ad_id": "ad_128"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_251",
+        "ad_id": "ad_183"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 9607,
+      "cached_input_tokens": 0,
+      "output_tokens": 1461,
+      "thinking_tokens": 0,
+      "latency_ms": 3752.58,
+      "estimated_standard_cost_usd": 0.0015451,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 11248,
+      "cached_input_tokens": 0,
+      "output_tokens": 1448,
+      "thinking_tokens": 0,
+      "latency_ms": 3640.77,
+      "estimated_standard_cost_usd": 0.001704,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 2 validation errors for CampaignPlan\ndecision_metrics.1.primary.numerator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.denominator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_251",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_183",
+        "scope": {
+          "scope_id": "scope_235"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_235"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 455
+        },
+        "spend_usd": 596.4,
+        "qualifying_outcomes": 98
+      },
+      {
+        "ad_variant_id": "ad_183",
+        "scope": {
+          "scope_id": "scope_235"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 399
+        },
+        "spend_usd": 596.4,
+        "qualifying_outcomes": 161
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_183",
+        "element": "ad copy",
+        "proposed_change": "Retain the added opening line ('Look for the Affogato Creme Bar in your retailer's current stock.') as tested in Arm B, which successfully improved performance over the control ad_127.",
+        "reference": "ad_183 ad_copy opening line",
+        "reason": "Arm B achieved a lower cost per outcome ($3.70 vs. $6.09) while maintaining a substitution rate below the 10% limit (8.77%).",
+        "source_id": "ad_183"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_251",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy ('Look for the Affogato Creme Bar in your retailer's current stock.')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_183) achieved a confirmed primary cost per outcome of $3.70 with 161 qualifying outcomes, outperforming Arm A (ad_127, $6.09 cost per outcome, 98 outcomes). Both arms met the secondary substitution rate limit (<10%), with Arm B at 8.77% and Arm A at 8.79%. The test successfully isolated the creative edit.",
+        "decision_rule": "Select ad variant with lowest cost per outcome provided substitution rate <= 10%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_251",
+        "detail": "Client request and parameters for reviewing A/B report for retained orders containing a featured Creme Bar in Northeast."
+      },
+      {
+        "source_id": "campaign_27",
+        "detail": "Campaign brief outlining objectives, success criteria, and budget."
+      },
+      {
+        "source_id": "scope_235",
+        "detail": "Eligible scope in Northeast US Facebook feed."
+      },
+      {
+        "source_id": "ab-test_251",
+        "detail": "A/B test comparison between control ad_127 (Arm A) and treatment ad_183 (Arm B)."
+      },
+      {
+        "source_id": "delivery_687",
+        "detail": "Historical delivery metrics and outcome/secondary reports for ad_127."
+      },
+      {
+        "source_id": "delivery_688",
+        "detail": "Historical delivery metrics and outcome/secondary reports for ad_183."
+      }
+    ],
+    "rationale": "The A/B test report for retained orders containing a featured Creme Bar in the Northeast (scope_235) confirms that the proposed creative edit (ad_183 / Arm B) can be applied. Arm B achieved a superior cost per outcome of $3.70 compared to $6.09 for control ad_127 (Arm A), while successfully keeping the featured bar substitution rate at 8.77%, well below the 10% limit. Because the test has already been conducted and analyzed prior to the decision deadline, the team can proceed with allocating the full $160 Northeast budget to the winning creative variant ad_183."
+  }
+}

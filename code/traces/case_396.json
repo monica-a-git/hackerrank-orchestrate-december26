@@ -1,0 +1,252 @@
+{
+  "case_id": "case_396",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "summary": "NVIDIA · Get infrastructure teams to download the AI factory guide"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_396",
+        "as_of": "2026-08-20"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_396",
+        "as_of": "2026-08-20",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_396",
+        "as_of": "2026-08-20"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_10",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_396",
+        "ad_id": "ad_46"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_396",
+        "ad_id": "ad_47"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8007,
+      "cached_input_tokens": 0,
+      "output_tokens": 1331,
+      "thinking_tokens": 0,
+      "latency_ms": 3598.66,
+      "estimated_standard_cost_usd": 0.0013331,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_396",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_898"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_899"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 25.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_898"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 462
+        },
+        "spend_usd": 478.38,
+        "qualifying_outcomes": 133
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_898"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 822
+        },
+        "spend_usd": 478.38,
+        "qualifying_outcomes": 91
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_899"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 434
+        },
+        "spend_usd": 508.27,
+        "qualifying_outcomes": 70
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "copy",
+        "proposed_change": "Update CTA from 'Download' to 'Learn more' to match the higher-performing ad_46 framing.",
+        "reference": "CTA Button: Download",
+        "reason": "ad_46 demonstrates a significantly lower cost per outcome ($3.60 vs $5.26) in the Northeast region.",
+        "source_id": "ad_47"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_46_copy",
+          "ad_47_copy"
+        ],
+        "varied": [
+          "CTA and copy framing"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Platform",
+          "Placement"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the variant with the lower cost_per_outcome while maintaining a failed_guide_delivery_rate <= 8%.",
+        "estimated_cost_usd": 25.0,
+        "available_for_test_usd": 25.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_1693",
+        "detail": "ad_46 shows superior performance in the Northeast with a $3.60 cost per outcome."
+      },
+      {
+        "source_id": "delivery_1694",
+        "detail": "ad_47 shows higher cost per outcome ($5.26) in the same region."
+      }
+    ],
+    "rationale": "Ad_46 is the most efficient creative for the Northeast (scope_898) with a $3.60 cost per outcome, significantly outperforming ad_47. Ad_47 is the only eligible creative for the West Coast (scope_899). We have allocated the maximum allowed spend to these high-performing segments. The remaining $25 budget is reserved for a proposed A/B test comparing the copy/CTA framing between the two variants."
+  }
+}

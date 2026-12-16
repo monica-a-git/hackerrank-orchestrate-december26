@@ -1,0 +1,274 @@
+{
+  "case_id": "case_353",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "summary": "Stripe · Get merchants to complete their first Payment Link checkout"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_353",
+        "as_of": "2026-10-22"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_353",
+        "as_of": "2026-10-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_353",
+        "as_of": "2026-10-22"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_23",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 11
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_353",
+        "ad_id": "ad_107"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_353",
+        "ad_id": "ad_108"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_353",
+        "ad_id": "ad_109"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_353",
+        "ad_id": "ad_110"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 13523,
+      "cached_input_tokens": 0,
+      "output_tokens": 1361,
+      "thinking_tokens": 0,
+      "latency_ms": 3270.68,
+      "estimated_standard_cost_usd": 0.0018967,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_353",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_867"
+        },
+        "allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_868"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 35.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_867"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 216
+        },
+        "spend_usd": 305.07,
+        "qualifying_outcomes": 48
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_867"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 198
+        },
+        "spend_usd": 305.07,
+        "qualifying_outcomes": 30
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_868"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 198
+        },
+        "spend_usd": 324.12,
+        "qualifying_outcomes": 21
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_353",
+        "detail": "Client request specifies total budget of $140 and objective of cost per outcome for test-mode checkouts."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Campaign brief for Stripe Payment Link test mode checkouts."
+      },
+      {
+        "source_id": "scope_867",
+        "detail": "US Eastern scope with max spend cap of $70.0."
+      },
+      {
+        "source_id": "scope_868",
+        "detail": "US Pacific scope with max spend cap of $35.0."
+      },
+      {
+        "source_id": "ad-limit_290",
+        "detail": "Placement approval limit for ad_107 in scope_867."
+      },
+      {
+        "source_id": "ad-limit_291",
+        "detail": "Placement approval limit for ad_108 in scope_867."
+      },
+      {
+        "source_id": "delivery_1645",
+        "detail": "ad_107 in US Eastern achieved cost per outcome of $6.36 and 0% misrouting rate."
+      },
+      {
+        "source_id": "delivery_1646",
+        "detail": "ad_108 in US Eastern achieved cost per outcome of $10.17."
+      },
+      {
+        "source_id": "delivery_1647",
+        "detail": "ad_108 in US Pacific achieved cost per outcome of $15.43."
+      }
+    ],
+    "rationale": "We fund ad_107 in US Eastern (scope_867) up to its $70.00 max spend limit because it delivered the most efficient cost per outcome ($6.36) while meeting the secondary misrouting limit. We also fund ad_108 in US Pacific (scope_868) up to its $35.00 available capacity ($15.43 CPO, meeting limits). The remaining $35.00 of the $140 budget is left unallocated due to strict adherence to market spend caps."
+  }
+}

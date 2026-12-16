@@ -1,0 +1,200 @@
+{
+  "case_id": "case_423",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "summary": "DraftKings · Get football fans through their first app session"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_423",
+        "as_of": "2026-09-16"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_423",
+        "as_of": "2026-09-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_423",
+        "as_of": "2026-09-16"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_14",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_423",
+        "ad_id": "ad_63"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_423",
+        "ad_id": "ad_64"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 7728,
+      "cached_input_tokens": 2022,
+      "output_tokens": 958,
+      "thinking_tokens": 0,
+      "latency_ms": 2623.3,
+      "estimated_standard_cost_usd": 0.00100435,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_423",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_909"
+        },
+        "allocation_usd": 70.0
+      }
+    ],
+    "unallocated_budget_usd": 70.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_908"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 708
+        },
+        "spend_usd": 486.0,
+        "qualifying_outcomes": 126
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_909"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 624
+        },
+        "spend_usd": 486.0,
+        "qualifying_outcomes": 90
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_423",
+        "detail": "Request budget is USD 140 with decision deadline on 2026-09-18."
+      },
+      {
+        "source_id": "scope_908",
+        "detail": "Scope 908 (iOS, area A) has ad_63 governed by an active limit of 0.0 USD spend due to updated operations approval."
+      },
+      {
+        "source_id": "scope_909",
+        "detail": "Scope 909 (Android, area B) has ad_64 governed by an active approved backup capacity limit of 70.0 USD."
+      },
+      {
+        "source_id": "ad-limit_335",
+        "detail": "Ad limit for ad_63 in scope_908 sets max spend to 0.0 USD as of 2026-09-15."
+      },
+      {
+        "source_id": "ad-limit_337",
+        "detail": "Ad limit for ad_64 in scope_909 sets max spend to 70.0 USD as of 2026-09-15."
+      }
+    ],
+    "rationale": "Out of the total requested budget of USD 140, ad_63 in scope_908 cannot be funded because its active operations approval limit is USD 0.0. Ad_64 in scope_909 is approved for local backup capacity up to USD 70.0, allowing us to allocate USD 70.0 to it, leaving USD 70.0 unallocated."
+  }
+}

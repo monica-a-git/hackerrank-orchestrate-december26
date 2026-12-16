@@ -1,0 +1,224 @@
+{
+  "case_id": "case_60",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "summary": "Amul · Bring people to a new Amul parlour"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_60",
+        "as_of": "2026-05-23"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_60",
+        "as_of": "2026-05-23",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_60",
+        "as_of": "2026-05-23"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_16",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_60",
+        "ad_id": "ad_71"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_60",
+        "ad_id": "ad_72"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7182,
+      "cached_input_tokens": 0,
+      "output_tokens": 1252,
+      "thinking_tokens": 599,
+      "latency_ms": 62750.21,
+      "estimated_standard_cost_usd": 0.0067821,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_60",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_343"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_342"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 44,
+          "denominator": 400
+        },
+        "spend_usd": 373.48,
+        "qualifying_outcomes": 60
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_343"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        },
+        "spend_usd": 373.48,
+        "qualifying_outcomes": 40
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_60",
+        "detail": "Budget is $150 optimizing cost_per_outcome with invalid_campaign_code_rate <= 10%."
+      },
+      {
+        "source_id": "scope_343",
+        "detail": "Eligible Nashik mobile scope with max_spend_usd of $150."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Nashik parlour creative funded for $150 in scope_343."
+      },
+      {
+        "source_id": "delivery_835",
+        "detail": "ad_71 in scope_343 spent $373.48 for 40 verified purchases ($9.34 CPO) and 8% invalid code rate."
+      },
+      {
+        "source_id": "outcome-report_1675",
+        "detail": "Confirmed 40 verified_eligible_in_store_purchase outcomes for delivery_835."
+      },
+      {
+        "source_id": "secondary-report_904",
+        "detail": "Confirmed 8% invalid_campaign_code_rate (32/400), passing the <= 10% limit."
+      },
+      {
+        "source_id": "scope_342",
+        "detail": "Eligible Parbhani tablet scope for ad_72."
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Parbhani parlour creative blocked in scope_342 due to failing secondary limit."
+      },
+      {
+        "source_id": "delivery_834",
+        "detail": "ad_72 in scope_342 had $6.22 CPO but 11% invalid_campaign_code_rate."
+      },
+      {
+        "source_id": "secondary-report_903",
+        "detail": "Confirmed 11% invalid_campaign_code_rate (44/400), exceeding the 10% cap."
+      },
+      {
+        "source_id": "scope_344",
+        "detail": "Ineligible scope (eligible=0); excluded from allocation."
+      }
+    ],
+    "rationale": "ad_71 in scope_343 (Nashik, mobile) earns the full $150 because it is the only eligible placement meeting the <= 10% invalid campaign-code rate cap at 8% (32/400) with a confirmed cost per verified in-store purchase of $9.34 (40 outcomes on $373.48 spend) and a $150 scope cap. ad_72 in scope_342 (Parbhani) has a lower $6.22 CPO but is blocked because its 11% invalid code rate (44/400) violates the 10% limit, and scope_344 is ineligible."
+  }
+}

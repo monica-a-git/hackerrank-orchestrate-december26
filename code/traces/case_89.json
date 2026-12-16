@@ -1,0 +1,269 @@
+{
+  "case_id": "case_89",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "summary": "DailyObjects · Sell the Stack Leatherette case"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_89",
+        "as_of": "2026-05-16"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_89",
+        "as_of": "2026-05-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_89",
+        "as_of": "2026-05-16"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_07",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_89",
+        "ad_id": "ad_153"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_89",
+        "ad_id": "ad_33"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_89",
+        "ad_id": "ad_34"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 0,
+          "reason": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+          "status_code": 503,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 10269,
+      "cached_input_tokens": 0,
+      "output_tokens": 1465,
+      "thinking_tokens": 0,
+      "latency_ms": 4252.47,
+      "estimated_standard_cost_usd": 0.0016129,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_89",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_154"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_154"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 522
+        },
+        "spend_usd": 686.16,
+        "qualifying_outcomes": 138
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_154"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 618
+        },
+        "spend_usd": 686.16,
+        "qualifying_outcomes": 84
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_153",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate the opening copy hook 'Check your iPhone model before choosing a Stack Leatherette color.' into future flights once return metrics settle.",
+        "reference": "Check your iPhone model before choosing a Stack Leatherette color.",
+        "reason": "Arm B (ad_153) delivered a lower cost per outcome ($4.97 vs $8.17), but its return rate secondary metric is pending settlement until 2026-05-19.",
+        "source_id": "ad_153"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_89",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy opening line"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_153) achieved a confirmed cost per outcome of $4.97 across 138 qualifying outcomes compared to Arm A's (ad_33) $8.17 across 84 outcomes. However, Arm B's eligible case return rate secondary metric is pending settlement until 2026-05-19, preventing active funding before the decision deadline.",
+        "decision_rule": "Switch budget to ad_153 if eligible_case_return_rate <= 10.0% upon settlement.",
+        "estimated_cost_usd": 686.16,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_89",
+        "detail": "Client question and constraints regarding A/B report review and Mumbai creative edit."
+      },
+      {
+        "source_id": "campaign_07",
+        "detail": "Campaign brief details for DailyObjects Stack Leatherette case."
+      },
+      {
+        "source_id": "scope_154",
+        "detail": "Eligible Mumbai scope details."
+      },
+      {
+        "source_id": "delivery_564",
+        "detail": "Delivery and performance metrics for ad_33 in scope_154."
+      },
+      {
+        "source_id": "delivery_565",
+        "detail": "Delivery and performance metrics for ad_153 in scope_154."
+      },
+      {
+        "source_id": "secondary-report_654",
+        "detail": "Confirmed return rate for ad_33 meeting the 10% limit."
+      },
+      {
+        "source_id": "secondary-report_655",
+        "detail": "Pending return rate for ad_153 settling on 2026-05-19."
+      },
+      {
+        "source_id": "ab-test_89",
+        "detail": "A/B test comparison between ad_33 and ad_153."
+      }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_153) in Mumbai before the next flight because its secondary return rate metric is pending settlement until 2026-05-19, past the decision deadline of 2026-05-18. Consequently, budget is allocated solely to the guardrail-passing control ad (ad_33). There are 84 retained eligible Stack Leatherette orders paid for, fulfilled, and kept after the return window for ad_33."
+  }
+}

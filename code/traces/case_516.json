@@ -1,0 +1,258 @@
+{
+  "case_id": "case_516",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "summary": "Target · Sell more Apple gifts"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_516",
+        "as_of": "2026-12-18"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_516",
+        "as_of": "2026-12-18",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_516",
+        "as_of": "2026-12-18"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_02",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_516",
+        "ad_id": "ad_09"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_516",
+        "ad_id": "ad_10"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_516",
+        "ad_id": "ad_11"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_516",
+        "ad_id": "ad_145"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 10153,
+      "cached_input_tokens": 0,
+      "output_tokens": 1243,
+      "thinking_tokens": 0,
+      "latency_ms": 3416.36,
+      "estimated_standard_cost_usd": 0.0015125,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_516",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1325"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1325"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 170,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 480
+        },
+        "spend_usd": 721.8,
+        "qualifying_outcomes": 170
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1325"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 170,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 510
+        },
+        "spend_usd": 721.8,
+        "qualifying_outcomes": 170
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_11",
+        "element": "ad_copy",
+        "proposed_change": "Lead the ad copy with holiday pickup availability messaging for AirPods Max 2.",
+        "reference": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card.",
+        "reason": "Placement approval requires shipped creative to feature AirPods Max 2 and highlight pickup availability.",
+        "source_id": "ad_11"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm 1: Standard AirPods Max 2 creative",
+          "Arm 2: AirPods Max 2 creative leading with holiday pickup availability"
+        ],
+        "varied": [
+          "Leading headline/copy regarding holiday pickup availability"
+        ],
+        "held_fixed": [
+          "Audience scope (scope_1325)",
+          "Offer (5% Target Circle Card savings)",
+          "Visual asset (AirPods Max 2 nested headphones)"
+        ],
+        "finding": null,
+        "decision_rule": "Switch budget to the variant yielding higher net fulfilled featured Apple units while maintaining a late gift fulfillment rate <= 6.0%.",
+        "estimated_cost_usd": 125.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_516",
+        "detail": "Client question detailing placement review requirements, AirPods Max 2 creative rule, and holiday pickup availability."
+      },
+      {
+        "source_id": "campaign_02",
+        "detail": "Campaign 02 brief outlining December gifting window objectives and success criteria."
+      },
+      {
+        "source_id": "scope_1325",
+        "detail": "Eligible scope in Twin Cities for Google Display mobile iOS targeting."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Campaign ad featuring AirPods Max 2 meeting all guardrails and placement requirements."
+      },
+      {
+        "source_id": "delivery_2299",
+        "detail": "Historical delivery and performance metrics for ad_11 in scope_1325."
+      }
+    ],
+    "rationale": "Under the placement review requirements, ad_11 (AirPods Max 2) is the correct eligible ad to fund because it matches the mandated AirPods Max 2 creative rule, whereas ad_09 features an Apple Watch. Holiday pickup availability should lead the ad copy to satisfy the prompt's placement condition. Ad_11 is fully funded with the $125 budget in scope_1325, achieving a confirmed late gift fulfillment rate of 2.94% (well below the 6% limit) and 170 qualifying outcomes historically."
+  }
+}

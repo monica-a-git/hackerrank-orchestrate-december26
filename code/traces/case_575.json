@@ -1,0 +1,244 @@
+{
+  "case_id": "case_575",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "summary": "DailyObjects · Sell the Stack Leatherette case"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_575",
+        "as_of": "2026-05-14"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_575",
+        "as_of": "2026-05-14",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_575",
+        "as_of": "2026-05-14"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_07",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_575",
+        "ad_id": "ad_33"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_575",
+        "ad_id": "ad_34"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9298,
+      "cached_input_tokens": 2026,
+      "output_tokens": 1312,
+      "thinking_tokens": 0,
+      "latency_ms": 3301.51,
+      "estimated_standard_cost_usd": 0.00130265,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_575",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1030"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 40.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 1060
+        },
+        "spend_usd": 521.36,
+        "qualifying_outcomes": 112
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 376
+        },
+        "spend_usd": 521.36,
+        "qualifying_outcomes": 160
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1030"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 108,
+          "denominator": 1392
+        },
+        "spend_usd": 553.92,
+        "qualifying_outcomes": 88
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_575",
+        "detail": "Client question and budget parameters for case_575."
+      },
+      {
+        "source_id": "campaign_07",
+        "detail": "Campaign brief for DailyObjects Stack Leatherette case."
+      },
+      {
+        "source_id": "scope_1029",
+        "detail": "Mumbai scope with eligible status and max spend limit."
+      },
+      {
+        "source_id": "scope_1030",
+        "detail": "Delhi NCR scope with eligible status and max spend limit."
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Ad variant 34 image creative delivering superior cost per outcome."
+      },
+      {
+        "source_id": "delivery_1877",
+        "detail": "Delivery metrics for ad_34 in Mumbai showing confirmed CPO of $3.26."
+      },
+      {
+        "source_id": "delivery_1879",
+        "detail": "Delivery metrics for ad_34 in Delhi NCR showing confirmed CPO of $6.29."
+      },
+      {
+        "source_id": "ad-limit_450",
+        "detail": "Active ad limit establishing approval for ad_34 in Mumbai."
+      }
+    ],
+    "rationale": "We should fund creative ad_34, which outperforms ad_33 by delivering a lower cost per retained eligible case order ($3.26 vs. $4.66 in Mumbai) while comfortably meeting the return rate threshold of <=10% (8.51%). Following the available room in approved markets, we allocate the maximum allowed spend of $75.00 in Mumbai (scope_1029) and $35.00 in Delhi NCR (scope_1030) for ad_34, leaving $40.00 unallocated out of the $150.00 total budget."
+  }
+}

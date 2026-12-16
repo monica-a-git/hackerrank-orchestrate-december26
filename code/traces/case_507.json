@@ -1,0 +1,229 @@
+{
+  "case_id": "case_507",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-08",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "summary": "Apple · Get more shoppers to price a phone trade-in"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_507",
+        "as_of": "2026-11-08"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_507",
+        "as_of": "2026-11-08",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_507",
+        "as_of": "2026-11-08"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_08",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_507",
+        "ad_id": "ad_37"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_507",
+        "ad_id": "ad_38"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 7047,
+      "cached_input_tokens": 0,
+      "output_tokens": 964,
+      "thinking_tokens": 0,
+      "latency_ms": 2835.74,
+      "estimated_standard_cost_usd": 0.0010903,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 8191,
+      "cached_input_tokens": 0,
+      "output_tokens": 948,
+      "thinking_tokens": 0,
+      "latency_ms": 2338.25,
+      "estimated_standard_cost_usd": 0.0011983,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 2 validation errors for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value='<=', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=8.0, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_507",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_586"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_586"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1100
+        },
+        "spend_usd": 1142.24,
+        "qualifying_outcomes": 209
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_586"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 57,
+          "denominator": 950
+        },
+        "spend_usd": 1142.24,
+        "qualifying_outcomes": 154
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_507",
+        "detail": "Client question requesting the allocation of $155 for trade-in estimates with an invalid estimate rate cap of 8%."
+      },
+      {
+        "source_id": "scope_586",
+        "detail": "Eligible scope in California for iOS 25-34 audience with a maximum spend cap of $155.0."
+      },
+      {
+        "source_id": "scope_587",
+        "detail": "Ineligible scope in New York for Android audience (eligible=0)."
+      },
+      {
+        "source_id": "delivery_1206",
+        "detail": "Ad 37 delivery data in scope 586 yielding a confirmed cost per outcome of $5.47 and 8% invalid estimate rate."
+      },
+      {
+        "source_id": "delivery_1207",
+        "detail": "Ad 38 delivery data in scope 586 yielding a confirmed cost per outcome of $7.42 and 6% invalid estimate rate."
+      }
+    ],
+    "rationale": "Ad 37 earns the next $155 budget allocation in California (scope_586) because it achieves a lower cost per qualifying outcome ($5.47) compared to Ad 38 ($7.42) while fully meeting the secondary guardrail requirement of an invalid estimate rate at or below 8% (exactly 8.0%). Ad 38 is also compliant at 6.0% invalid estimate rate but is less cost-efficient. Scope 587 is excluded because its eligibility is set to 0."
+  }
+}

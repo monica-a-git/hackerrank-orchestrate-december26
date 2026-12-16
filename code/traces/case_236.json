@@ -1,0 +1,264 @@
+{
+  "case_id": "case_236",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "summary": "Starbucks · From ad click to first app order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_236",
+        "as_of": "2026-06-04"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_236",
+        "as_of": "2026-06-04",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_236",
+        "as_of": "2026-06-04"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_03",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_236",
+        "ad_id": "ad_12"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_236",
+        "ad_id": "ad_13"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 4
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_236",
+        "ad_id": "ad_146"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_236",
+        "ad_id": "ad_17"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 13873,
+      "cached_input_tokens": 0,
+      "output_tokens": 1158,
+      "thinking_tokens": 0,
+      "latency_ms": 3332.01,
+      "estimated_standard_cost_usd": 0.0018505,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 15112,
+      "cached_input_tokens": 0,
+      "output_tokens": 1200,
+      "thinking_tokens": 0,
+      "latency_ms": 3398.75,
+      "estimated_standard_cost_usd": 0.0019912,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Funded placement (ad_13, scope_1179) allocation $130.0 exceeds active ad_limit $105.0 (ad-limit_626)"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_236",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 408
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "video opening hook",
+        "proposed_change": "Bring the app order-ahead time selection UI overlay into the opening shot (00:00-00:03) to test immediate clarity before the customer pickup scene.",
+        "reference": "00:00-00:03",
+        "reason": "Video segment drop-off is highest immediately following the opening shot (playbacks drop from 12,736 to 7,739), while the product demo segment (00:04-00:07) achieves the highest engagement with 3.6 CTA clicks per 100 starts.",
+        "source_id": "video-segment_449"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_236",
+        "detail": "Client request for Seattle pickup slot allocation under latest placement approval."
+      },
+      {
+        "source_id": "scope_1179",
+        "detail": "Seattle scope for iPhone users on Facebook feed."
+      },
+      {
+        "source_id": "ad-limit_626",
+        "detail": "Seattle mobile video clearance capping ad_13 spend at $105.0."
+      },
+      {
+        "source_id": "ad-limit_629",
+        "detail": "Seattle mobile video clearance capping text ad_12 spend at $130.0."
+      },
+      {
+        "source_id": "ad_12",
+        "detail": "Text-only ad variant fully absorbing the $130 budget limit without violating caps."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Video ad variant restricted by a $105 spend cap under ad-limit_626."
+      },
+      {
+        "source_id": "video-segment_449",
+        "detail": "Video segment metrics showing drop-off and engagement across opening and demo scenes."
+      }
+    ],
+    "rationale": "To fully utilize the remaining $130 Seattle slot budget while respecting active ad spend limits, text ad variant ad_12 is booked with a $130 allocation under ad-limit_629, as video variant ad_13 is capped at $105 by ad-limit_626. Based on the video segment report for ad_13, playbacks drop sharply in the opening 00:00–00:03 range while the 00:04–00:07 product demo achieves peak CTA clicks, recommending that the app order-ahead pickup UI be brought into the opening of a later test."
+  }
+}

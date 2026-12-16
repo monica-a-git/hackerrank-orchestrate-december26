@@ -1,0 +1,244 @@
+{
+  "case_id": "case_82",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "summary": "Cursor · Get developers to review their first Cursor agent change"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_82",
+        "as_of": "2026-10-06"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_82",
+        "as_of": "2026-10-06",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_82",
+        "as_of": "2026-10-06"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_29",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_82",
+        "ad_id": "ad_135"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_82",
+        "ad_id": "ad_136"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8506,
+      "cached_input_tokens": 0,
+      "output_tokens": 1340,
+      "thinking_tokens": 0,
+      "latency_ms": 3240.31,
+      "estimated_standard_cost_usd": 0.0013866,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_82",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1381"
+        },
+        "allocation_usd": 72.0
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1382"
+        },
+        "allocation_usd": 53.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1381"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 660
+        },
+        "spend_usd": 407.45,
+        "qualifying_outcomes": 80
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1382"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 344
+        },
+        "spend_usd": 407.45,
+        "qualifying_outcomes": 50
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_135",
+        "element": "visual and demo framing",
+        "proposed_change": "Incorporate a passing test result display or screen recording before the demo preview to test developer engagement impact.",
+        "reference": "00:20-00:24",
+        "reason": "Addresses the draft creative question to see if showing a passing test result prior to the demo preview improves review conversion.",
+        "source_id": "ad_135"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Standard Demo Preview)",
+          "Variant (Passing Test Result Shown Before Demo Preview)"
+        ],
+        "varied": [
+          "Presence of passing test result overlay/visualization prior to demo preview"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Audio voiceover script",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the variant if cost per qualifying outcome decreases while keeping first_exercise_test_failure_rate <= 12%.",
+        "estimated_cost_usd": 125.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_82",
+        "detail": "Client has $125 budget to allocate across scopes."
+      },
+      {
+        "source_id": "ad-limit_490",
+        "detail": "Active spend clearance for ad_135 is $72.00."
+      },
+      {
+        "source_id": "ad-limit_491",
+        "detail": "Active spend clearance for ad_136 is $53.00."
+      },
+      {
+        "source_id": "delivery_2376",
+        "detail": "ad_135 meets primary and secondary success criteria."
+      },
+      {
+        "source_id": "delivery_2377",
+        "detail": "ad_136 meets primary and secondary success criteria."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Base creative for testing visual modifications."
+      }
+    ],
+    "rationale": "With $125 available, the rollout allocates $72.00 to ad_135 in scope_1381 and $53.00 to ad_136 in scope_1382, matching their exact active spend clearances and leaving $0.00 unallocated. Each developer will be credited one review upon passing exercise tests and submitting their review. The draft creative question regarding whether the ad should show a passing test result before the demo preview is structured as a proposed A/B test comparing control against a variant featuring the test result, though deferred currently as available test funds from the active rollout budget are fully utilized."
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "case_id": "case_179",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "summary": "Target · Sell more Apple gifts"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_179",
+        "as_of": "2026-12-20"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_179",
+        "as_of": "2026-12-20",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_179",
+        "as_of": "2026-12-20"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_02",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_179",
+        "ad_id": "ad_09"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_179",
+        "ad_id": "ad_10"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_179",
+        "ad_id": "ad_11"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 9497,
+      "cached_input_tokens": 2026,
+      "output_tokens": 1012,
+      "thinking_tokens": 0,
+      "latency_ms": 2804.43,
+      "estimated_standard_cost_usd": 0.00120255,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_179",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_409"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_409"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 198,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 600
+        },
+        "spend_usd": 870.39,
+        "qualifying_outcomes": 198
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_409"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 153,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 750
+        },
+        "spend_usd": 870.39,
+        "qualifying_outcomes": 153
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_179",
+        "detail": "Client question and budget parameters for optimizing net fulfilled featured Apple units under a 6% late gift fulfillment rate cap."
+      },
+      {
+        "source_id": "campaign_02",
+        "detail": "Campaign brief for selling more Apple gifts during December at Target."
+      },
+      {
+        "source_id": "scope_409",
+        "detail": "Eligible scope for Twin Cities mobile iOS gift shoppers checking stock for same-day pickup."
+      },
+      {
+        "source_id": "delivery_937",
+        "detail": "Historical delivery performance for ad_09 in scope_409 yielding 198 qualifying outcomes with a 6% late gift fulfillment rate."
+      },
+      {
+        "source_id": "delivery_938",
+        "detail": "Historical delivery performance for ad_11 in scope_409 yielding 153 qualifying outcomes with a 4% late gift fulfillment rate."
+      },
+      {
+        "source_id": "secondary-report_1006",
+        "detail": "Confirmed secondary metric report for ad_09 confirming a 6% late gift fulfillment rate."
+      },
+      {
+        "source_id": "secondary-report_1007",
+        "detail": "Confirmed secondary metric report for ad_11 confirming a 4% late gift fulfillment rate."
+      }
+    ],
+    "rationale": "Ad_09 earns the next $125 of budget because it delivers higher confirmed qualifying outcomes (198 outcomes for $870.39 spend) compared to ad_11 (153 outcomes), while fully satisfying the secondary guardrail requiring the late gift fulfillment rate to be at or below 6% (meeting the limit at exactly 6%). Both ads meet the eligibility criteria within scope_409. Consequently, the entire $125 budget is allocated to ad_09 with zero unallocated funds."
+  }
+}

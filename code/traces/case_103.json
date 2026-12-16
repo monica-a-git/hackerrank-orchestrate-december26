@@ -1,0 +1,265 @@
+{
+  "case_id": "case_103",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "summary": "Ramp · Get finance teams to attend a Ramp AI-spend demo"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_103",
+        "as_of": "2026-01-15"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_103",
+        "as_of": "2026-01-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_103",
+        "as_of": "2026-01-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_12",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_103",
+        "ad_id": "ad_160"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_103",
+        "ad_id": "ad_161"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_103",
+        "ad_id": "ad_54"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_103",
+        "ad_id": "ad_55"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_103",
+        "ad_id": "ad_56"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_103",
+        "ad_id": "ad_57"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 10178,
+      "cached_input_tokens": 0,
+      "output_tokens": 1105,
+      "thinking_tokens": 0,
+      "latency_ms": 2776.96,
+      "estimated_standard_cost_usd": 0.0014598,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_103",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "allocation_usd": 108.0
+      }
+    ],
+    "unallocated_budget_usd": 22.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 62
+        },
+        "spend_usd": 315.6,
+        "qualifying_outcomes": 24
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 106
+        },
+        "spend_usd": 315.6,
+        "qualifying_outcomes": 24
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_55",
+        "element": "artwork and CTA",
+        "proposed_change": "Ensure the artwork explicitly uses provider and model as the dimensions for tracing AI spend, and maintain the 'Request a demo' CTA.",
+        "reference": "ad_55 visual analysis and copy",
+        "reason": "Meets active sign-off requirements for provider-monitoring follow-up under ad-limit_644.",
+        "source_id": "ad_55"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_103",
+        "detail": "Client request and budget constraints for Northeast Ramp follow-up."
+      },
+      {
+        "source_id": "scope_1115",
+        "detail": "Northeast scope eligibility and maximum spend."
+      },
+      {
+        "source_id": "ad-limit_644",
+        "detail": "Governing ad limit for ad_55 capping spend at USD 108.0 and requiring provider/model dimensions and Request a demo CTA."
+      },
+      {
+        "source_id": "ad-limit_647",
+        "detail": "Ad limit for ad_54 requiring the same sign-off."
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Ad variant matching provider-monitoring follow-up requirements with 'Request a demo' CTA."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Ad variant using 'Learn More' CTA, which fails the reserved destination requirement."
+      }
+    ],
+    "rationale": "Ad `ad_55` is the eligible creative for the Northeast Ramp follow-up slot because its artwork and CTA ('Request a demo') satisfy the active sign-off requirements under `ad-limit_644`, whereas `ad_54` uses a 'Learn More' CTA and fails the destination requirement. Although the scope max spend is USD 130, `ad_55` is capped at an effective max spend of USD 108.0 by its governing limit. Allocating USD 108.0 to `ad_55` leaves USD 22.0 unallocated from the total USD 130 budget."
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "case_id": "case_241",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "summary": "Postman · Get more platform engineering guide downloads"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_241",
+        "as_of": "2026-02-20"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_241",
+        "as_of": "2026-02-20",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_241",
+        "as_of": "2026-02-20"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_05",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_241",
+        "ad_id": "ad_149"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_241",
+        "ad_id": "ad_150"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_241",
+        "ad_id": "ad_210"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_241",
+        "ad_id": "ad_211"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_241",
+        "ad_id": "ad_24"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_241",
+        "ad_id": "ad_25"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_241",
+        "ad_id": "ad_26"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_241",
+        "ad_id": "ad_27"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 12216,
+      "cached_input_tokens": 0,
+      "output_tokens": 1527,
+      "thinking_tokens": 0,
+      "latency_ms": 4305.65,
+      "estimated_standard_cost_usd": 0.0018324,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_241",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 289
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 92
+      },
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 360
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 68
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_210",
+        "element": "Thumbnail cover title and subtitle framing",
+        "proposed_change": "Test framing the headline specifically around developer ownership versus general sprawl reduction on the general guide thumbnail cover.",
+        "reference": "API Platform Engineering: From API Sprawl to Governed by Default",
+        "reason": "Both variants use nearly identical thumbnails but delivered differing conversion efficiency; isolating cover subtitle phrasing will test reader intent.",
+        "source_id": "ad_210"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_241",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Advertised PDF edition and thumbnail cover presentation"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort"
+        ],
+        "finding": "Arm 02 (ad_210) achieved 92 qualifying outcomes at $6.07 cost per outcome with a 5.88% failed delivery rate, outperforming Arm 01 (ad_211) which achieved 68 outcomes at $8.21 with a 5.56% failed delivery rate. Both met the secondary limit of <=8%.",
+        "decision_rule": "",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_control",
+          "arm_02_treatment"
+        ],
+        "varied": [
+          "Thumbnail cover subtitle angle"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Destination",
+          "CTA"
+        ],
+        "finding": "",
+        "decision_rule": "Switch to treatment if cost per outcome decreases while failed_guide_delivery_rate remains <= 8%.",
+        "estimated_cost_usd": 140.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_241",
+        "detail": "Client request and constraints for Postman US engineering audience."
+      },
+      {
+        "source_id": "scope_1186",
+        "detail": "Eligible US LinkedIn feed scope with $140 max spend."
+      },
+      {
+        "source_id": "ad_210",
+        "detail": "Winning variant ad asset and copy details."
+      },
+      {
+        "source_id": "ad_211",
+        "detail": "Comparative variant ad asset and copy details."
+      },
+      {
+        "source_id": "ab-test_241",
+        "detail": "Completed A/B test comparing ad_210 and ad_211."
+      },
+      {
+        "source_id": "ad-limit_880",
+        "detail": "Active trafficking handoff limit for ad_210."
+      }
+    ],
+    "rationale": "Postman's US engineering placement (scope_1186) can allocate its full $140 budget to ad_210, which outperformed ad_211 in the completed A/B test (ab-test_241) with 92 qualifying outcomes at a cost-per-outcome of $6.07 and a compliant failed delivery rate of 5.88%. Both thumbnails feature an illustrated 3D book cover mockup on the right with a peach-to-white gradient background and an on-screen 'Read the guide' CTA button, but ad_210 delivered superior conversion efficiency. A follow-up A/B test on cover subtitle messaging is proposed for future budget cycles, keeping audience, placement, offer, and CTA fixed."
+  }
+}

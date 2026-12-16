@@ -1,0 +1,284 @@
+{
+  "case_id": "case_503",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "summary": "Cursor · Get developers to review their first Cursor agent change"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_503",
+        "as_of": "2026-10-09"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_503",
+        "as_of": "2026-10-09",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_503",
+        "as_of": "2026-10-09"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_29",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_503",
+        "ad_id": "ad_135"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_503",
+        "ad_id": "ad_136"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_503",
+        "ad_id": "ad_186"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 9893,
+      "cached_input_tokens": 0,
+      "output_tokens": 1456,
+      "thinking_tokens": 0,
+      "latency_ms": 3201.17,
+      "estimated_standard_cost_usd": 0.0015717,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 11466,
+      "cached_input_tokens": 0,
+      "output_tokens": 1450,
+      "thinking_tokens": 0,
+      "latency_ms": 3663.64,
+      "estimated_standard_cost_usd": 0.0017266,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_503",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_186",
+        "scope": {
+          "scope_id": "scope_246"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_246"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 309
+        },
+        "spend_usd": 324.68,
+        "qualifying_outcomes": 48
+      },
+      {
+        "ad_variant_id": "ad_186",
+        "scope": {
+          "scope_id": "scope_246"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 11.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 384
+        },
+        "spend_usd": 324.68,
+        "qualifying_outcomes": 104
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_186",
+        "element": "copy",
+        "proposed_change": "Retain the winning creative edit adding the opening line 'Run the starter tests before submitting your first agent-change review.' and the CTA 'Learn More'.",
+        "reference": "ad_186 ad_copy",
+        "reason": "Isolated A/B testing shows this specific copy and CTA edit substantially improves first submitted reviews and reduces cost per outcome.",
+        "source_id": "ad_186"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_503",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy ('Run the starter tests before submitting your first agent-change review.') and changed CTA from 'Open the starter exercise' to 'Learn More'."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend."
+        ],
+        "finding": "Arm 2 (ad_186) achieved 104 qualifying outcomes at a confirmed cost per outcome of $3.12 and a secondary first exercise test failure rate of 11.46% (meeting the <= 12% limit), outperforming control arm_01 (ad_135) which achieved 48 outcomes at $6.76 per outcome and a 10.68% failure rate. Isolation is clean as audience, placement, media asset, and spend were held fixed.",
+        "decision_rule": "Select the ad variant that minimizes cost per outcome while keeping the first exercise test failure rate <= 12.0%.",
+        "estimated_cost_usd": 324.68,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_503",
+        "detail": "Client request and budget parameters for case_503."
+      },
+      {
+        "source_id": "campaign_29",
+        "detail": "Campaign brief for Cursor agent change reviews."
+      },
+      {
+        "source_id": "scope_246",
+        "detail": "Eligible scope in the US Northeast."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Control ad variant (arm_01)."
+      },
+      {
+        "source_id": "ad_186",
+        "detail": "Treatment ad variant with creative edit (arm_02)."
+      },
+      {
+        "source_id": "ab-test_503",
+        "detail": "Completed A/B test isolating the creative edit."
+      },
+      {
+        "source_id": "secondary-report_802",
+        "detail": "Confirmed secondary test failure rate for ad_135."
+      },
+      {
+        "source_id": "secondary-report_803",
+        "detail": "Confirmed secondary test failure rate for ad_186."
+      }
+    ],
+    "rationale": "We can claim that adding the specific opening copy line and changing the CTA to 'Learn More' successfully improved first submitted reviews of passing agent changes, lowering the cost per outcome from $6.76 to $3.12 while keeping the test failure rate below the 12% limit. This creative edit can be repeated across matching developer audience segments in future campaigns. Full budget is allocated to the winning treatment ad ad_186 in scope_246."
+  }
+}

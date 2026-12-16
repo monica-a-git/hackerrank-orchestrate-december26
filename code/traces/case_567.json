@@ -1,0 +1,221 @@
+{
+  "case_id": "case_567",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-05",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "summary": "Apple · Get more shoppers to price a phone trade-in"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_567",
+        "as_of": "2026-11-05"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_567",
+        "as_of": "2026-11-05",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_567",
+        "as_of": "2026-11-05"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_08",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_567",
+        "ad_id": "ad_37"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_567",
+        "ad_id": "ad_38"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 7294,
+      "cached_input_tokens": 2020,
+      "output_tokens": 943,
+      "thinking_tokens": 0,
+      "latency_ms": 2678.22,
+      "estimated_standard_cost_usd": 0.0009551,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8354,
+      "cached_input_tokens": 2024,
+      "output_tokens": 937,
+      "thinking_tokens": 0,
+      "latency_ms": 2251.27,
+      "estimated_standard_cost_usd": 0.0010584,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_567",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1025"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1025"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 783
+        },
+        "spend_usd": 1049.22,
+        "qualifying_outcomes": 126
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1026"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 855
+        },
+        "spend_usd": 1049.22,
+        "qualifying_outcomes": 72
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_567",
+        "detail": "Client request and parameters for budget allocation."
+      },
+      {
+        "source_id": "ad-limit_443",
+        "detail": "Active operations approval granting USD 155.00 spend capacity for ad_37 in scope_1025."
+      },
+      {
+        "source_id": "ad-limit_445",
+        "detail": "Active local backup capacity granting USD 77.00 spend capacity for ad_38 in scope_1026."
+      },
+      {
+        "source_id": "delivery_1873",
+        "detail": "Historical performance of ad_37 in scope_1025 showing a confirmed cost per outcome of $8.33."
+      },
+      {
+        "source_id": "delivery_1874",
+        "detail": "Historical performance of ad_38 in scope_1026 showing a confirmed cost per outcome of $14.57."
+      }
+    ],
+    "rationale": "We can allocate the full client budget of USD 155 to ad_37 in scope_1025, which matches its governing active ad limit (ad-limit_443) and delivers the superior cost per qualifying outcome of $8.33 compared to ad_38 ($14.57). Ad_38 is left unfunded as the entire budget is exhausted on the more efficient ad_37 placement. Both qualifying candidates meet the secondary invalid estimate rate guardrail of <=8%."
+  }
+}

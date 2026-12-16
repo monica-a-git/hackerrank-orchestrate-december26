@@ -1,0 +1,204 @@
+{
+  "case_id": "case_198",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "summary": "Amazon · Win the first Amazon Grocery basket"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_198",
+        "as_of": "2026-07-05"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_198",
+        "as_of": "2026-07-05",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_198",
+        "as_of": "2026-07-05"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_18",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_198",
+        "ad_id": "ad_81"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_198",
+        "ad_id": "ad_82"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8720,
+      "cached_input_tokens": 0,
+      "output_tokens": 1002,
+      "thinking_tokens": 0,
+      "latency_ms": 2786.66,
+      "estimated_standard_cost_usd": 0.0012728,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_198",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1167"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1167"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 480
+        },
+        "spend_usd": 1255.65,
+        "qualifying_outcomes": 315
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1167"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 945
+        },
+        "spend_usd": 1255.65,
+        "qualifying_outcomes": 255
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_198",
+        "detail": "Client request and constraints for Atlanta and Chicago grocery baskets."
+      },
+      {
+        "source_id": "delivery_2082",
+        "detail": "Reference extract for review showing unavailable metrics due to partial window export in Atlanta scope_1166."
+      },
+      {
+        "source_id": "delivery_2079",
+        "detail": "Ad 81 performance in eligible Atlanta scope_1167 achieving $3.99 cost per outcome and 6.25% substitution rate."
+      },
+      {
+        "source_id": "delivery_2080",
+        "detail": "Ad 82 performance in eligible Atlanta scope_1167 achieving $4.92 cost per outcome and 7.94% substitution rate."
+      },
+      {
+        "source_id": "scope_1166",
+        "detail": "Atlanta scope with eligible=0 making it ineligible for budget allocation."
+      },
+      {
+        "source_id": "scope_1167",
+        "detail": "Eligible Atlanta scope with max spend of $160.0."
+      }
+    ],
+    "rationale": "The past campaign report referenced via delivery_2082 (Atlanta scope_1166) is incomplete with unavailable metrics due to a partial export window, meaning it cannot serve as a reliable standalone benchmark. However, historical delivery data from scope_1167 provides confirmed benchmarks where Ad 81 outperforms Ad 82 with a lower cost per outcome ($3.99 vs. $4.92) and better substitution rate (6.25% vs. 7.94%), both comfortably meeting the 10% limit. Therefore, the entire $160 budget is allocated to Ad 81 within the eligible Atlanta scope_1167."
+  }
+}

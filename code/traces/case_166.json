@@ -1,0 +1,286 @@
+{
+  "case_id": "case_166",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-07",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "summary": "Lovable · Get first-time builders to publish a working project"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_166",
+        "as_of": "2026-02-07"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_166",
+        "as_of": "2026-02-07",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_166",
+        "as_of": "2026-02-07"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_24",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_166",
+        "ad_id": "ad_113"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_166",
+        "ad_id": "ad_114"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_166",
+        "ad_id": "ad_179"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9799,
+      "cached_input_tokens": 0,
+      "output_tokens": 1518,
+      "thinking_tokens": 0,
+      "latency_ms": 3707.87,
+      "estimated_standard_cost_usd": 0.0015871,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11434,
+      "cached_input_tokens": 0,
+      "output_tokens": 1512,
+      "thinking_tokens": 0,
+      "latency_ms": 3825.21,
+      "estimated_standard_cost_usd": 0.0017482,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_166",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_179",
+        "scope": {
+          "scope_id": "scope_223"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_223"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 99,
+          "denominator": 1125
+        },
+        "spend_usd": 1050.3,
+        "qualifying_outcomes": 99
+      },
+      {
+        "ad_variant_id": "ad_179",
+        "scope": {
+          "scope_id": "scope_223"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 738
+        },
+        "spend_usd": 1050.3,
+        "qualifying_outcomes": 225
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_166",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy (\"Run the required workflow before publishing your first project.\")"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_179) achieved 225 verified first published projects at a cost per outcome of $4.67 with a post-publish verification failure rate of 8.54% (meeting the <=10% limit), outperforming Arm A (ad_113, control), which yielded 99 outcomes at $10.61 per outcome and an 8.8% failure rate. Isolation is maintained as audience, placement, media asset, and spend were held fixed while varying only the opening copy line.",
+        "decision_rule": "Select the variant with the lowest confirmed cost per verified first published project while maintaining a post-publish verification failure rate <= 10%.",
+        "estimated_cost_usd": 2100.6,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_166",
+        "detail": "Client request and context for evaluating creative edits and allocating budget."
+      },
+      {
+        "source_id": "campaign_24",
+        "detail": "Campaign brief outlining primary and secondary success criteria."
+      },
+      {
+        "source_id": "scope_223",
+        "detail": "Eligible scope in the US Northeast for new builders."
+      },
+      {
+        "source_id": "scope_224",
+        "detail": "Ineligible scope on the West Coast."
+      },
+      {
+        "source_id": "ab-test_166",
+        "detail": "A/B test comparing control ad_113 and treatment ad_179."
+      },
+      {
+        "source_id": "delivery_669",
+        "detail": "Delivery and performance metrics for control ad_113."
+      },
+      {
+        "source_id": "delivery_670",
+        "detail": "Delivery and performance metrics for treatment ad_179."
+      },
+      {
+        "source_id": "outcome-report_1394",
+        "detail": "Verified first published projects count for ad_113."
+      },
+      {
+        "source_id": "outcome-report_1396",
+        "detail": "Verified first published projects count for ad_179."
+      },
+      {
+        "source_id": "secondary-report_764",
+        "detail": "Post-publish verification failure rate for ad_113."
+      },
+      {
+        "source_id": "secondary-report_765",
+        "detail": "Post-publish verification failure rate for ad_179."
+      }
+    ],
+    "rationale": "The account team can claim that adding the specific workflow-focused opening line ('Run the required workflow before publishing your first project.') significantly improved performance, more than halving the cost per verified first published working project from $10.61 (ad_113) down to $4.67 (ad_179) while keeping the post-publish verification failure rate well within the 10% limit (8.54%). This successful creative edit can be repeated across eligible target builder segments (such as expanding to the West Coast scope once eligible). For the current $145 budget, all funds are allocated to the winning treatment ad_179 in scope_223."
+  }
+}

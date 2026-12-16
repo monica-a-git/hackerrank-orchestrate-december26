@@ -1,0 +1,221 @@
+{
+  "case_id": "case_43",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "summary": "Samsung · Make the Galaxy switch feel easier"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_43",
+        "as_of": "2026-03-24"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_43",
+        "as_of": "2026-03-24",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_43",
+        "as_of": "2026-03-24"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_09",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_43",
+        "ad_id": "ad_41"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_43",
+        "ad_id": "ad_42"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_43",
+        "ad_id": "ad_44"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 9812,
+      "cached_input_tokens": 0,
+      "output_tokens": 1123,
+      "thinking_tokens": 890,
+      "latency_ms": 7833.65,
+      "estimated_standard_cost_usd": 0.0079761,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_43",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_333"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_333"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 56
+        },
+        "spend_usd": 82.98,
+        "qualifying_outcomes": 20
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_333"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 81
+        },
+        "spend_usd": 82.98,
+        "qualifying_outcomes": 11
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_43",
+        "detail": "Request specifies $160 budget, cost_per_outcome objective, <=10% eligible_fold8_return_rate guardrail, and at least 9 confirmed outcomes."
+      },
+      {
+        "source_id": "scope_333",
+        "detail": "Eligible scope for Fold8 shoppers who opened the Smart Switch guide on Instagram Feed (iOS, en-US, 35-54) with a $160.00 max spend cap."
+      },
+      {
+        "source_id": "delivery_820",
+        "detail": "ad_41 in scope_333 spent $82.98 with 20 confirmed retained Fold8 switcher orders ($4.15 cost per outcome)."
+      },
+      {
+        "source_id": "outcome-report_1643",
+        "detail": "Confirmed 20 retained_eligible_fold8_switcher_order outcomes for ad_41 (delivery_820)."
+      },
+      {
+        "source_id": "secondary-report_889",
+        "detail": "Confirmed 7.14% eligible_fold8_return_rate (4/56) for ad_41, meeting the <=10% limit."
+      },
+      {
+        "source_id": "delivery_821",
+        "detail": "ad_42 in scope_333 spent $82.98 with 11 confirmed outcomes ($7.54 cost per outcome) and 7.41% return rate (6/81)."
+      },
+      {
+        "source_id": "ad-limit_71",
+        "detail": "Active cap of $80.00 on ad_42 in scope_333."
+      }
+    ],
+    "rationale": "Yes, commit the full $160 today to ad_41 in scope_333. ad_41 has 20 confirmed retained Fold8 switcher orders (exceeding the 9-outcome minimum), the lowest confirmed cost per outcome at $4.15, a passing 7.14% return rate (4/56, <=10% limit), and full $160 scope capacity. ad_42 also passes with 11 confirmed outcomes and a 7.41% return rate, but is more expensive at $7.54 per outcome and capped at $80."
+  }
+}

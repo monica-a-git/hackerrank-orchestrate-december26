@@ -1,0 +1,298 @@
+{
+  "case_id": "case_54",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "summary": "Samsung · Make the Galaxy switch feel easier"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_54",
+        "as_of": "2026-03-26"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_54",
+        "as_of": "2026-03-26",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_54",
+        "as_of": "2026-03-26"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_09",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_54",
+        "ad_id": "ad_156"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_54",
+        "ad_id": "ad_194"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_54",
+        "ad_id": "ad_195"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_54",
+        "ad_id": "ad_41"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_54",
+        "ad_id": "ad_42"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_54",
+        "ad_id": "ad_43"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_54",
+        "ad_id": "ad_44"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_54",
+        "ad_id": "ad_45"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 16543,
+      "cached_input_tokens": 0,
+      "output_tokens": 1277,
+      "thinking_tokens": 1088,
+      "latency_ms": 72398.55,
+      "estimated_standard_cost_usd": 0.0108754,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_54",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 108,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 90,
+          "denominator": 1180
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 108
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 156,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 972
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 156
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_54",
+        "detail": "Budget is $160 with a max_confirmed_outcomes objective and <=10% eligible_fold8_return_rate ceiling, allowing at most one indivisible signed block."
+      },
+      {
+        "source_id": "scope_336",
+        "detail": "California is the only eligible scope (eligible=1, max_spend_usd=160)."
+      },
+      {
+        "source_id": "ad-limit_713",
+        "detail": "Signed indivisible booking for ad_41 in scope_336 at $150."
+      },
+      {
+        "source_id": "ad-limit_715",
+        "detail": "Signed indivisible booking for ad_42 in scope_336 at $71."
+      },
+      {
+        "source_id": "delivery_825",
+        "detail": "Historical delivery for ad_41 in scope_336: $1,453.08 spend and 108 retained orders."
+      },
+      {
+        "source_id": "delivery_826",
+        "detail": "Historical delivery for ad_42 in scope_336: $1,453.08 spend and 156 retained orders."
+      },
+      {
+        "source_id": "secondary-report_894",
+        "detail": "ad_41 confirmed return rate is 7.63% (90/1180), meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_895",
+        "detail": "ad_42 confirmed return rate is 7.41% (72/972), meeting the <=10% limit."
+      },
+      {
+        "source_id": "outcome-report_1654",
+        "detail": "Confirmed 108 retained_eligible_fold8_switcher_order outcomes for ad_41."
+      },
+      {
+        "source_id": "outcome-report_1653",
+        "detail": "Confirmed 156 retained_eligible_fold8_switcher_order outcomes for ad_42."
+      }
+    ],
+    "rationale": "Both California (scope_336) candidates pass the 10% return-rate ceiling: ad_41 is at 7.63% (90/1180) and ad_42 is at 7.41% (72/972). Projecting retained orders for each indivisible signed block yields floor((150 / 1453.08) * 108) = 11 outcomes for ad_41 versus floor((71 / 1453.08) * 156) = 7 outcomes for ad_42. Because at most one complete block can be booked, we allocate $150 to ad_41 in scope_336 and leave $10 unallocated."
+  }
+}

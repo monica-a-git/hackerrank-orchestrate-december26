@@ -1,0 +1,241 @@
+{
+  "case_id": "case_451",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "summary": "Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_451",
+        "as_of": "2026-12-18"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_451",
+        "as_of": "2026-12-18",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_451",
+        "as_of": "2026-12-18"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_11",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_451",
+        "ad_id": "ad_50"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_451",
+        "ad_id": "ad_51"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_451",
+        "ad_id": "ad_53"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10095,
+      "cached_input_tokens": 0,
+      "output_tokens": 1208,
+      "thinking_tokens": 0,
+      "latency_ms": 3201.97,
+      "estimated_standard_cost_usd": 0.0014927,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_451",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 1568.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 416
+        },
+        "spend_usd": 719.12,
+        "qualifying_outcomes": 88
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 1568.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 488
+        },
+        "spend_usd": 719.12,
+        "qualifying_outcomes": 88
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_50",
+        "element": "Ad copy and opening text framing",
+        "proposed_change": "Add an explicit delivery promise callout emphasizing guaranteed on-time shipping for late gift shoppers to evaluate impact on conversion and delivery rates.",
+        "reference": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+        "reason": "Addresses late gift shoppers directly with clear shipping reassurance during the peak holiday window.",
+        "source_id": "ad_50"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Original Ad 50 copy",
+          "Arm B: Ad 50 copy with explicit delivery promise callout"
+        ],
+        "varied": [
+          "Delivery promise callout in ad copy"
+        ],
+        "held_fixed": [
+          "Visual assets",
+          "Audience scope scope_1294",
+          "Platform and placement"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the delivery promise variant if net value per spend increases while keeping late_gift_delivery_rate <= 8.0%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_451",
+        "detail": "Client request details and budget constraints for case_451."
+      },
+      {
+        "source_id": "scope_1294",
+        "detail": "Eligible scope in US Northeast for adult gift shoppers on Instagram."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Ad 50 features Cozy Cottage unboxing and meets placement review approval."
+      },
+      {
+        "source_id": "delivery_2256",
+        "detail": "Ad 50 historical delivery performance showing confirmed net value and meeting the late delivery rate limit."
+      }
+    ],
+    "rationale": "Under the placement review guidelines requiring Cozy Cottage unboxing or gift-focused copy, Ad 50 is fully eligible and can be funded up to the $125 scope limit, generating confirmed net value with a late gift delivery rate of 5.77% (well below the 8% limit). Ad 51 focuses on the Country Home rather than the Cozy Cottage and does not meet the strict unboxing/gift copy requirement for this specific ad slot. Adding a delivery promise callout via a proposed A/B test would help late gift shoppers by clarifying shipping timelines during the holiday rush."
+  }
+}

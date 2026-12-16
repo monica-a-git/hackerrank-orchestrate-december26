@@ -1,0 +1,257 @@
+{
+  "case_id": "case_330",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-10",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "summary": "Cadbury · Secret Santa Postal Service"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_330",
+        "as_of": "2026-12-10"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_330",
+        "as_of": "2026-12-10",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_330",
+        "as_of": "2026-12-10"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_04",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_330",
+        "ad_id": "ad_20"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_330",
+        "ad_id": "ad_21"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_330",
+        "ad_id": "ad_23"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11404,
+      "cached_input_tokens": 0,
+      "output_tokens": 1262,
+      "thinking_tokens": 0,
+      "latency_ms": 2871.51,
+      "estimated_standard_cost_usd": 0.0016452,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_330",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_848"
+        },
+        "allocation_usd": 67
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_849"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 33,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_848"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 490
+        },
+        "spend_usd": 905.5,
+        "qualifying_outcomes": 140
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_848"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 760
+        },
+        "spend_usd": 905.5,
+        "qualifying_outcomes": 80
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_849"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 490
+        },
+        "spend_usd": 962.1,
+        "qualifying_outcomes": 50
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_330",
+        "detail": "Client request specifying total budget and constraints."
+      },
+      {
+        "source_id": "scope_848",
+        "detail": "Greater London scope configuration and max spend."
+      },
+      {
+        "source_id": "scope_849",
+        "detail": "West Midlands scope configuration and max spend."
+      },
+      {
+        "source_id": "delivery_1613",
+        "detail": "Performance delivery for ad_21 in Greater London confirming cost per outcome of $6.47."
+      },
+      {
+        "source_id": "delivery_1614",
+        "detail": "Performance delivery for ad_23 in Greater London."
+      },
+      {
+        "source_id": "delivery_1615",
+        "detail": "Performance delivery for ad_23 in West Midlands."
+      },
+      {
+        "source_id": "ad-limit_278",
+        "detail": "Placement approval limit for ad_21 in scope_848."
+      },
+      {
+        "source_id": "ad-limit_279",
+        "detail": "Placement approval limit for ad_23 in scope_848."
+      }
+    ],
+    "rationale": "We fund ad_21 in Greater London (scope_848) up to its $67 limit because it achieves the lowest cost per confirmed free-gift claim ($6.47) with a confirmed secondary rate well within the 8% limit. We also fund ad_23 in West Midlands (scope_849) up to its $35 limit since it is the sole eligible creative meeting guardrails for that region. This leaves $33 unallocated out of the $135 budget."
+  }
+}

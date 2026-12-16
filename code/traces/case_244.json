@@ -1,0 +1,247 @@
+{
+  "case_id": "case_244",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "summary": "Postman · Get more platform engineering guide downloads"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_244",
+        "as_of": "2026-02-21"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_244",
+        "as_of": "2026-02-21",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_244",
+        "as_of": "2026-02-21"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_05",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_244",
+        "ad_id": "ad_150"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_244",
+        "ad_id": "ad_24"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_244",
+        "ad_id": "ad_25"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8361,
+      "cached_input_tokens": 0,
+      "output_tokens": 1386,
+      "thinking_tokens": 0,
+      "latency_ms": 3467.25,
+      "estimated_standard_cost_usd": 0.0013905,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_244",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_150",
+        "scope": {
+          "scope_id": "scope_146"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_150",
+        "scope": {
+          "scope_id": "scope_146"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 585
+        },
+        "spend_usd": 484.32,
+        "qualifying_outcomes": 156
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_146"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 376
+        },
+        "spend_usd": 484.32,
+        "qualifying_outcomes": 72
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_150",
+        "element": "copy and CTA",
+        "proposed_change": "Retain the winning creative edit opening the caption with 'Find out who owns each API before your next platform review.' and using the 'Learn More' CTA instead of 'Download', as isolated in A/B test ab-test_244.",
+        "reference": "ad_150 ad_copy and cta",
+        "reason": "Outperforms control variant ad_24 by lowering cost per outcome from $6.73 to $3.10.",
+        "source_id": "ad_150"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_244",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening line to existing ad copy ('Find out who owns each API before your next platform review.') and changed CTA from 'Download' to 'Learn More'."
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend."
+        ],
+        "finding": "Arm B (ad_150) achieved 156 qualifying outcomes at a cost per outcome of $3.10 and a failed guide delivery rate of 6.84% (meeting the <=8% limit), compared to Arm A (ad_24) which achieved 72 outcomes at $6.73 with a 7.45% failed delivery rate. The test successfully isolates the creative copy and CTA edit.",
+        "decision_rule": "Select the variant with the lowest cost per outcome while maintaining failed guide delivery rate <= 8%.",
+        "estimated_cost_usd": 968.64,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_244",
+        "detail": "Client request and constraints for case_244."
+      },
+      {
+        "source_id": "campaign_05",
+        "detail": "Campaign 05 brief detailing success criteria and rules."
+      },
+      {
+        "source_id": "scope_146",
+        "detail": "Eligible US scope for platform engineering leads."
+      },
+      {
+        "source_id": "ab-test_244",
+        "detail": "A/B test comparing control ad_24 and treatment ad_150."
+      },
+      {
+        "source_id": "ad_150",
+        "detail": "Winning treatment ad variant details."
+      },
+      {
+        "source_id": "ad_24",
+        "detail": "Control ad variant details."
+      }
+    ],
+    "rationale": "The account team can claim that adding the hook line ('Find out who owns each API before your next platform review.') and changing the CTA from 'Download' to 'Learn More' successfully doubled unique intended guide downloads and improved cost per outcome from $6.73 to $3.10 while keeping the failed guide delivery rate within the 8% limit (confirmed at 6.84%). This winning creative edit (ad_150) can be repeated across equivalent professional engineering audience segments in the US. Per budget constraints, the full USD 140 allocation is assigned to winning ad_150 in scope_146."
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "case_id": "case_133",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "summary": "Ramp · Get finance teams to attend a Ramp AI-spend demo"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_133",
+        "as_of": "2026-01-17"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_133",
+        "as_of": "2026-01-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_133",
+        "as_of": "2026-01-17"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_12",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_133",
+        "ad_id": "ad_54"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_133",
+        "ad_id": "ad_55"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.8-flash",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8271,
+      "cached_input_tokens": 0,
+      "output_tokens": 956,
+      "thinking_tokens": 0,
+      "latency_ms": 45270.26,
+      "estimated_standard_cost_usd": 0.0048713,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_133",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 114
+        },
+        "spend_usd": 276.24,
+        "qualifying_outcomes": 60
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 15.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 102
+        },
+        "spend_usd": 276.24,
+        "qualifying_outcomes": 48
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_2031",
+        "detail": "Past delivery 2031 in scope 1129 only tracked partial landing page sessions without attended demo outcomes or secondary metrics."
+      },
+      {
+        "source_id": "delivery_2028",
+        "detail": "Delivery 2028 confirmed ad 54 in scope 1130 achieved 60 attended demos at $4.60 per outcome with an 18.42% no-show rate."
+      },
+      {
+        "source_id": "delivery_2029",
+        "detail": "Delivery 2029 confirmed ad 55 in scope 1130 achieved 48 attended demos at $5.75 per outcome with a 15.69% no-show rate."
+      },
+      {
+        "source_id": "scope_1130",
+        "detail": "Scope 1130 is the sole eligible scope, capped at $130.00 max spend."
+      }
+    ],
+    "rationale": "Delivery delivery_2031 does not provide a usable benchmark because it tracked incomplete upper-funnel landing sessions and lacks outcome reports for attended qualified Token Spend Management demos as well as secondary no-show metrics. Within eligible scope scope_1130, ad_54 outperforms ad_55 on cost per attended qualified demo ($4.60 vs $5.75) while satisfying the <=20% no-show rate guardrail (18.42%, 21/114). The entire $130 budget is allocated to ad_54 in scope_1130."
+  }
+}

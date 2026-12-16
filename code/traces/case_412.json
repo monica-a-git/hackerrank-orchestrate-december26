@@ -1,0 +1,328 @@
+{
+  "case_id": "case_412",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "summary": "Starbucks · From ad click to first app order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_412",
+        "as_of": "2026-06-05"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_412",
+        "as_of": "2026-06-05",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_412",
+        "as_of": "2026-06-05"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_03",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_412",
+        "ad_id": "ad_12"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_412",
+        "ad_id": "ad_13"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_412",
+        "ad_id": "ad_14"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_412",
+        "ad_id": "ad_146"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_412",
+        "ad_id": "ad_15"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_412",
+        "ad_id": "ad_16"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_412",
+        "ad_id": "ad_17"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_412",
+        "ad_id": "ad_192"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_412",
+        "ad_id": "ad_193"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 17477,
+      "cached_input_tokens": 0,
+      "output_tokens": 1531,
+      "thinking_tokens": 1388,
+      "latency_ms": 13241.55,
+      "estimated_standard_cost_usd": 0.0125406,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_412",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_135"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_135"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1008
+        },
+        "spend_usd": 880.16,
+        "qualifying_outcomes": 104
+      },
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_135"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 720
+        },
+        "spend_usd": 880.16,
+        "qualifying_outcomes": 192
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_412",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening caption sentence: arm_02 (ad_146) adds 'Choose a pickup time in the Starbucks app before you leave.' before the original first sentence."
+        ],
+        "held_fixed": [
+          "Offer and CTA, video media, original body copy, market (Seattle), channel, delivery dates, mutually exclusive assignment roster, and matched audit window."
+        ],
+        "finding": "Pooled across delivery_536 and delivery_537, arm_02 (ad_146) achieved $4.58 cost_per_outcome (192 qualifying outcomes on $880.16 spend) with 8.89% seven_day_uninstall_rate (64/720, <= 10% limit), outperforming arm_01 (ad_13, delivery_535) at $8.46 cost_per_outcome (104 outcomes on $880.16 spend) with 8.73% seven_day_uninstall_rate (88/1008, <= 10% limit). Independent post-flight roster reconciliation confirmed one eligible assignment per subject with disjoint subjects across both treatment batches and distinct eligible event keys, isolating the new opening sentence without confounding.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_412",
+        "detail": "Request for Seattle (scope_135) with $130 budget, cost_per_outcome objective, and <=10% seven_day_uninstall_rate guardrail."
+      },
+      {
+        "source_id": "scope_135",
+        "detail": "Eligible Seattle scope with $130.00 max_spend_usd."
+      },
+      {
+        "source_id": "ab-test_412",
+        "detail": "Analyzed A/B test comparing ad_13 (arm_01) vs. pooled ad_146 (arm_02) with mutually exclusive roster reconciliation."
+      },
+      {
+        "source_id": "ad_146",
+        "detail": "Treatment ad adding 'Choose a pickup time in the Starbucks app before you leave.' before the original opening."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Control ad retaining the original opening sentence."
+      },
+      {
+        "source_id": "delivery_536",
+        "detail": "First treatment delivery block for ad_146 ($528.08 spend, 48 outcomes)."
+      },
+      {
+        "source_id": "delivery_537",
+        "detail": "Second treatment delivery block for ad_146 ($352.08 spend, 144 outcomes)."
+      },
+      {
+        "source_id": "secondary-report_626",
+        "detail": "Confirmed 8.0% seven_day_uninstall_rate (32/400) for delivery_536."
+      },
+      {
+        "source_id": "secondary-report_627",
+        "detail": "Confirmed 10.0% seven_day_uninstall_rate (32/320) for delivery_537."
+      }
+    ],
+    "rationale": "We can credit the new opening sentence in ad_146 and promote it with the full $130 budget in Seattle (scope_135). In ab-test_412, independent post-flight roster reconciliation confirmed that both treatment delivery blocks (delivery_536 and delivery_537) used disjoint subjects on the same mutually exclusive roster with matched audit windows, cleanly isolating the caption change. Pooled ad_146 delivered $4.58 cost_per_outcome (192 qualifying outcomes) vs. $8.46 for ad_13 (104 outcomes), while meeting the <=10% seven_day_uninstall_rate guardrail at 8.89%."
+  }
+}

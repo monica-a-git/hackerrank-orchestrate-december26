@@ -1,0 +1,221 @@
+{
+  "case_id": "case_253",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "summary": "Red Bull · Get Red Bull into the festive shop"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_253",
+        "as_of": "2026-12-16"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_253",
+        "as_of": "2026-12-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_253",
+        "as_of": "2026-12-16"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_15",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_253",
+        "ad_id": "ad_67"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_253",
+        "ad_id": "ad_68"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7222,
+      "cached_input_tokens": 2020,
+      "output_tokens": 963,
+      "thinking_tokens": 0,
+      "latency_ms": 2456.0,
+      "estimated_standard_cost_usd": 0.0009559,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8302,
+      "cached_input_tokens": 0,
+      "output_tokens": 957,
+      "thinking_tokens": 0,
+      "latency_ms": 2258.17,
+      "estimated_standard_cost_usd": 0.001213,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_253",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 96
+        },
+        "spend_usd": 104.45,
+        "qualifying_outcomes": 22
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 74
+        },
+        "spend_usd": 104.45,
+        "qualifying_outcomes": 13
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_253",
+        "detail": "Client requested allocation of $145 today for fulfilled featured multipack orders before the deadline."
+      },
+      {
+        "source_id": "scope_453",
+        "detail": "Scope limits spend to a maximum of $145.00."
+      },
+      {
+        "source_id": "ad-limit_96",
+        "detail": "Ad ad_68 is constrained by an active ad limit of $72.00 max spend."
+      },
+      {
+        "source_id": "delivery_1003",
+        "detail": "Ad ad_67 achieved 22 confirmed qualifying outcomes at a cost per outcome of $4.75 and a passing cancellation rate of 6.25%."
+      },
+      {
+        "source_id": "delivery_1004",
+        "detail": "Ad ad_68 achieved 13 confirmed qualifying outcomes at a cost per outcome of $8.03 and a passing cancellation rate of 5.41%."
+      }
+    ],
+    "rationale": "Yes, we can fully commit the $145 budget today to ad ad_67 within scope_453, as it surpasses the requirement of at least 11 confirmed outcomes (delivering 22 confirmed outcomes with a superior cost per outcome of $4.75 and a passing stock-related cancellation rate of 6.25%). Ad ad_68 is restricted by a $72 spend cap (ad-limit_96) and a higher cost per outcome ($8.03). All $145 is allocated to ad_67 with zero unallocated budget."
+  }
+}

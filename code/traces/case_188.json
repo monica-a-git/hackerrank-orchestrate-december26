@@ -1,0 +1,272 @@
+{
+  "case_id": "case_188",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "summary": "DailyObjects · Sell the Stack Leatherette case"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_188",
+        "as_of": "2026-05-15"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_188",
+        "as_of": "2026-05-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_188",
+        "as_of": "2026-05-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_07",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_188",
+        "ad_id": "ad_153"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_188",
+        "ad_id": "ad_32"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_188",
+        "ad_id": "ad_33"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_188",
+        "ad_id": "ad_34"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_188",
+        "ad_id": "ad_35"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_188",
+        "ad_id": "ad_36"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 14647,
+      "cached_input_tokens": 0,
+      "output_tokens": 1183,
+      "thinking_tokens": 0,
+      "latency_ms": 2911.96,
+      "estimated_standard_cost_usd": 0.0019379,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_188",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "allocation_usd": 118.0
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "allocation_usd": 32.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        },
+        "spend_usd": 539.52,
+        "qualifying_outcomes": 128
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 424
+        },
+        "spend_usd": 539.52,
+        "qualifying_outcomes": 128
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_34",
+        "element": "image",
+        "proposed_change": "Update the still image to show a real hand holding the dark-red case while keeping the visible camera cutout and ensuring only a single image/render is shown without multiple colorway covers.",
+        "reference": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "reason": "Comply with placement sign-off limits requiring a single image showing a real hand holding the dark-red case with the visible camera cutout.",
+        "source_id": "ad_34"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_188",
+        "detail": "Client request and parameters for Mumbai mobile placement."
+      },
+      {
+        "source_id": "scope_1156",
+        "detail": "Eligible Mumbai scope for Instagram feed mobile."
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Ad variant 34 still image asset inspected."
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Ad variant 33 carousel asset inspected."
+      },
+      {
+        "source_id": "ad-limit_662",
+        "detail": "Active spending cap and creative sign-off rule restricting ad_34 to USD 118.0 and requiring a single image of a real hand holding the dark-red case with visible camera cutout."
+      },
+      {
+        "source_id": "ad-limit_665",
+        "detail": "Active spending cap of USD 150.0 for ad_33."
+      }
+    ],
+    "rationale": "To respect the active ad limit cap (ad-limit_662) restricting ad_34 to USD 118.0, allocation for ad_34 is capped at USD 118.0, with the remaining USD 32.0 of the USD 150 budget allocated to ad_33 to fully utilize the total budget. If design creates a new still for ad_34, it must adhere to the placement sign-off requirements: showing a real hand holding the dark-red case with a visible camera cutout in a single image without multiple colorway covers."
+  }
+}

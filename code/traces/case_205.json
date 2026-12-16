@@ -1,0 +1,290 @@
+{
+  "case_id": "case_205",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "summary": "DraftKings · Get football fans through their first app session"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_205",
+        "as_of": "2026-09-15"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_205",
+        "as_of": "2026-09-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_205",
+        "as_of": "2026-09-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_14",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_205",
+        "ad_id": "ad_164"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_205",
+        "ad_id": "ad_63"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_205",
+        "ad_id": "ad_64"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9298,
+      "cached_input_tokens": 2026,
+      "output_tokens": 1693,
+      "thinking_tokens": 0,
+      "latency_ms": 3759.15,
+      "estimated_standard_cost_usd": 0.00145505,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_205",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1392"
+        },
+        "allocation_usd": 85.0
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1393"
+        },
+        "allocation_usd": 55.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_1392"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 9.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": false,
+          "numerator": 45,
+          "denominator": 470
+        },
+        "spend_usd": 860.97,
+        "qualifying_outcomes": 363
+      },
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1392"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 642
+        },
+        "spend_usd": 860.97,
+        "qualifying_outcomes": 275
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1393"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 565
+        },
+        "spend_usd": 860.97,
+        "qualifying_outcomes": 198
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_63",
+        "element": "ad_copy",
+        "proposed_change": "Explain the first session more plainly to test if it improves verified opens while keeping install eligibility rejection rates within limits.",
+        "reference": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "reason": "Draft creative question asks whether explaining the first session more plainly improves verified opens.",
+        "source_id": "ad_63"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (ad_63 copy)",
+          "Plain-language explanation copy"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "spend"
+        ],
+        "finding": "Pending test approval; awaiting empirical results.",
+        "decision_rule": "Switch to plain-language copy if primary cost per eligible first app open decreases and secondary install_eligibility_rejection_rate remains <= 5.0%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_205",
+        "detail": "Client question and budget constraints for $140 split across designated areas."
+      },
+      {
+        "source_id": "scope_1392",
+        "detail": "Scope 1392 approved market A with ad ad_63 and ad_164."
+      },
+      {
+        "source_id": "scope_1393",
+        "detail": "Scope 1393 approved market B with ad ad_64."
+      },
+      {
+        "source_id": "ad-limit_510",
+        "detail": "Current signed spend clearance of $85.0 for ad_63 in scope_1392."
+      },
+      {
+        "source_id": "ad-limit_511",
+        "detail": "Current signed spend clearance of $80.0 for ad_64 in scope_1393."
+      },
+      {
+        "source_id": "delivery_2390",
+        "detail": "Performance and confirmed secondary metric (2.8% rejection rate) for ad_63."
+      },
+      {
+        "source_id": "delivery_2391",
+        "detail": "Performance and confirmed secondary metric (2.65% rejection rate) for ad_64."
+      },
+      {
+        "source_id": "delivery_2392",
+        "detail": "Ad ad_164 fails secondary limit with 9.57% rejection rate, making it ineligible for funding."
+      }
+    ],
+    "rationale": "To split the $140 budget across the two approved markets, we allocate $85.0 to ad_63 in scope_1392 (hitting its current signed ad limit cap) and the remaining $55.0 to ad_64 in scope_1393. Ad ad_164 is excluded from funding because its install eligibility rejection rate of 9.57% violates the secondary limit of <= 5%. The proposed creative comparison testing whether explaining the first session more plainly improves verified opens is currently awaiting approval, so it should not affect today's spend clearance."
+  }
+}

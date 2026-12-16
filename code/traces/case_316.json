@@ -1,0 +1,271 @@
+{
+  "case_id": "case_316",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "summary": "Postman · Get more platform engineering guide downloads"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_316",
+        "as_of": "2026-02-21"
+      },
+      "summary": {
+        "scopes": 4,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_316",
+        "as_of": "2026-02-21",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_316",
+        "as_of": "2026-02-21"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_05",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_316",
+        "ad_id": "ad_24"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_316",
+        "ad_id": "ad_25"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8339,
+      "cached_input_tokens": 0,
+      "output_tokens": 1072,
+      "thinking_tokens": 0,
+      "latency_ms": 4172.22,
+      "estimated_standard_cost_usd": 0.0012627,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9469,
+      "cached_input_tokens": 0,
+      "output_tokens": 1351,
+      "thinking_tokens": 0,
+      "latency_ms": 3262.37,
+      "estimated_standard_cost_usd": 0.0014873,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Proposed comparison fits_budget (False) inconsistent with available (0) vs cost (0)"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_316",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_843"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_840"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 315
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 115
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_841"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 450
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 75
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_843"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 500
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 105
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_24",
+        "element": "CTA button",
+        "proposed_change": "Align on-screen button text with ad copy CTA 'Download' to reduce friction.",
+        "reference": "On-screen image text says 'Read the guide' in an orange rectangle, while the accompanying ad copy specifies CTA button 'Download'.",
+        "reason": "Consistency between visual and copy CTAs improves conversion clarity.",
+        "source_id": "ad_24"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_24_original_cta",
+          "ad_24_updated_cta"
+        ],
+        "varied": [
+          "CTA button text"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to updated CTA if cost_per_outcome decreases and failed_guide_delivery_rate remains <= 8%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_1607",
+        "detail": "ad_25 in scope_843 shows the most efficient cost_per_outcome at 2.57 USD among eligible open scopes."
+      },
+      {
+        "source_id": "delivery_1605",
+        "detail": "ad_24 in scope_841 shows a higher cost_per_outcome at 3.59 USD."
+      },
+      {
+        "source_id": "scope_840",
+        "detail": "scope_840 has a max spend limit of 0.0 USD, making it ineligible for further allocation."
+      }
+    ],
+    "rationale": "The next spend is allocated entirely to ad_25 in scope_843 because it delivers the most efficient confirmed cost per unique guide download (2.57 USD) among eligible and compliant scopes. Scope_840 is excluded due to a max spend limit of 0 USD, and scope_841 is less efficient at 3.59 USD per outcome. The geographic and device breakdown matters because performance and delivery rates vary significantly across different regional cohorts. Since zero unallocated budget remains for testing, the proposed CTA comparison fits within its zero-cost requirement."
+  }
+}

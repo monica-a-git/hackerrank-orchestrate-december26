@@ -1,0 +1,357 @@
+{
+  "case_id": "case_249",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "summary": "Starbucks · From ad click to first app order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_249",
+        "as_of": "2026-06-05"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_249",
+        "as_of": "2026-06-05",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 6,
+        "scope_ad_pairs": 6,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_249",
+        "as_of": "2026-06-05"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_03",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_249",
+        "ad_id": "ad_12"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_249",
+        "ad_id": "ad_13"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_249",
+        "ad_id": "ad_14"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_249",
+        "ad_id": "ad_146"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_249",
+        "ad_id": "ad_15"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_249",
+        "ad_id": "ad_16"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_249",
+        "ad_id": "ad_17"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_249",
+        "ad_id": "ad_192"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_249",
+        "ad_id": "ad_193"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 23009,
+      "cached_input_tokens": 0,
+      "output_tokens": 1586,
+      "thinking_tokens": 0,
+      "latency_ms": 4293.41,
+      "estimated_standard_cost_usd": 0.0029353,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_249",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_192",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 21.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 312
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 28
+      },
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 535
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 38
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_193",
+        "element": "video duration and playback segment",
+        "proposed_change": "Trim or optimize the initial framing to match the sold 4-second video slot constraints while preserving the order-ahead message.",
+        "reference": "00:00-00:03.2",
+        "reason": "Publisher clearance restricts the placement to a maximum 4-second video slot.",
+        "source_id": "video-segment_510"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_249",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm 02 (ad_193) achieved a lower cost per outcome ($15.62 vs $21.19) while keeping the seven-day uninstall rate well below the 10% limit (6.54% vs 5.13%). Isolation note: presentation and CTA varied between arms.",
+        "decision_rule": "",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Refine intro hook timing within the 4-second slot"
+        ],
+        "held_fixed": [
+          "Currently approved cue, audience, placement, offer, destination, and CTA"
+        ],
+        "finding": "",
+        "decision_rule": "Switch if primary cost_per_outcome improves and seven_day_uninstall_rate remains <= 10.0%",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_249",
+        "detail": "Client request details for Seattle pickup placement reopening and budget allocation."
+      },
+      {
+        "source_id": "ab-test_249",
+        "detail": "Completed A/B test comparing ad_192 (arm_01) and ad_193 (arm_02)."
+      },
+      {
+        "source_id": "ad-limit_771",
+        "detail": "Governing ad limit for ad_192 noting publisher 4-second video slot restriction."
+      },
+      {
+        "source_id": "ad-limit_772",
+        "detail": "Governing ad limit for ad_193 noting publisher 4-second video slot restriction."
+      },
+      {
+        "source_id": "delivery_1531",
+        "detail": "Delivery metrics for ad_192 in scope_792."
+      },
+      {
+        "source_id": "delivery_1532",
+        "detail": "Delivery metrics for ad_193 in scope_792."
+      },
+      {
+        "source_id": "video-segment_510",
+        "detail": "Playback segment metrics for ad_193 showing initial timestamp range."
+      }
+    ],
+    "rationale": "In the reopened Seattle pickup placement (scope_792), ad_193 outperforms ad_192 with a lower cost per outcome ($15.62 vs $21.19) while meeting the secondary 7-day uninstall rate limit (<10%). The completed comparison established that ad_193's presentation yielded better primary performance despite minor CTA and presentation differences under the publisher's 4-second slot constraint. Therefore, the full $130 budget is allocated to ad_193. A follow-up A/B test is proposed on the rollout-ready creative keeping the core elements fixed, though currently deferred due to zero unallocated budget."
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "case_id": "case_91",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "summary": "Fanout · Publish the first cross-post"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_91",
+        "as_of": "2026-04-07"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_91",
+        "as_of": "2026-04-07",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_91",
+        "as_of": "2026-04-07"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_13",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_91",
+        "ad_id": "ad_58"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_91",
+        "ad_id": "ad_61"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7356,
+      "cached_input_tokens": 0,
+      "output_tokens": 1578,
+      "thinking_tokens": 0,
+      "latency_ms": 3445.32,
+      "estimated_standard_cost_usd": 0.0013668,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_91",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "allocation_usd": 83
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "allocation_usd": 64
+      }
+    ],
+    "unallocated_budget_usd": 27,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 53
+        },
+        "spend_usd": 109,
+        "qualifying_outcomes": 26
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 14.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false,
+          "numerator": 9,
+          "denominator": 61
+        },
+        "spend_usd": 109,
+        "qualifying_outcomes": 33
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 50
+        },
+        "spend_usd": 109,
+        "qualifying_outcomes": 20
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_58",
+        "element": "copy",
+        "proposed_change": "Test adding a scheduling checklist line to the workspace prompt copy to evaluate if it improves conversion without exceeding the 12% failure rate limit.",
+        "reference": "Schedule a test post\nOpen on the calendar",
+        "reason": "Ad 61 features a scheduling checklist which yielded higher volume, though it currently exceeds secondary failure rate limits in scope_313.",
+        "source_id": "ad_58"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm 1: Ad 58 baseline copy",
+          "Arm 2: Ad 58 with scheduling checklist copy"
+        ],
+        "varied": [
+          "Workspace prompt copy elements"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Channel",
+          "Spend allocation"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the winning variant if primary cost_per_outcome improves while maintaining two_channel_publication_failure_rate <= 12.0%.",
+        "estimated_cost_usd": 27,
+        "available_for_test_usd": 27,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_91",
+        "detail": "Client request specifies budget, target regions, and testing requirements."
+      },
+      {
+        "source_id": "campaign_13",
+        "detail": "Campaign brief outlines success criteria and success event."
+      },
+      {
+        "source_id": "scope_313",
+        "detail": "US Eastern scope configuration and spend caps."
+      },
+      {
+        "source_id": "scope_314",
+        "detail": "US Pacific scope configuration and spend caps."
+      },
+      {
+        "source_id": "ad-limit_49",
+        "detail": "Signed placement clearance capping ad_58 at $83 in scope_313."
+      },
+      {
+        "source_id": "delivery_789",
+        "detail": "Confirmed metrics for ad_58 in scope_313 passing secondary guardrails."
+      },
+      {
+        "source_id": "delivery_790",
+        "detail": "Confirmed metrics for ad_61 in scope_314 passing secondary guardrails."
+      },
+      {
+        "source_id": "delivery_791",
+        "detail": "ad_61 in scope_313 fails the secondary failure rate limit of 12%."
+      }
+    ],
+    "rationale": "Rollout allocations fund ad_58 up to its signed cap of $83 in US Eastern (scope_313) and ad_61 up to its scope cap of $64 in US Pacific (scope_314), as ad_61 violates the secondary publication failure rate limit in US Eastern. The remaining $27 unallocated budget fully supports the required $27 text-only A/B test slot in US Eastern, fitting both the budget and the decision deadline."
+  }
+}

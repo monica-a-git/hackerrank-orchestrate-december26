@@ -1,0 +1,290 @@
+{
+  "case_id": "case_402",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "summary": "Red Bull · Get Red Bull into the festive shop"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_402",
+        "as_of": "2026-12-16"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_402",
+        "as_of": "2026-12-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_402",
+        "as_of": "2026-12-16"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_15",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_402",
+        "ad_id": "ad_67"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_402",
+        "ad_id": "ad_68"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_402",
+        "ad_id": "ad_70"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9796,
+      "cached_input_tokens": 2027,
+      "output_tokens": 1646,
+      "thinking_tokens": 0,
+      "latency_ms": 3829.2,
+      "estimated_standard_cost_usd": 0.00148598,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_402",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1425"
+        },
+        "allocation_usd": 52.0
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1426"
+        },
+        "allocation_usd": 83.0
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1425"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 825
+        },
+        "spend_usd": 1622.61,
+        "qualifying_outcomes": 231
+      },
+      {
+        "ad_variant_id": "ad_70",
+        "scope": {
+          "scope_id": "scope_1425"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 13.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 165,
+          "denominator": 1265
+        },
+        "spend_usd": 1622.61,
+        "qualifying_outcomes": 319
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1426"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 902
+        },
+        "spend_usd": 1622.61,
+        "qualifying_outcomes": 154
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_67",
+        "element": "copy and visual order",
+        "proposed_change": "Test placing retailer availability information before the festive montage in the video timeline.",
+        "reference": "00:00-00:05",
+        "reason": "Address whether moving retailer availability forward improves conversion efficiency before committing additional funds.",
+        "source_id": "ad_67"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Standard Festive Montage)",
+          "Variant (Retailer Availability First)"
+        ],
+        "varied": [
+          "Sequence of retailer availability message relative to festive animation"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Platform",
+          "Offer",
+          "Total Spend"
+        ],
+        "finding": null,
+        "decision_rule": "Adopt variant if cost_per_outcome decreases while stock_related_cancellation_rate remains <= 8.0%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 10.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_402",
+        "detail": "Client question and budget constraints for case_402."
+      },
+      {
+        "source_id": "scope_1425",
+        "detail": "Greater London scope details and max spend."
+      },
+      {
+        "source_id": "scope_1426",
+        "detail": "West Midlands scope details and max spend."
+      },
+      {
+        "source_id": "ad-limit_574",
+        "detail": "Current spend clearance of $52 for ad_67 in scope_1425."
+      },
+      {
+        "source_id": "ad-limit_575",
+        "detail": "Current spend clearance of $83 for ad_68 in scope_1426."
+      },
+      {
+        "source_id": "delivery_2430",
+        "detail": "Historical delivery metrics for ad_67 showing confirmed primary and secondary metrics meeting limits."
+      },
+      {
+        "source_id": "delivery_2431",
+        "detail": "Historical delivery metrics for ad_68 showing confirmed primary and secondary metrics meeting limits."
+      },
+      {
+        "source_id": "delivery_2432",
+        "detail": "Historical delivery metrics for ad_70 showing secondary stock-related cancellation rate failing the 8.0% limit."
+      }
+    ],
+    "rationale": "To split the $145 budget across the two approved markets (Greater London and West Midlands), we allocate $52 to ad_67 in scope_1425 and $83 to ad_68 in scope_1426 based on their current active ad spend clearances, leaving $10 unallocated. Ad_70 is excluded because its stock-related cancellation rate of 13.04% violates the 8.0% limit. The proposed creative comparison testing whether retailer availability should appear before the festive montage is awaiting approval and should not affect today's spend, as current delivery allocations are strictly bound by signed clearance limits rather than unverified draft concepts."
+  }
+}

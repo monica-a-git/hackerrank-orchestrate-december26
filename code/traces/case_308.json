@@ -1,0 +1,229 @@
+{
+  "case_id": "case_308",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "summary": "LinkedIn · Get B2B marketers to launch their first LinkedIn ad"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_308",
+        "as_of": "2026-08-27"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_308",
+        "as_of": "2026-08-27",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_308",
+        "as_of": "2026-08-27"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_28",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_308",
+        "ad_id": "ad_131"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_308",
+        "ad_id": "ad_132"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8851,
+      "cached_input_tokens": 0,
+      "output_tokens": 1111,
+      "thinking_tokens": 0,
+      "latency_ms": 2914.56,
+      "estimated_standard_cost_usd": 0.0013295,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10040,
+      "cached_input_tokens": 0,
+      "output_tokens": 1117,
+      "thinking_tokens": 0,
+      "latency_ms": 2966.83,
+      "estimated_standard_cost_usd": 0.0014508,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "decision_metrics (ad_132, scope_482) secondary.name='secondary-report' != secondary_metric 'first_sandbox_publish_failure_rate'"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_308",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "allocation_usd": 112.0
+      }
+    ],
+    "unallocated_budget_usd": 8.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 70,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 202
+        },
+        "spend_usd": 617.33,
+        "qualifying_outcomes": 70
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 98,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 426
+        },
+        "spend_usd": 617.33,
+        "qualifying_outcomes": 98
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_308",
+        "detail": "Client request for Texas sandbox enrollment targeting highest total verified first publications from offered LinkedIn blocks."
+      },
+      {
+        "source_id": "campaign_28",
+        "detail": "Campaign brief for LinkedIn B2B marketer campaign."
+      },
+      {
+        "source_id": "scope_482",
+        "detail": "Eligible scope for Texas, US with max spend USD 120.0."
+      },
+      {
+        "source_id": "ad-limit_734",
+        "detail": "Signed indivisible booking for ad_131 at $112 total."
+      },
+      {
+        "source_id": "ad-limit_736",
+        "detail": "Signed indivisible booking for ad_132 at $55 total."
+      },
+      {
+        "source_id": "delivery_1048",
+        "detail": "Historical delivery for ad_131 showing 70 outcomes and 7.92% failure rate."
+      },
+      {
+        "source_id": "delivery_1049",
+        "detail": "Historical delivery for ad_132 showing 98 outcomes and 7.04% failure rate."
+      }
+    ],
+    "rationale": "To achieve the highest total verified first publications for the Texas sandbox enrollment under the $120 budget constraint, we evaluate the two offered LinkedIn blocks. Ad block ad_131 has a signed indivisible quote of $112.00 (projecting floor(112 / 617.33 * 70) = 12 outcomes) with a confirmed secondary failure rate of 7.92%, meeting the <=10% limit. Ad block ad_132 has a signed quote of $55.00 (projecting floor(55 / 617.33 * 98) = 8 outcomes) with a 7.04% failure rate. Maximizing total verified first publications from one of the offered blocks leads us to select ad_131 at its full signed amount of $112.00, yielding 12 projected outcomes compared to 8 for ad_132. The remaining $8.00 of the $120.00 budget is left unallocated."
+  }
+}

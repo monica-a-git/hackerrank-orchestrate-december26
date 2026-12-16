@@ -1,0 +1,204 @@
+{
+  "case_id": "case_573",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-08",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "summary": "Lovable · Get first-time builders to publish a working project"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_573",
+        "as_of": "2026-02-08"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_573",
+        "as_of": "2026-02-08",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_573",
+        "as_of": "2026-02-08"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_24",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_573",
+        "ad_id": "ad_113"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_573",
+        "ad_id": "ad_114"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8884,
+      "cached_input_tokens": 2025,
+      "output_tokens": 951,
+      "thinking_tokens": 0,
+      "latency_ms": 2642.33,
+      "estimated_standard_cost_usd": 0.00111692,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_573",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1340"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1340"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 492
+        },
+        "spend_usd": 869.64,
+        "qualifying_outcomes": 204
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1340"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 564
+        },
+        "spend_usd": 869.64,
+        "qualifying_outcomes": 156
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_573",
+        "detail": "Client request and parameters for case_573."
+      },
+      {
+        "source_id": "campaign_24",
+        "detail": "Campaign brief defining the objective and success criteria for first published working projects."
+      },
+      {
+        "source_id": "delivery_2320",
+        "detail": "Past campaign report reference delivery showing strong confirmed performance metrics."
+      },
+      {
+        "source_id": "delivery_2318",
+        "detail": "Eligible scope delivery for ad_113 in scope_1340 meeting cost per outcome and verification failure limits."
+      },
+      {
+        "source_id": "delivery_2319",
+        "detail": "Eligible scope delivery for ad_114 in scope_1340."
+      },
+      {
+        "source_id": "scope_1340",
+        "detail": "The only eligible active scope for deployment."
+      }
+    ],
+    "rationale": "The past campaign report (delivery_2320) demonstrates strong, confirmed performance (cost per outcome of $3.16 and a verification failure rate of 7.83%), serving as a usable benchmark for this client. For verified first published working projects today, spend should be allocated entirely to ad_113 within eligible scope_1340, which achieves a superior confirmed cost per outcome of $4.26 compared to ad_114 ($5.57) while staying well within the secondary failure rate limit of 10%."
+  }
+}

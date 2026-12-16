@@ -1,0 +1,293 @@
+{
+  "case_id": "case_153",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "summary": "Ramp · Get finance teams to attend a Ramp AI-spend demo"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_153",
+        "as_of": "2026-01-13"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_153",
+        "as_of": "2026-01-13",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_153",
+        "as_of": "2026-01-13"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_12",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_153",
+        "ad_id": "ad_54"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_153",
+        "ad_id": "ad_55"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.6-flash",
+          "api_key_index": 2,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        }
+      ],
+      "input_tokens": 7858,
+      "cached_input_tokens": 2022,
+      "output_tokens": 1670,
+      "thinking_tokens": 0,
+      "latency_ms": 3990.53,
+      "estimated_standard_cost_usd": 0.00130215,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_153",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "allocation_usd": 73
+      }
+    ],
+    "unallocated_budget_usd": 43,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 52
+        },
+        "spend_usd": 102,
+        "qualifying_outcomes": 25
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 23.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": false,
+          "numerator": 14,
+          "denominator": 60
+        },
+        "spend_usd": 102,
+        "qualifying_outcomes": 32
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 50
+        },
+        "spend_usd": 102,
+        "qualifying_outcomes": 20
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate a concrete cost-ownership example (e.g., tracing Claude Opus or specific team AI spend allocations) to test whether clarity improves demo attendance and reduces no-show rates.",
+        "reference": "Need to know which teams own your AI spend?",
+        "reason": "Test if explicit cost-ownership framing improves clarity for finance teams.",
+        "source_id": "ad_54"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (ad_54 standard copy)",
+          "Variant (ad_54 with concrete cost-ownership example)"
+        ],
+        "varied": [
+          "cost-ownership example in ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "visual branding",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the variant if cost per attended qualified demo decreases and qualified_demo_no_show_rate remains <= 20%.",
+        "estimated_cost_usd": 60,
+        "available_for_test_usd": 43,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_153",
+        "detail": "Client request and parameters for budget allocation and experiment design."
+      },
+      {
+        "source_id": "campaign_12",
+        "detail": "Campaign brief outlining objectives, success criteria, and testing allowance."
+      },
+      {
+        "source_id": "scope_309",
+        "detail": "Northeast scope details and max spend limit."
+      },
+      {
+        "source_id": "scope_310",
+        "detail": "West Coast scope details and max spend limit."
+      },
+      {
+        "source_id": "ad-limit_43",
+        "detail": "Signed placement clearance limiting ad_54 in scope_309 to $80."
+      },
+      {
+        "source_id": "delivery_783",
+        "detail": "Confirmed historical performance for ad_54 in Northeast."
+      },
+      {
+        "source_id": "delivery_784",
+        "detail": "Confirmed historical performance for ad_55 in West Coast."
+      },
+      {
+        "source_id": "delivery_785",
+        "detail": "Historical performance for ad_55 in Northeast failing the secondary no-show limit."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Creative inspection for ad_54."
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Creative inspection for ad_55."
+      }
+    ],
+    "rationale": "Allocations fund approved rollout placements up to their governing caps ($80 for ad_54 in Northeast under ad-limit_43, and $73 for ad_55 in West Coast under scope_310). Ad_55 in Northeast is excluded due to failing the secondary no-show rate limit of 20% (actual 23.33%). The remaining $43 is left unallocated as the balance; a proposed A/B test comparing a concrete cost-ownership example requires $60 ($24 per arm plus a $12 setup fee), which exceeds the available unallocated budget balance ($43 < $60), so `fits_budget` is false."
+  }
+}

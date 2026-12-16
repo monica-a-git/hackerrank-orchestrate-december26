@@ -1,0 +1,270 @@
+{
+  "case_id": "case_523",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "summary": "Flipkart · Turn a Flipkart app visit into a first order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_523",
+        "as_of": "2026-11-17"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_523",
+        "as_of": "2026-11-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_523",
+        "as_of": "2026-11-17"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_19",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 13
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_523",
+        "ad_id": "ad_85"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_523",
+        "ad_id": "ad_86"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_523",
+        "ad_id": "ad_88"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_523",
+        "ad_id": "ad_91"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11293,
+      "cached_input_tokens": 2030,
+      "output_tokens": 1362,
+      "thinking_tokens": 0,
+      "latency_ms": 3740.31,
+      "estimated_standard_cost_usd": 0.00152185,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_523",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1439"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1440"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1439"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 140,
+          "denominator": 1757
+        },
+        "spend_usd": 591.4,
+        "qualifying_outcomes": 270
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1440"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 770
+        },
+        "spend_usd": 591.4,
+        "qualifying_outcomes": 210
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_86",
+        "element": "ad_copy",
+        "proposed_change": "Update ad copy to explicitly state PIN-code eligibility requirements before checkout to reduce mismatched clicks.",
+        "reference": "Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.",
+        "reason": "Address the draft creative question to test whether highlighting PIN-code eligibility reduces mismatched clicks for ad_86.",
+        "source_id": "ad_86"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control: standard copy",
+          "Variant: explicit PIN-code eligibility framing"
+        ],
+        "varied": [
+          "ad_copy framing regarding PIN-code eligibility"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "spend"
+        ],
+        "finding": "Test is awaiting approval to answer whether stating PIN-code eligibility reduces mismatched clicks.",
+        "decision_rule": "Switch to variant if qualifying outcome cost improves and first_order_delivery_failure_rate remains <= 10.0%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_523",
+        "detail": "Client request and budget constraints for supporting first paid delivered eligible app orders."
+      },
+      {
+        "source_id": "ad-limit_602",
+        "detail": "Current signed spend clearance of $70 for ad_85 in scope_1439."
+      },
+      {
+        "source_id": "ad-limit_603",
+        "detail": "Current signed spend clearance of $50 for ad_86 in scope_1440."
+      },
+      {
+        "source_id": "delivery_2447",
+        "detail": "Performance delivery metrics for ad_85 showing confirmed primary and secondary status."
+      },
+      {
+        "source_id": "delivery_2448",
+        "detail": "Performance delivery metrics for ad_86 showing confirmed primary and secondary status."
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Creative details for ad_86 targeted by the proposed PIN-code eligibility test."
+      }
+    ],
+    "rationale": "With $120 total budget available, we allocate $70 to ad_85 (scope_1439) and $50 to ad_86 (scope_1440) based on current signed spend clearance limits (ad-limit_602 and ad-limit_603). Both ads meet performance and guardrail criteria with confirmed delivery failure rates below the 10% limit. To address the draft creative question regarding whether stating PIN-code eligibility reduces mismatched clicks, we propose a controlled copy test for ad_86 while maintaining zero unallocated budget from the primary rollout."
+  }
+}

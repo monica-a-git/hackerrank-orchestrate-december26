@@ -1,0 +1,266 @@
+{
+  "case_id": "case_471",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "summary": "DailyObjects · Sell the Stack Leatherette case"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_471",
+        "as_of": "2026-05-16"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_471",
+        "as_of": "2026-05-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_471",
+        "as_of": "2026-05-16"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_07",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_471",
+        "ad_id": "ad_153"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_471",
+        "ad_id": "ad_33"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_471",
+        "ad_id": "ad_34"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10343,
+      "cached_input_tokens": 0,
+      "output_tokens": 1603,
+      "thinking_tokens": 0,
+      "latency_ms": 4239.81,
+      "estimated_standard_cost_usd": 0.0016755,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_471",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 9.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 696
+        },
+        "spend_usd": 981.6,
+        "qualifying_outcomes": 184
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 824
+        },
+        "spend_usd": 981.6,
+        "qualifying_outcomes": 112
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_153",
+        "element": "Opening ad copy line",
+        "proposed_change": "Apply the successful creative edit opening with 'Check your iPhone model before choosing a Stack Leatherette color.' in Mumbai before the next flight.",
+        "reference": "Check your iPhone model before choosing a Stack Leatherette color.\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "reason": "The A/B test confirms that the treatment ad (ad_153) successfully outperformed the control (ad_33) with a lower cost per outcome ($5.33 vs $8.76) while keeping the return rate well within the 10% limit at 9.2%.",
+        "source_id": "ad_153"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_471",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy ('Check your iPhone model before choosing a Stack Leatherette color.')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_153) achieved 184 qualifying outcomes at $5.33 per outcome with a 9.2% return rate, outperforming Arm A (ad_33, ad_3, which achieved 112 outcomes at $8.76 per outcome with an 8.74% return rate). Both met the secondary limit of <=10%. The test successfully isolated the copy edit.",
+        "decision_rule": "Select ad_153 over ad_33 since it achieved a lower cost per outcome while meeting the secondary return rate limit.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_471",
+        "detail": "Client request and parameters for reviewing the A/B report for retained eligible stack case orders in Mumbai."
+      },
+      {
+        "source_id": "campaign_07",
+        "detail": "Campaign brief for DailyObjects Stack Leatherette case defining primary and secondary success criteria."
+      },
+      {
+        "source_id": "scope_152",
+        "detail": "Eligible Mumbai scope for Instagram feed targeting iPhone owners."
+      },
+      {
+        "source_id": "ab-test_471",
+        "detail": "Completed A/B test report comparing control ad_33 and treatment ad_153 in Mumbai."
+      },
+      {
+        "source_id": "delivery_561",
+        "detail": "Delivery and performance metrics for control ad_33."
+      },
+      {
+        "source_id": "delivery_562",
+        "detail": "Delivery and performance metrics for treatment ad_153."
+      },
+      {
+        "source_id": "secondary-report_651",
+        "detail": "Confirmed secondary return rate report for ad_33."
+      },
+      {
+        "source_id": "secondary-report_652",
+        "detail": "Confirmed secondary return rate report for ad_153."
+      },
+      {
+        "source_id": "ad_153",
+        "detail": "Winning creative inspection details featuring the verified headline copy."
+      }
+    ],
+    "rationale": "Reviewing the A/B test report for retained eligible Stack Leatherette case orders in Mumbai confirms that the team can and should apply the proposed creative edit (ad_153) before the next flight. Treatment ad_153 achieved a superior cost per outcome ($5.33 vs $8.76 for control ad_33) while maintaining a secondary return rate of 9.2%, which successfully meets the <=10% limit. Counting the historical paid, fulfilled, and kept orders meeting these criteria yields 184 qualifying outcomes. The full budget of USD 150 is allocated entirely to winning ad variant ad_153 in scope_152."
+  }
+}

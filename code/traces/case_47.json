@@ -1,0 +1,258 @@
+{
+  "case_id": "case_47",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "summary": "Fanout · Publish the first cross-post"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_47",
+        "as_of": "2026-04-10"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_47",
+        "as_of": "2026-04-10",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_47",
+        "as_of": "2026-04-10"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_13",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_47",
+        "ad_id": "ad_162"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_47",
+        "ad_id": "ad_58"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_47",
+        "ad_id": "ad_61"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7562,
+      "cached_input_tokens": 0,
+      "output_tokens": 1604,
+      "thinking_tokens": 1178,
+      "latency_ms": 11120.6,
+      "estimated_standard_cost_usd": 0.0092236,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_47",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_162",
+        "scope": {
+          "scope_id": "scope_177"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_162",
+        "scope": {
+          "scope_id": "scope_177"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 372
+        },
+        "spend_usd": 453.12,
+        "qualifying_outcomes": 104
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_177"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 11.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 356
+        },
+        "spend_usd": 453.12,
+        "qualifying_outcomes": 48
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_47",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening line 'Open the preview and check both publishing destinations.' in arm_02 (ad_162) vs control arm_01 (ad_58)"
+        ],
+        "held_fixed": [
+          "Audience eligibility (Small marketing teams writing their first cross-post)",
+          "Platform and placement (Fanout workspace_home_prompt in US Eastern, scope_177)",
+          "Delivery date (2025-10-11)",
+          "Media asset (text_only)",
+          "Original body copy, CTA ('Schedule a test post'), and total arm spend ($453.12)"
+        ],
+        "finding": "Isolated single-variable test: arm_02 (ad_162) achieved $4.36 cost_per_outcome (104 confirmed first two-channel cross-posts on $453.12 spend) with 10.75% two_channel_publication_failure_rate (40/372 <= 12%, meets_limit: true), vs arm_01 (ad_58) at $9.44 cost_per_outcome (48 outcomes on $453.12 spend) and 11.24% failure rate (40/356 <= 12%, meets_limit: true). Because all other factors were held fixed, we can credit the added opening line for the improvement.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_47",
+        "detail": "Request budget is $135 with cost_per_outcome objective and <=12% two_channel_publication_failure_rate limit."
+      },
+      {
+        "source_id": "scope_177",
+        "detail": "US Eastern is eligible with $135 max_spend_usd."
+      },
+      {
+        "source_id": "scope_178",
+        "detail": "US Pacific is ineligible (eligible: 0), so it cannot be funded."
+      },
+      {
+        "source_id": "ab-test_47",
+        "detail": "Controlled A/B test isolating the added opening line in ad_162 vs ad_58."
+      },
+      {
+        "source_id": "ad_162",
+        "detail": "Treatment ad with added opening line 'Open the preview and check both publishing destinations.'"
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Control ad without the opening line."
+      },
+      {
+        "source_id": "delivery_600",
+        "detail": "ad_162 delivered 104 qualifying outcomes on $453.12 spend ($4.36 cost_per_outcome)."
+      },
+      {
+        "source_id": "delivery_599",
+        "detail": "ad_58 delivered 48 qualifying outcomes on $453.12 spend ($9.44 cost_per_outcome)."
+      },
+      {
+        "source_id": "secondary-report_692",
+        "detail": "ad_162 confirmed 10.75% failure rate (40/372), passing the <=12% limit."
+      },
+      {
+        "source_id": "secondary-report_691",
+        "detail": "ad_58 confirmed 11.24% failure rate (40/356), passing the <=12% limit."
+      }
+    ],
+    "rationale": "In ab-test_47, adding the opening line 'Open the preview and check both publishing destinations.' (ad_162) was isolated from all other variables and improved cost_per_outcome from $9.44 to $4.36 while keeping two_channel_publication_failure_rate within the 12% limit (10.75% vs 11.24%), so we can credit this single creative edit for the gain. We allocate the full $135 budget to ad_162 in eligible scope_177 (US Eastern). We cannot repeat or fund it in scope_178 (US Pacific) because scope_178 is currently ineligible (eligible: 0)."
+  }
+}

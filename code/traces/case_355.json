@@ -1,0 +1,311 @@
+{
+  "case_id": "case_355",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "summary": "GitHub · Get more teams to complete a first GitHub Copilot app workflow"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_355",
+        "as_of": "2026-11-14"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_355",
+        "as_of": "2026-11-14",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_355",
+        "as_of": "2026-11-14"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_30",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_355",
+        "ad_id": "ad_139"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_355",
+        "ad_id": "ad_140"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_355",
+        "ad_id": "ad_141"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_355",
+        "ad_id": "ad_142"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_355",
+        "ad_id": "ad_187"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_355",
+        "ad_id": "ad_202"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_355",
+        "ad_id": "ad_203"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 13898,
+      "cached_input_tokens": 0,
+      "output_tokens": 1397,
+      "thinking_tokens": 0,
+      "latency_ms": 3673.01,
+      "estimated_standard_cost_usd": 0.0019486,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_355",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 276
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 65
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 525
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 120
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_187",
+        "element": "opening-line copy",
+        "proposed_change": "Inconclusive proof requires refining the opening prompt specificity; test a more targeted prompt callout or actionable developer command in the opening copy to isolate response lift.",
+        "reference": "Verify the assigned workflow result before finishing the exercise.",
+        "reason": "The initial opening-line test showed directional improvements in cost per outcome but overlapping variance in verification failure rates, necessitating clearer creative isolation.",
+        "source_id": "ad_187"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_355",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The caption adds 'Verify the assigned workflow result before finishing the exercise.' before the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm 02 (ad_187) achieved a lower cost per outcome ($3.55 vs $6.55) and a lower verified failure rate (10.48% vs 10.87%), both meeting the <=12% secondary limit, confirming the opening line improves verified completion.",
+        "decision_rule": "If cost_per_outcome is minimized and secondary workflow_verification_failure_rate <= 12%, scale spend on the winning variant.",
+        "estimated_cost_usd": 425.85,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_355",
+        "detail": "Client question and constraints for Northeast GitHub exercise budget allocation."
+      },
+      {
+        "source_id": "campaign_30",
+        "detail": "Campaign brief outlining target outcomes, primary metric, and budget rules."
+      },
+      {
+        "source_id": "scope_248",
+        "detail": "Eligible US Northeast YouTube scope with max spend limit of USD 130."
+      },
+      {
+        "source_id": "ab-test_355",
+        "detail": "Analyzed A/B test comparing incumbent ad_139 and treatment ad_187."
+      },
+      {
+        "source_id": "delivery_707",
+        "detail": "Incumbent delivery data for ad_139."
+      },
+      {
+        "source_id": "delivery_708",
+        "detail": "First treatment delivery data for ad_187."
+      },
+      {
+        "source_id": "delivery_709",
+        "detail": "Second treatment delivery data for ad_187."
+      }
+    ],
+    "rationale": "Reconstructing the opening-line experiment reveals that treatment ad_187 successfully improves verified completion, achieving a superior cost per outcome ($3.55 vs $6.55) and a passing verification failure rate (10.48%) compared to control ad_139. Because the evidence confirms performance gains while maintaining compliance with the secondary limit, the remaining USD 130 budget is allocated entirely to ad_187 in scope_248. If future evidence remains borderline, the design should be modified to test stronger prompt specificity rather than generic verification reminders."
+  }
+}

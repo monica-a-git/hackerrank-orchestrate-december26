@@ -1,0 +1,309 @@
+{
+  "case_id": "case_131",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "summary": "Target · Sell more Apple gifts"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_131",
+        "as_of": "2026-12-20"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_131",
+        "as_of": "2026-12-20",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_131",
+        "as_of": "2026-12-20"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_02",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_131",
+        "ad_id": "ad_06"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_131",
+        "ad_id": "ad_07"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_131",
+        "ad_id": "ad_08"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_131",
+        "ad_id": "ad_09"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_131",
+        "ad_id": "ad_10"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_131",
+        "ad_id": "ad_11"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_131",
+        "ad_id": "ad_145"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11329,
+      "cached_input_tokens": 0,
+      "output_tokens": 1433,
+      "thinking_tokens": 0,
+      "latency_ms": 3831.12,
+      "estimated_standard_cost_usd": 0.0017061,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_131",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 200,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 370
+        },
+        "spend_usd": 815.2,
+        "qualifying_outcomes": 200
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 160,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 500
+        },
+        "spend_usd": 815.2,
+        "qualifying_outcomes": 160
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_09",
+        "element": "visual hook and discount/incentive framing",
+        "proposed_change": "Incorporate a bold, high-contrast promotional badge (such as Best Buy's 'Save $250' style callout) or value incentive framing into the Apple Watch ad to test engagement impact without copying peer offers directly.",
+        "reference": "ad_10",
+        "reason": "Best Buy's peer ad `ad_10` uses a striking royal blue background with a prominent yellow discount callout (`Save $250`) that drove strong engagement (e.g., `delivery_2024`), inspiring a controlled test of prominent value framing.",
+        "source_id": "ad_10"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_standard_badge",
+          "arm_02_bold_value_callout"
+        ],
+        "varied": [
+          "promotional discount or value framing badge style"
+        ],
+        "held_fixed": [
+          "audience (Twin Cities gift buyers)",
+          "placement (Facebook feed mobile iOS)",
+          "daily spend and baseline offer"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the new creative framing if arm_02 achieves a higher net fulfilled featured Apple unit count while maintaining a late_gift_fulfillment_rate <= 6%.",
+        "estimated_cost_usd": 150.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_131",
+        "detail": "Client request and review parameters specifying budget and success metrics."
+      },
+      {
+        "source_id": "campaign_02",
+        "detail": "Campaign brief defining success criteria around net fulfilled featured Apple units."
+      },
+      {
+        "source_id": "scope_1125",
+        "detail": "Eligible scope for Twin Cities Facebook mobile iOS feed with $125 max spend."
+      },
+      {
+        "source_id": "delivery_2021",
+        "detail": "Ad 09 performance data showing 200 qualifying outcomes and 2.7% late fulfillment rate."
+      },
+      {
+        "source_id": "delivery_2022",
+        "detail": "Ad 11 performance data showing 160 qualifying outcomes and 4.0% late fulfillment rate."
+      },
+      {
+        "source_id": "delivery_2024",
+        "detail": "Best Buy peer delivery reference used for creative benchmarking."
+      },
+      {
+        "source_id": "secondary-report_2083",
+        "detail": "Confirmed secondary metric report for Ad 09."
+      },
+      {
+        "source_id": "secondary-report_2084",
+        "detail": "Confirmed secondary metric report for Ad 11."
+      }
+    ],
+    "rationale": "Best Buy performance cannot be used to set a direct quantitative engagement target because peer deliveries lack verified primary outcomes and bundled different discount structures. Client spend continues to make sense exclusively on Ad 09 within scope_1125, as it delivered 200 net fulfilled featured Apple units (surpassing Ad 11's 160 units) while keeping the late gift fulfillment rate at a safe 2.7%. The full available budget of $125 is allocated to Ad 09. Inspired by Best Buy's ad_10, a creative recommendation and proposed test are outlined to incorporate bold value framing, though deferred due to current budget constraints."
+  }
+}

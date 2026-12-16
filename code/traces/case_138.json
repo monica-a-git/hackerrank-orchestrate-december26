@@ -1,0 +1,355 @@
+{
+  "case_id": "case_138",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "summary": "Cadbury · Secret Santa Postal Service"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_138",
+        "as_of": "2026-12-09"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_138",
+        "as_of": "2026-12-09",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_138",
+        "as_of": "2026-12-09"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_04",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_138",
+        "ad_id": "ad_147"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_138",
+        "ad_id": "ad_148"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_138",
+        "ad_id": "ad_18"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_138",
+        "ad_id": "ad_19"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_138",
+        "ad_id": "ad_20"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_138",
+        "ad_id": "ad_21"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_138",
+        "ad_id": "ad_22"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_138",
+        "ad_id": "ad_23"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 15296,
+      "cached_input_tokens": 0,
+      "output_tokens": 1876,
+      "thinking_tokens": 1365,
+      "latency_ms": 53643.64,
+      "estimated_standard_cost_usd": 0.0126913,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_138",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_295"
+        },
+        "allocation_usd": 58
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_296"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 46,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_295"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 51
+        },
+        "spend_usd": 112,
+        "qualifying_outcomes": 24
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_295"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 10.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 59
+        },
+        "spend_usd": 112,
+        "qualifying_outcomes": 31
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_296"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 48
+        },
+        "spend_usd": 112,
+        "qualifying_outcomes": 18
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "video_overlay",
+        "proposed_change": "Add an earlier on-screen prompt to find a participating poster during the opening booth window shot.",
+        "reference": "00:00-00:04",
+        "reason": "Tests whether surfacing the poster-finding prompt earlier improves confirmed gift claims without increasing rejected area claims.",
+        "source_id": "ad_21"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_21_control",
+          "ad_21_earlier_poster_prompt"
+        ],
+        "varied": [
+          "Earlier on-screen overlay prompt to find a participating poster in 00:00-00:04"
+        ],
+        "held_fixed": [
+          "Greater London iOS Facebook feed (scope_295)",
+          "Booth video cut and audio",
+          "Offer and CTA",
+          "Media spend ($23 per arm)"
+        ],
+        "finding": null,
+        "decision_rule": "Adopt the earlier poster prompt if it achieves a lower cost_per_outcome than the control while keeping rejected_eligible_area_claim_rate <= 8%.",
+        "estimated_cost_usd": 46,
+        "available_for_test_usd": 46,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_138",
+        "detail": "Total budget is $181 with cost_per_outcome objective and <=8% rejected_eligible_area_claim_rate limit."
+      },
+      {
+        "source_id": "scope_295",
+        "detail": "Greater London iOS Facebook feed scope with max_spend_usd of $76."
+      },
+      {
+        "source_id": "scope_296",
+        "detail": "West Midlands Android Facebook feed scope with max_spend_usd of $77."
+      },
+      {
+        "source_id": "ad-limit_22",
+        "detail": "Caps ad_21 in scope_295 at $58; sets London test pricing ($23/arm, $0 setup), 2026-12-10 start, 19/arm needed at 21/arm/day, plus 2 review days."
+      },
+      {
+        "source_id": "delivery_762",
+        "detail": "ad_21 in scope_295 achieved $4.67 cost_per_outcome (24 claims on $112) and 5.88% rejected_eligible_area_claim_rate (3/51)."
+      },
+      {
+        "source_id": "delivery_763",
+        "detail": "ad_23 in scope_296 achieved $6.22 cost_per_outcome (18 claims on $112) and 6.25% rejected_eligible_area_claim_rate (3/48)."
+      },
+      {
+        "source_id": "delivery_764",
+        "detail": "ad_23 in scope_295 failed the secondary limit at 10.17% rejected_eligible_area_claim_rate (6/59)."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "London booth video cut with 00:00-00:04 opening shot."
+      }
+    ],
+    "rationale": "Fund the compliant rollout first: $58 to ad_21 in Greater London (scope_295, capped by ad-limit_22) and $77 to ad_23 in West Midlands (scope_296, capped by scope max), leaving $46 unallocated; ad_23 in London is blocked because its 10.17% rejected_eligible_area_claim_rate exceeds the 8% limit. The 2-arm London video overlay experiment costs $46 ($23 per arm with no setup fee), which fits the $46 unallocated budget. Starting on 2026-12-10 (day zero), 19 unique eligible people per arm at 21 per arm per day requires ceil(19/21) = 1 delivery day plus 2 review days, settling on 2026-12-13 and meeting the December 13 deadline."
+  }
+}

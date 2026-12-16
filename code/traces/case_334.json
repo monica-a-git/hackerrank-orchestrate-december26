@@ -1,0 +1,257 @@
+{
+  "case_id": "case_334",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-10",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "summary": "Cadbury · Secret Santa Postal Service"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_334",
+        "as_of": "2026-12-10"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_334",
+        "as_of": "2026-12-10",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_334",
+        "as_of": "2026-12-10"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_04",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_334",
+        "ad_id": "ad_20"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_334",
+        "ad_id": "ad_21"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_334",
+        "ad_id": "ad_23"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 11422,
+      "cached_input_tokens": 0,
+      "output_tokens": 1352,
+      "thinking_tokens": 0,
+      "latency_ms": 2935.05,
+      "estimated_standard_cost_usd": 0.001683,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_334",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "allocation_usd": 67.0
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_851"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 33.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 637
+        },
+        "spend_usd": 1119.43,
+        "qualifying_outcomes": 104
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 988
+        },
+        "spend_usd": 1119.43,
+        "qualifying_outcomes": 182
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_851"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 18.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 637
+        },
+        "spend_usd": 1189.5,
+        "qualifying_outcomes": 65
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_334",
+        "detail": "Client question and budget parameters for case_334."
+      },
+      {
+        "source_id": "scope_850",
+        "detail": "Greater London Instagram Reels scope with max spend of USD 67.0."
+      },
+      {
+        "source_id": "scope_851",
+        "detail": "West Midlands Instagram Reels scope with max spend of USD 35.0."
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Shushing Santa video variant (ad_23) credited with lower cost per confirmed free-gift claim."
+      },
+      {
+        "source_id": "delivery_1617",
+        "detail": "Performance delivery for ad_23 in scope_850 showing USD 6.15 cost per outcome."
+      },
+      {
+        "source_id": "delivery_1618",
+        "detail": "Performance delivery for ad_23 in scope_851 showing USD 18.30 cost per outcome."
+      },
+      {
+        "source_id": "secondary-report_1686",
+        "detail": "Secondary metric confirmation for ad_23 in Greater London meeting the <=8% limit."
+      },
+      {
+        "source_id": "secondary-report_1687",
+        "detail": "Secondary metric confirmation for ad_23 in West Midlands meeting the <=8% limit."
+      }
+    ],
+    "rationale": "We should fund version ad_23 ('Shushing Santa') across both approved markets in Greater London (scope_850) and the West Midlands (scope_851) because it achieved a superior primary cost per outcome ($6.15 vs. $10.76 for ad_21) while comfortably satisfying the secondary rejected claim rate limit in both regions. We allocate the full available cap of $67.00 to scope_850 and $35.00 to scope_851, leaving $33.00 unallocated from the $135.00 total budget."
+  }
+}

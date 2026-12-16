@@ -1,0 +1,226 @@
+{
+  "case_id": "case_191",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "summary": "JBL · Sell Soundgear Clips for everyday plans"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_191",
+        "as_of": "2026-07-15"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_191",
+        "as_of": "2026-07-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_191",
+        "as_of": "2026-07-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_25",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_191",
+        "ad_id": "ad_117"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_191",
+        "ad_id": "ad_118"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_191",
+        "ad_id": "ad_119"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_191",
+        "ad_id": "ad_122"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 12867,
+      "cached_input_tokens": 0,
+      "output_tokens": 963,
+      "thinking_tokens": 0,
+      "latency_ms": 2705.33,
+      "estimated_standard_cost_usd": 0.0016719,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_191",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_757"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "unallocated_budget_usd": 75.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_756"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 864
+        },
+        "spend_usd": 971.3,
+        "qualifying_outcomes": 231
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_757"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 441
+        },
+        "spend_usd": 971.3,
+        "qualifying_outcomes": 165
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_191",
+        "detail": "Client request and question parameters for Soundgear Clips spend before operating cutoff."
+      },
+      {
+        "source_id": "ad-limit_201",
+        "detail": "Ad limit for scope_756 ad_117 reducing effective max spend to 0.0 USD due to stock/operations approval."
+      },
+      {
+        "source_id": "ad-limit_203",
+        "detail": "Ad limit for scope_757 ad_118 establishing approved local backup capacity with an effective max spend of 75.0 USD."
+      },
+      {
+        "source_id": "delivery_1472",
+        "detail": "Historical delivery and performance for ad_117 in California scope_756."
+      },
+      {
+        "source_id": "delivery_1473",
+        "detail": "Historical delivery and performance for ad_118 in Florida scope_757."
+      }
+    ],
+    "rationale": "Before the next operating cutoff, we can utilize USD 75.0 of additional spend in Florida (scope_757) via ad_118, which has an active approved local backup capacity of USD 75.0 and meets secondary return rate limits. California (scope_756) has zero available capacity because local stock approval for ad_117 was updated to an effective max spend of 0.0 USD on 2026-07-14. The remaining USD 75.0 of the client's USD 150.0 budget is unallocated due to these capacity constraints."
+  }
+}

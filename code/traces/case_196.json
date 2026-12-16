@@ -1,0 +1,275 @@
+{
+  "case_id": "case_196",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "summary": "Amazon · Win the first Amazon Grocery basket"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_196",
+        "as_of": "2026-07-04"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_196",
+        "as_of": "2026-07-04",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_196",
+        "as_of": "2026-07-04"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_18",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_196",
+        "ad_id": "ad_170"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_196",
+        "ad_id": "ad_81"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_196",
+        "ad_id": "ad_82"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9366,
+      "cached_input_tokens": 0,
+      "output_tokens": 1433,
+      "thinking_tokens": 0,
+      "latency_ms": 3630.65,
+      "estimated_standard_cost_usd": 0.0015098,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10863,
+      "cached_input_tokens": 0,
+      "output_tokens": 1430,
+      "thinking_tokens": 0,
+      "latency_ms": 3019.66,
+      "estimated_standard_cost_usd": 0.0016583,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Invalid JSON output: Expecting ',' delimiter: line 53 column 36 (char 1172)"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_196",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_170",
+        "scope": {
+          "scope_id": "scope_198"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_170",
+        "scope": {
+          "scope_id": "scope_198"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 528
+        },
+        "spend_usd": 673.5,
+        "qualifying_outcomes": 132
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_198"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 678
+        },
+        "spend_usd": 673.5,
+        "qualifying_outcomes": 78
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_170",
+        "element": "Ad copy opening caption",
+        "proposed_change": "Retain the winning creative edit opening with 'Check grocery delivery for your ZIP code before building a basket.' for all Atlanta flights.",
+        "reference": "ad_170 ad_copy",
+        "reason": "Outperformed control ad_81 with a lower cost per outcome ($5.10 vs $8.63) while safely meeting the substitution rate limit.",
+        "source_id": "ad_170"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_196",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening line to existing ad copy ('Check grocery delivery for your ZIP code before building a basket.')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_170) achieved 132 qualifying outcomes at $5.10 per outcome with a 9.09% substitution rate, outperforming control Arm A (ad_81) which achieved 78 qualifying outcomes at $8.63 per outcome with an 8.85% substitution rate. Both arms met the secondary substitution rate limit of <= 10%.",
+        "decision_rule": "Select ad variant with lowest cost per fulfilled first grocery order while maintaining substitution rate <= 10%.",
+        "estimated_cost_usd": 1347.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_196",
+        "detail": "Client request specifies reviewing A/B report for fulfilled first grocery orders in Atlanta with a USD 160 budget."
+      },
+      {
+        "source_id": "campaign_18",
+        "detail": "Campaign brief details success criteria and budget guidelines for Amazon Grocery."
+      },
+      {
+        "source_id": "ab-test_196",
+        "detail": "Analyzed A/B test comparing control ad_81 and treatment ad_170 in Atlanta."
+      },
+      {
+        "source_id": "delivery_632",
+        "detail": "Treatment delivery_632 for ad_170 confirming 132 outcomes at $5.10 per outcome."
+      },
+      {
+        "source_id": "delivery_631",
+        "detail": "Control delivery_631 for ad_81 confirming 78 outcomes at $8.63 per outcome."
+      },
+      {
+        "source_id": "secondary-report_725",
+        "detail": "Confirmed substitution rate of 9.09% for ad_170 meeting the limit."
+      }
+    ],
+    "rationale": "The team can and should apply the proposed creative edit (ad_170) in Atlanta before the next flight. The A/B report confirms that treatment ad_170 significantly outperforms control ad_81, delivering a lower cost per fulfilled first grocery order ($5.10 versus $8.63) while successfully maintaining the substitution rate below the 10% limit (9.09%). Accordingly, the full USD 160 budget is allocated to ad_170 under scope_198."
+  }
+}

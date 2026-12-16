@@ -1,0 +1,237 @@
+{
+  "case_id": "case_77",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "summary": "NVIDIA · Get infrastructure teams to download the AI factory guide"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_77",
+        "as_of": "2026-08-22"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_77",
+        "as_of": "2026-08-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_77",
+        "as_of": "2026-08-22"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_10",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_77",
+        "ad_id": "ad_158"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_77",
+        "ad_id": "ad_46"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_77",
+        "ad_id": "ad_47"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.6-flash",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 7917,
+      "cached_input_tokens": 0,
+      "output_tokens": 1131,
+      "thinking_tokens": 0,
+      "latency_ms": 7556.47,
+      "estimated_standard_cost_usd": 0.0052026,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_77",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 672
+        },
+        "spend_usd": 720.12,
+        "qualifying_outcomes": 162
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 504
+        },
+        "spend_usd": 720.12,
+        "qualifying_outcomes": 78
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_77",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening caption line added ('Start here if you are planning AI factory infrastructure.')",
+          "CTA button text ('Learn more' vs 'See Details')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement (Facebook feed)",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "Total arm spend ($720.12)"
+        ],
+        "finding": "In ab-test_77, arm_02 (ad_158) achieved a lower cost_per_outcome ($4.45 vs $9.23) and higher qualifying outcomes (162 vs 78) than arm_01 (ad_46), while both met the failed_guide_delivery_rate secondary limit of <= 8.0% (7.14%). However, because both the opening caption line and the CTA text were varied simultaneously, single-element isolation is confounded between the new opening copy and the CTA change.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_77",
+        "detail": "A/B test details comparing ad_46 and ad_158 in scope_167."
+      },
+      {
+        "source_id": "ad_158",
+        "detail": "Ad copy and CTA details for ad_158."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Ad copy and CTA details for ad_46."
+      },
+      {
+        "source_id": "delivery_585",
+        "detail": "Confirmed metrics and qualifying outcomes for ad_158."
+      }
+    ],
+    "rationale": "We cannot single-out a single creative edit as solely responsible because ab-test_77 varied both the opening caption line ('Start here if you are planning AI factory infrastructure.') and the CTA button ('Learn more' to 'See Details') simultaneously. To repeat the win, test these two edits in isolation across other eligible scopes, while allocating the $120 budget to the top-performing variant ad_158 in scope_167 ($4.45 CPO)."
+  }
+}

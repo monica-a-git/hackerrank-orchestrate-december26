@@ -1,0 +1,249 @@
+{
+  "case_id": "case_424",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "summary": "NVIDIA · Get infrastructure teams to download the AI factory guide"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_424",
+        "as_of": "2026-08-22"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_424",
+        "as_of": "2026-08-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_424",
+        "as_of": "2026-08-22"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_10",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_424",
+        "ad_id": "ad_157"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_424",
+        "ad_id": "ad_46"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_424",
+        "ad_id": "ad_47"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 7905,
+      "cached_input_tokens": 2022,
+      "output_tokens": 1303,
+      "thinking_tokens": 0,
+      "latency_ms": 3389.11,
+      "estimated_standard_cost_usd": 0.00116005,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_424",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 396
+        },
+        "spend_usd": 544.24,
+        "qualifying_outcomes": 108
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 336
+        },
+        "spend_usd": 544.24,
+        "qualifying_outcomes": 52
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_424",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening line to existing ad copy: 'Start here if you are planning AI factory infrastructure.'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_157) achieved 108 unique confirmed AI factory guide downloads at a cost per outcome of $5.04 and a failed guide delivery rate of 7.07% (meeting the <=8% limit), outperforming control arm_01 (ad_46), which yielded 52 downloads at $10.47 per outcome and a 7.14% failed delivery rate. The test successfully isolated the creative copy edit.",
+        "decision_rule": "Select ad_157 over ad_46 when primary cost per outcome is lower while secondary failed guide delivery rate meets the <=8% limit.",
+        "estimated_cost_usd": 1088.48,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_424",
+        "detail": "Client question regarding creative edit impact and repetition opportunities."
+      },
+      {
+        "source_id": "campaign_10",
+        "detail": "Campaign brief defining target audience and primary/secondary success metrics."
+      },
+      {
+        "source_id": "scope_165",
+        "detail": "Eligible scope in Northeast US Facebook feed."
+      },
+      {
+        "source_id": "ab-test_424",
+        "detail": "A/B test comparing control ad_46 and treatment ad_157."
+      },
+      {
+        "source_id": "ad_157",
+        "detail": "Winning ad variant with the opening copy edit."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Control ad variant."
+      },
+      {
+        "source_id": "delivery_582",
+        "detail": "Confirmed delivery performance for ad_157."
+      }
+    ],
+    "rationale": "We can claim that adding the opening line 'Start here if you are planning AI factory infrastructure.' directly improved performance, lowering the cost per unique confirmed guide download from $10.47 (ad_46) to $5.04 (ad_157) while maintaining a passing failed guide delivery rate of 7.07%. This creative edit can be repeated across other target regional scopes such as the West Coast (scope_166) where infrastructure leads match the audience profile. Per the greedy allocation baseline, the full $120 budget is allocated to winning ad_157 in scope_165."
+  }
+}

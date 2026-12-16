@@ -1,0 +1,250 @@
+{
+  "case_id": "case_399",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "summary": "Bose · Sell the Bose Coastal Collection before it sells out"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_399",
+        "as_of": "2026-06-20"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_399",
+        "as_of": "2026-06-20",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_399",
+        "as_of": "2026-06-20"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_26",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_399",
+        "ad_id": "ad_123"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_399",
+        "ad_id": "ad_124"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_399",
+        "ad_id": "ad_182"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8672,
+      "cached_input_tokens": 2024,
+      "output_tokens": 1335,
+      "thinking_tokens": 0,
+      "latency_ms": 3268.8,
+      "estimated_standard_cost_usd": 0.0012494,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_399",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2356.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 242
+        },
+        "spend_usd": 373.4,
+        "qualifying_outcomes": 65
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 4246.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 279
+        },
+        "spend_usd": 373.4,
+        "qualifying_outcomes": 110
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_182",
+        "element": "copy",
+        "proposed_change": "Maintain the opening line addition ('Check availability for the Coastal Collection open earbuds first.') while awaiting return rate maturity settlement.",
+        "reference": "Check availability for the Coastal Collection open earbuds first.",
+        "reason": "Arm B shows higher net value but its return rate secondary metric is pending settlement.",
+        "source_id": "ad_182"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_399",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy ('Check availability for the Coastal Collection open earbuds first.')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm A (ad_123) generated confirmed net value of USD 2,356.60 with a confirmed return rate of 6.61% (meeting the <= 8.0% limit). Arm B (ad_182) generated USD 4,246.60 net value, but its return rate secondary metric is pending settlement until 2026-06-24.",
+        "decision_rule": "",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_399",
+        "detail": "Client request and parameters for reviewing A/B report for net contribution from retained Coastal Collection orders."
+      },
+      {
+        "source_id": "ab-test_399",
+        "detail": "A/B test comparison between control ad_123 and treatment ad_182 in New York."
+      },
+      {
+        "source_id": "secondary-report_780",
+        "detail": "Confirmed return rate for ad_123 is 6.61%, meeting the <= 8.0% limit."
+      },
+      {
+        "source_id": "secondary-report_781",
+        "detail": "Return rate for ad_182 is pending settlement until 2026-06-24."
+      },
+      {
+        "source_id": "scope_233",
+        "detail": "New York scope allowing up to USD 155.00 max spend."
+      }
+    ],
+    "rationale": "The team cannot fully apply or scale the proposed creative edit (ad_182) in New York prior to the next flight because its secondary return rate metric is pending settlement until 2026-06-24, which is past the decision deadline of 2026-06-23. Therefore, budget is allocated exclusively to the guardrail-passing control ad (ad_123) up to the New York scope cap of USD 155.00."
+  }
+}

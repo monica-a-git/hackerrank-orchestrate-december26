@@ -1,0 +1,220 @@
+{
+  "case_id": "case_590",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "summary": "LinkedIn · Get B2B marketers to launch their first LinkedIn ad"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_590",
+        "as_of": "2026-08-29"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_590",
+        "as_of": "2026-08-29",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_590",
+        "as_of": "2026-08-29"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_28",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_590",
+        "ad_id": "ad_131"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_590",
+        "ad_id": "ad_132"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 7049,
+      "cached_input_tokens": 0,
+      "output_tokens": 1073,
+      "thinking_tokens": 0,
+      "latency_ms": 3353.75,
+      "estimated_standard_cost_usd": 0.0011341,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_590",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 210
+        },
+        "spend_usd": 397.12,
+        "qualifying_outcomes": 80
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_640"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        },
+        "spend_usd": 397.12,
+        "qualifying_outcomes": 60
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_132",
+        "element": "copy",
+        "proposed_change": "Test a variation of the headline that emphasizes the 'sandbox' benefit more clearly, as current performance lags behind ad_131.",
+        "reference": "3M+ views and no conversions? Smells a lot like bullspend.",
+        "reason": "Ad_132 has a lower failure rate but significantly higher cost per outcome; improving the hook may increase conversion volume.",
+        "source_id": "ad_132"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_131_control",
+          "ad_132_optimized"
+        ],
+        "varied": [
+          "headline copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the creative with the lowest cost_per_outcome while maintaining a first_sandbox_publish_failure_rate <= 10%.",
+        "estimated_cost_usd": 240,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "delivery_1290",
+        "detail": "Ad_131 achieved a cost per outcome of $4.96 in scope_640."
+      },
+      {
+        "source_id": "delivery_1291",
+        "detail": "Ad_132 achieved a cost per outcome of $6.62 in scope_640."
+      }
+    ],
+    "rationale": "Ad_131 is the most efficient creative with a cost per outcome of $4.96 compared to $6.62 for ad_132, while both meet the 10% failure rate limit. Therefore, the full $120 budget is allocated to ad_131. A follow-up test is proposed to optimize ad_132's copy, but it is currently unfunded as the total budget is exhausted."
+  }
+}

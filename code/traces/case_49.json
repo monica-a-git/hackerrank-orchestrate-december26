@@ -1,0 +1,220 @@
+{
+  "case_id": "case_49",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "summary": "Amul · Bring people to a new Amul parlour"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_49",
+        "as_of": "2026-05-22"
+      },
+      "summary": {
+        "scopes": 4,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_49",
+        "as_of": "2026-05-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_49",
+        "as_of": "2026-05-22"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_16",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_49",
+        "ad_id": "ad_71"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_49",
+        "ad_id": "ad_72"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-4-hydrogen",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 8121,
+      "cached_input_tokens": 0,
+      "output_tokens": 1189,
+      "thinking_tokens": 774,
+      "latency_ms": 7258.57,
+      "estimated_standard_cost_usd": 0.0073438,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_49",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_666"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_666"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 316
+        },
+        "spend_usd": 382.88,
+        "qualifying_outcomes": 64
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_668"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 6.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 296
+        },
+        "spend_usd": 382.88,
+        "qualifying_outcomes": 44
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_49",
+        "detail": "Budget is $150 USD for cost_per_outcome with invalid_campaign_code_rate <= 10%."
+      },
+      {
+        "source_id": "scope_666",
+        "detail": "Parbhani mobile iOS scope is eligible with a $150.00 max spend cap."
+      },
+      {
+        "source_id": "scope_668",
+        "detail": "Nashik mobile Android scope is eligible with a $150.00 max spend cap."
+      },
+      {
+        "source_id": "delivery_1335",
+        "detail": "ad_72 in scope_666 spent $382.88 with 64 verified in-store purchases ($5.98 CPO)."
+      },
+      {
+        "source_id": "outcome-report_2811",
+        "detail": "Confirmed 64 verified_eligible_in_store_purchase outcomes for delivery_1335."
+      },
+      {
+        "source_id": "secondary-report_1404",
+        "detail": "Confirmed invalid_campaign_code_rate of 7.59% (24/316 <= 10%) for delivery_1335."
+      },
+      {
+        "source_id": "delivery_1337",
+        "detail": "ad_71 in scope_668 spent $382.88 with 44 verified in-store purchases ($8.70 CPO)."
+      },
+      {
+        "source_id": "secondary-report_1406",
+        "detail": "Confirmed invalid_campaign_code_rate of 6.76% (20/296 <= 10%) for delivery_1337."
+      }
+    ],
+    "rationale": "Allocate the full $150 to ad_72 in scope_666 (Parbhani, mobile iOS), which has the most efficient qualified delivery at $5.98 per verified eligible in-store purchase (64 outcomes on $382.88 spend) and passes the invalid campaign code rate guardrail at 7.59% (24/316 <= 10%), outperforming ad_71 in scope_668 (Nashik, mobile Android) at $8.70 per purchase (6.76% invalid rate). The region and device/OS breakdown matters because only mobile iOS (scope_666) and mobile Android (scope_668) are eligible, whereas desktop web scopes (scope_667 and scope_669) are ineligible and excluded from funding."
+  }
+}

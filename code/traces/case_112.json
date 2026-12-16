@@ -1,0 +1,267 @@
+{
+  "case_id": "case_112",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "summary": "Flipkart · Turn a Flipkart app visit into a first order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_112",
+        "as_of": "2026-11-20"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_112",
+        "as_of": "2026-11-20",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_112",
+        "as_of": "2026-11-20"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_19",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 13
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_112",
+        "ad_id": "ad_172"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_112",
+        "ad_id": "ad_85"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_112",
+        "ad_id": "ad_86"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_112",
+        "ad_id": "ad_88"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_112",
+        "ad_id": "ad_91"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.6-flash",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 12011,
+      "cached_input_tokens": 0,
+      "output_tokens": 1357,
+      "thinking_tokens": 0,
+      "latency_ms": 15681.78,
+      "estimated_standard_cost_usd": 0.0069958,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_112",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_172",
+        "scope": {
+          "scope_id": "scope_204"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_172",
+        "scope": {
+          "scope_id": "scope_204"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 904
+        },
+        "spend_usd": 863.12,
+        "qualifying_outcomes": 224
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_204"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 605
+        },
+        "spend_usd": 863.12,
+        "qualifying_outcomes": 112
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_85",
+        "element": "Ad copy opening and CTA button text",
+        "proposed_change": "Prepend 'Check delivery for your PIN code before browsing the first-order offer.' to the body copy and change CTA from 'Shop Now' to 'Learn More'.",
+        "reference": "ad_copy: Check delivery for your PIN code before browsing the first-order offer.",
+        "reason": "In A/B test ab-test_112, adding PIN-code delivery validation copy upfront and changing the CTA to 'Learn More' reduced cost per outcome from $7.71 to $3.85.",
+        "source_id": "ad_172"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_112",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening copy framing (added PIN code delivery check line)",
+          "CTA text ('Shop Now' vs 'Learn More')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement (Google Display, Hyderabad)",
+          "Delivery date (2026-07-25)",
+          "Media asset",
+          "Offer",
+          "Total spend ($863.12 per arm)"
+        ],
+        "finding": "Arm B (ad_172) achieved a CPO of $3.85 (224 outcomes) vs Arm A (ad_85) CPO of $7.71 (112 outcomes), with both meeting the delivery failure rate limit (8.85% and 9.09% vs <=10%). The test confounded the copy addition with the CTA change.",
+        "decision_rule": "Allocate budget to ad_172 due to lower cost per outcome while maintaining secondary delivery failure rate <= 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ab-test_112",
+        "detail": "A/B test ab-test_112 evaluated ad_85 vs ad_172 in Hyderabad, showing ad_172 doubled qualifying outcomes (224 vs 112) at half the CPO ($3.85 vs $7.71)."
+      },
+      {
+        "source_id": "ad_172",
+        "detail": "ad_172 includes the upfront PIN code delivery check line and 'Learn More' CTA."
+      },
+      {
+        "source_id": "scope_204",
+        "detail": "scope_204 covers Hyderabad iOS users with a max spend of $120.0."
+      }
+    ],
+    "rationale": "In test ab-test_112, changing ad_85 into ad_172 by adding upfront PIN-code delivery check copy and changing the CTA to 'Learn More' reduced cost per outcome from $7.71 to $3.85 while doubling qualifying first app orders (224 vs 112). However, because both the copy opening line and CTA were changed simultaneously, the effect is confounded between these two edits. This PIN-code-first framing edit can be repeated across other delivery-sensitive regional scopes (e.g. Pune once eligible) targeting new app shoppers."
+  }
+}

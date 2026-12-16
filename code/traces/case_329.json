@@ -1,0 +1,204 @@
+{
+  "case_id": "case_329",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "summary": "Amul · Bring people to a new Amul parlour"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_329",
+        "as_of": "2026-05-21"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_329",
+        "as_of": "2026-05-21",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_329",
+        "as_of": "2026-05-21"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_16",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_329",
+        "ad_id": "ad_71"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_329",
+        "ad_id": "ad_72"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 7246,
+      "cached_input_tokens": 0,
+      "output_tokens": 947,
+      "thinking_tokens": 0,
+      "latency_ms": 2364.47,
+      "estimated_standard_cost_usd": 0.0011034,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_329",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_493"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_493"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 325
+        },
+        "spend_usd": 335.76,
+        "qualifying_outcomes": 120
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_494"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 450
+        },
+        "spend_usd": 335.76,
+        "qualifying_outcomes": 84
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_329",
+        "detail": "Client request and question regarding parlour directions taps versus store receipts and next $150 allocation."
+      },
+      {
+        "source_id": "campaign_16",
+        "detail": "Campaign brief for Amul parlour visits and in-store purchase verification."
+      },
+      {
+        "source_id": "scope_493",
+        "detail": "Eligible scope in Parbhani with max spend limit of $150.0."
+      },
+      {
+        "source_id": "scope_494",
+        "detail": "Eligible scope in Nashik with no scope max spend."
+      },
+      {
+        "source_id": "delivery_1066",
+        "detail": "Ad 72 performance in scope 493 showing 325 parlour directions taps and 120 verified purchases."
+      },
+      {
+        "source_id": "delivery_1067",
+        "detail": "Ad 71 performance in scope 494 showing 450 parlour directions taps and 84 verified purchases."
+      }
+    ],
+    "rationale": "Parlour directions taps and final store receipt results disagree because digital taps measure user intent and directional clicks, whereas final results require verified in-store purchases confirmed by store receipts and campaign codes. Following the greedy allocation baseline and scope limits, the remaining $150 should be allocated entirely to ad_72 in scope_493 (Parbhani), which achieves a lower cost per confirmed outcome ($2.80 vs $4.00) while meeting the invalid campaign code rate limit."
+  }
+}

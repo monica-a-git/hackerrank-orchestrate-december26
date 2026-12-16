@@ -1,0 +1,271 @@
+{
+  "case_id": "case_435",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "summary": "Amazon · Win the first Amazon Grocery basket"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_435",
+        "as_of": "2026-07-03"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_435",
+        "as_of": "2026-07-03",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_435",
+        "as_of": "2026-07-03"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_18",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_435",
+        "ad_id": "ad_220"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_435",
+        "ad_id": "ad_221"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_435",
+        "ad_id": "ad_83"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 13128,
+      "cached_input_tokens": 0,
+      "output_tokens": 1663,
+      "thinking_tokens": 0,
+      "latency_ms": 3805.45,
+      "estimated_standard_cost_usd": 0.001978,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_435",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 110
+      },
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 376
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 82
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_220",
+        "element": "video_segment",
+        "proposed_change": "Test trimming or reframing the kitchen-counter dialogue segment (00:06.7-00:08.9) to focus more directly on the app UI showcase while retaining the approved cue, audience, placement, offer, destination, and CTA.",
+        "reference": "00:06.7-00:08.9",
+        "reason": "Segment playback metrics show strong CTA engagement (0.96 cta_clicks_per_100_starts) during this window in delivery_2250.",
+        "source_id": "video-segment_625"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_435",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Presentation format (ad_221 family table sequence vs ad_220 pantry-restock solo kitchen-counter sequence)."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates, qualifying cohort, offer, and destination."
+        ],
+        "finding": "Arm 02 (ad_220) achieved a lower cost per fulfilled first grocery order ($6.04 vs $8.10) with a confirmed substitution rate of 7.41% (meeting the <=10% limit), isolating the superior performance of ad_220 under identical delivery conditions.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "control_ad_220",
+          "variant_trimmed_ui_ad_220"
+        ],
+        "varied": [
+          "Reframed or condensed kitchen-counter segment (00:06.7-00:08.9)"
+        ],
+        "held_fixed": [
+          "Approved cue, audience, placement, offer, destination, and CTA"
+        ],
+        "finding": null,
+        "decision_rule": "If variant achieves a lower cost per fulfilled first grocery order than control while maintaining substitution_rate <= 10.0%, switch rollout to the variant.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_435",
+        "detail": "Request parameters for Atlanta grocery account allocation and test analysis."
+      },
+      {
+        "source_id": "campaign_18",
+        "detail": "Campaign brief establishing primary metric as cost per fulfilled first grocery order."
+      },
+      {
+        "source_id": "scope_1289",
+        "detail": "Eligible Atlanta Instagram feed tablet scope with $160 max spend."
+      },
+      {
+        "source_id": "ad-limit_946",
+        "detail": "Signed trafficking handoff clearing ad_220 for the pantry-restock placement."
+      },
+      {
+        "source_id": "delivery_2250",
+        "detail": "Historical delivery performance for ad_220 showing $6.04 cost per outcome and 7.41% substitution rate."
+      },
+      {
+        "source_id": "ab-test_435",
+        "detail": "Completed pilot comparison between ad_221 (arm_01) and ad_220 (arm_02)."
+      },
+      {
+        "source_id": "video-segment_625",
+        "detail": "Playback and CTA engagement metrics for ad_220 between timestamp 00:06.7 and 00:08.9."
+      }
+    ],
+    "rationale": "Under case_435 and ad-limit_946, ad_220 is approved for the Atlanta grocery placement and demonstrated superior performance in the completed pilot (ab-test_435), achieving a confirmed cost per fulfilled first grocery order of $6.04 and a substitution rate of 7.41% (meeting the <=10% limit). The full $160 budget is allocated to ad_220 on scope_1289. A follow-up A/B test is proposed to evaluate reframing the high-engagement kitchen-counter segment (00:06.7-00:08.9) while keeping all core elements fixed."
+  }
+}

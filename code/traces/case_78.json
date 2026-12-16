@@ -1,0 +1,330 @@
+{
+  "case_id": "case_78",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "summary": "Nike · Sell the Air Monarch IV on and off the field"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_78",
+        "as_of": "2026-09-25"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_78",
+        "as_of": "2026-09-25",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_78",
+        "as_of": "2026-09-25"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_20",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_78",
+        "ad_id": "ad_173"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_78",
+        "ad_id": "ad_218"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_78",
+        "ad_id": "ad_219"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_78",
+        "ad_id": "ad_95"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.6-flash",
+          "api_key_index": 2,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 12174,
+      "cached_input_tokens": 0,
+      "output_tokens": 1709,
+      "thinking_tokens": 0,
+      "latency_ms": 3827.07,
+      "estimated_standard_cost_usd": 0.001901,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 14254,
+      "cached_input_tokens": 0,
+      "output_tokens": 1673,
+      "thinking_tokens": 0,
+      "latency_ms": 3764.0,
+      "estimated_standard_cost_usd": 0.0020946,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 5 validation errors for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.meets_limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.numerator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.denominator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_78",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 23,
+          "denominator": 322
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 69
+      },
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 399
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 93
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_219",
+        "element": "ad_copy",
+        "proposed_change": "Test framing the availability callout around the lightweight mesh breathability for all-day wear.",
+        "reference": "Check available Air Monarch IV sizes before ordering.",
+        "reason": "Isolate copy messaging on top of the approved white SKU presentation.",
+        "source_id": "ad_219"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_78",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Product SKU / colorway presentation (black SKU ad_218 vs. white SKU ad_219)"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Delivery dates",
+          "Offer",
+          "Destination"
+        ],
+        "finding": "Arm 02 (white SKU ad_219) achieved a lower cost per outcome ($5.57 vs $7.51) and 93 qualifying outcomes with a 7.02% return rate, while Arm 01 (black SKU ad_218) yielded 69 outcomes at a 7.14% return rate. Both met the <=10% secondary return rate limit. Findings are isolated to the SKU presentation.",
+        "decision_rule": "",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_control",
+          "arm_treatment"
+        ],
+        "varied": [
+          "Ad copy framing"
+        ],
+        "held_fixed": [
+          "White SKU ad_219 visual asset",
+          "Audience",
+          "Placement",
+          "Offer",
+          "Destination",
+          "CTA"
+        ],
+        "finding": "",
+        "decision_rule": "Switch to treatment if cost per retained order decreases by >=5% while keeping return rate <=10%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_78",
+        "detail": "Client question and request specifications."
+      },
+      {
+        "source_id": "campaign_20",
+        "detail": "Campaign brief and success criteria."
+      },
+      {
+        "source_id": "scope_1104",
+        "detail": "California delivery scope details."
+      },
+      {
+        "source_id": "ad-limit_927",
+        "detail": "Signed trafficking handoff specifying the white SKU display as the only approved presentation."
+      },
+      {
+        "source_id": "ad-limit_928",
+        "detail": "Signed trafficking handoff restricting ad_218."
+      },
+      {
+        "source_id": "ab-test_78",
+        "detail": "Completed A/B test comparing ad_218 and ad_219."
+      },
+      {
+        "source_id": "ad_219",
+        "detail": "Approved white SKU creative asset and copy."
+      },
+      {
+        "source_id": "secondary-report_2056",
+        "detail": "Confirmed secondary return rate for ad_219."
+      },
+      {
+        "source_id": "secondary-report_2057",
+        "detail": "Confirmed secondary return rate for ad_218."
+      }
+    ],
+    "rationale": "Under the signed retailer inventory handoff (ad-limit_927 and ad-limit_928), the black SKU presentation is superseded, and only the white SKU display (ad_219) is approved for the California placement. The completed A/B test (ab-test_78) established that ad_219 outperforms ad_218 with a lower cost per retained outcome ($5.57 vs $7.51) while satisfying the return rate limit of 7.02% (<=10%). Therefore, the full $125 budget is allocated to ad_219 in scope_1104. A follow-up A/B test is proposed to evaluate copy framing while keeping the approved white SKU visual, audience, placement, and CTA fixed."
+  }
+}

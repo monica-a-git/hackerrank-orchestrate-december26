@@ -1,0 +1,200 @@
+{
+  "case_id": "case_484",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "summary": "DraftKings · Get football fans through their first app session"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_484",
+        "as_of": "2026-09-18"
+      },
+      "summary": {
+        "scopes": 4,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_484",
+        "as_of": "2026-09-18",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_484",
+        "as_of": "2026-09-18"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_14",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_484",
+        "ad_id": "ad_63"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_484",
+        "ad_id": "ad_64"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8522,
+      "cached_input_tokens": 0,
+      "output_tokens": 1006,
+      "thinking_tokens": 0,
+      "latency_ms": 2504.55,
+      "estimated_standard_cost_usd": 0.0012546,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_484",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_957"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_957"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 1350
+        },
+        "spend_usd": 796.86,
+        "qualifying_outcomes": 153
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_959"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 1141
+        },
+        "spend_usd": 796.86,
+        "qualifying_outcomes": 108
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_484",
+        "detail": "Client request specifying a USD 140 budget for eligible attributed first app opens with a secondary limit of <=5% on install eligibility rejection rate."
+      },
+      {
+        "source_id": "scope_957",
+        "detail": "Eligible scope for ad_63 in US designated area A (mobile iOS) with a max spend of USD 140."
+      },
+      {
+        "source_id": "scope_959",
+        "detail": "Eligible scope for ad_64 in US designated area B (mobile Android) with a max spend of USD 140."
+      },
+      {
+        "source_id": "delivery_1775",
+        "detail": "ad_63 in scope_957 achieved confirmed cost per outcome of USD 5.21 and install eligibility rejection rate of 2.67%."
+      },
+      {
+        "source_id": "delivery_1777",
+        "detail": "ad_64 in scope_959 achieved confirmed cost per outcome of USD 7.38 and install eligibility rejection rate of 3.07%."
+      }
+    ],
+    "rationale": "The next spend should be backed by ad_63 in scope_957 (mobile iOS in designated area A), as it delivers the most efficient qualified cost per outcome at $5.21 compared to $7.38 for ad_64 in scope_959. Both eligible scopes meet the secondary limit of a <=5% install eligibility rejection rate, but scope_957 provides superior cost efficiency for attributed first app opens. The breakdown by region and device/OS matters because performance varies significantly between iOS and Android across designated areas A and B. The full USD 140 budget is allocated to ad_63 up to its scope maximum."
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "case_id": "case_67",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "summary": "Bose · Sell the Bose Coastal Collection before it sells out"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_67",
+        "as_of": "2026-06-19"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_67",
+        "as_of": "2026-06-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_67",
+        "as_of": "2026-06-19"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_26",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_67",
+        "ad_id": "ad_123"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_67",
+        "ad_id": "ad_124"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 7508,
+      "cached_input_tokens": 0,
+      "output_tokens": 1363,
+      "thinking_tokens": 973,
+      "latency_ms": 20190.27,
+      "estimated_standard_cost_usd": 0.0080924,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_67",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2401.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 488
+        },
+        "spend_usd": 958.08,
+        "qualifying_outcomes": 80
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3745.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 190
+        },
+        "spend_usd": 958.08,
+        "qualifying_outcomes": 112
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_67",
+        "detail": "Request sets $155 budget, net_value objective ($42.00 outcome value), and <=8% coastal_collection_return_rate guardrail."
+      },
+      {
+        "source_id": "scope_349",
+        "detail": "Eligible US New York scope with $155.00 max_spend_usd."
+      },
+      {
+        "source_id": "scope_350",
+        "detail": "Ineligible JP Osaka scope (eligible=0); excluded from allocation."
+      },
+      {
+        "source_id": "delivery_844",
+        "detail": "ad_124 in scope_349 generated $3,745.92 net value ($3.91 per spend dollar) from 112 qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_843",
+        "detail": "ad_123 in scope_349 generated $2,401.92 net value ($2.51 per spend dollar) from 80 qualifying outcomes."
+      },
+      {
+        "source_id": "outcome-report_1696",
+        "detail": "Signed review replacing the cumulative snapshot; excludes returned, unfulfilled, or wrong-SKU orders (80 retained vs 488 placed for ad_123)."
+      },
+      {
+        "source_id": "outcome-report_1692",
+        "detail": "Funnel count of 488 coastal_order_placed for ad_123 in scope_349."
+      },
+      {
+        "source_id": "outcome-report_1694",
+        "detail": "Funnel count of 190 coastal_order_placed for ad_124 in scope_349."
+      },
+      {
+        "source_id": "outcome-report_1695",
+        "detail": "Confirmed 112 retained_eligible_coastal_collection_order for ad_124 in scope_349."
+      },
+      {
+        "source_id": "secondary-report_913",
+        "detail": "Confirmed 6.32% return rate (12/190) for ad_124 in scope_349, meeting the <=8% limit."
+      },
+      {
+        "source_id": "secondary-report_912",
+        "detail": "Confirmed 5.74% return rate (28/488) for ad_123 in scope_349, meeting the <=8% limit."
+      }
+    ],
+    "rationale": "Coastal Collection orders placed (funnel stage) and the final outcome (retained_eligible_coastal_collection_order) disagree because the final signed review excludes returned items, unfulfilled orders, and orders tied to a different SKU (e.g., ad_123 dropped from 488 placed to 80 retained, and ad_124 dropped from 190 placed to 112 retained). All $155 should go to ad_124 in eligible scope_349, which leads on net value per dollar spent ($3.91 vs. $2.51 for ad_123) while meeting the <=8% return-rate limit (6.32%). Scope_350 is ineligible and cannot be funded."
+  }
+}

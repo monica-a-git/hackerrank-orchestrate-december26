@@ -1,0 +1,320 @@
+{
+  "case_id": "case_455",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "summary": "Flipkart · Turn a Flipkart app visit into a first order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_455",
+        "as_of": "2026-11-19"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_455",
+        "as_of": "2026-11-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_455",
+        "as_of": "2026-11-19"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_19",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 13
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_455",
+        "ad_id": "ad_216"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_455",
+        "ad_id": "ad_217"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_455",
+        "ad_id": "ad_88"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_455",
+        "ad_id": "ad_90"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_455",
+        "ad_id": "ad_91"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 13718,
+      "cached_input_tokens": 0,
+      "output_tokens": 1735,
+      "thinking_tokens": 0,
+      "latency_ms": 4289.63,
+      "estimated_standard_cost_usd": 0.0020658,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_455",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 469
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 93
+      },
+      {
+        "ad_variant_id": "ad_217",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 448
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 69
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_216",
+        "element": "body copy",
+        "proposed_change": "Test incorporating a localized regional urgency hook while keeping the approved Telugu offer explanation, image, and CTA fixed.",
+        "reference": "ad_216",
+        "reason": "ad_216 outperformed ad_217 in qualifying orders under the signed placement handoff.",
+        "source_id": "ad_216"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_455",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Language of captions (ad_216 English vs ad_217 Telugu)"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 01 (ad_216) achieved 93 qualifying outcomes at $5.47 CPO with a 7.46% delivery failure rate, whereas Arm 02 (ad_217) achieved 69 outcomes at $7.38 CPO with a 7.81% failure rate. Both met the <=10% secondary limit.",
+        "decision_rule": "",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "control_ad_216",
+          "test_variant"
+        ],
+        "varied": [
+          "Body copy hook framing"
+        ],
+        "held_fixed": [
+          "Approved Telugu offer explanation",
+          "image",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": "",
+        "decision_rule": "Switch to test variant if CPO decreases by >=10% while delivery failure rate remains <=10%.",
+        "estimated_cost_usd": 120.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_455",
+        "detail": "Client request and constraints for Hyderabad account."
+      },
+      {
+        "source_id": "campaign_19",
+        "detail": "Campaign brief for first app order acquisition."
+      },
+      {
+        "source_id": "scope_1301",
+        "detail": "Eligible Hyderabad scope with $120 max spend."
+      },
+      {
+        "source_id": "ad_216",
+        "detail": "Winning variant ad asset delivering $5.47 CPO."
+      },
+      {
+        "source_id": "ad_217",
+        "detail": "Comparison variant ad asset delivering $7.38 CPO."
+      },
+      {
+        "source_id": "ab-test_455",
+        "detail": "Completed pilot comparing ad_216 and ad_217."
+      },
+      {
+        "source_id": "ad-limit_921",
+        "detail": "Signed trafficking handoff and placement rules for ad_216."
+      },
+      {
+        "source_id": "ad-limit_922",
+        "detail": "Signed trafficking handoff for ad_217."
+      },
+      {
+        "source_id": "secondary-report_2290",
+        "detail": "Confirmed delivery failure rate for ad_216 meeting limit."
+      },
+      {
+        "source_id": "secondary-report_2291",
+        "detail": "Confirmed delivery failure rate for ad_217 meeting limit."
+      }
+    ],
+    "rationale": "The Hyderabad account features two near-identical first-order assets under scope_1301. The completed analysis (ab-test_455) supports ad_216 over ad_217, yielding 93 qualifying outcomes at a superior cost per outcome of $5.47 versus $7.38, while successfully meeting the secondary delivery failure rate limit of <=10% (7.46% vs 7.81%). Based on the signed trafficking handoff and placement rules (ad-limit_921), ad_216 is fully approved to go live today, capturing the full $120 budget allocation. A follow-up A/B test is proposed on the rollout-ready creative keeping the approved cue, audience, placement, offer, destination, and CTA fixed while testing minor copy framing."
+  }
+}

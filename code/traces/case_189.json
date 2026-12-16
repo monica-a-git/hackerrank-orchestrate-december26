@@ -1,0 +1,204 @@
+{
+  "case_id": "case_189",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "summary": "GitHub · Get more teams to complete a first GitHub Copilot app workflow"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_189",
+        "as_of": "2026-11-13"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_189",
+        "as_of": "2026-11-13",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_189",
+        "as_of": "2026-11-13"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_30",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_189",
+        "ad_id": "ad_139"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_189",
+        "ad_id": "ad_140"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8744,
+      "cached_input_tokens": 0,
+      "output_tokens": 989,
+      "thinking_tokens": 0,
+      "latency_ms": 2716.66,
+      "estimated_standard_cost_usd": 0.00127,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_189",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 83.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 60
+        },
+        "spend_usd": 559.38,
+        "qualifying_outcomes": 84
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 98
+        },
+        "spend_usd": 559.38,
+        "qualifying_outcomes": 108
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_189",
+        "detail": "Client request to fund the Northeast workflow with lowest cost per verified first completion while auditing the practice-organization share."
+      },
+      {
+        "source_id": "scope_415",
+        "detail": "Eligible scope for US Northeast mobile iOS users with a max spend of USD 130.0."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Ad variant 139 meeting the confirmed practice organization share threshold of 83.33% (>= 82%)."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Ad variant 140 showing a pending secondary practice organization share audit status as of the cutoff date."
+      },
+      {
+        "source_id": "secondary-report_2516",
+        "detail": "Published secondary report for ad 139 confirming 50 out of 60 workflow starts (83.33%)."
+      },
+      {
+        "source_id": "secondary-report_2517",
+        "detail": "Published secondary report for ad 140 showing pending settlement until 2026-11-18."
+      }
+    ],
+    "rationale": "Ad 140 is deferred because its practice-organization audit secondary metric is currently pending settlement (settles on 2026-11-18), violating the strict audit requirement. Ad 139 is fully funded with the USD 130 budget in scope_415 as it has a confirmed audited rate of 83.33% (meeting the >= 82% requirement based on 50/60 workflow starts)."
+  }
+}

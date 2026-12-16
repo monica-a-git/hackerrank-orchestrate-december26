@@ -1,0 +1,288 @@
+{
+  "case_id": "case_456",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "summary": "Samsung · Make the Galaxy switch feel easier"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_456",
+        "as_of": "2026-03-26"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_456",
+        "as_of": "2026-03-26",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_456",
+        "as_of": "2026-03-26"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_09",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_456",
+        "ad_id": "ad_194"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_456",
+        "ad_id": "ad_195"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_456",
+        "ad_id": "ad_44"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_456",
+        "ad_id": "ad_45"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 15852,
+      "cached_input_tokens": 2035,
+      "output_tokens": 1645,
+      "thinking_tokens": 0,
+      "latency_ms": 4262.51,
+      "estimated_standard_cost_usd": 0.00209057,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_456",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1303"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_194",
+        "scope": {
+          "scope_id": "scope_1303"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 536
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 69
+      },
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1303"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 427
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 93
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_195",
+        "element": "video opening segment",
+        "proposed_change": "Isolate and test starting the video directly on the Quick Share demonstration (00:07-00:10) rather than the comedy setup.",
+        "reference": "00:00-00:01.7",
+        "reason": "Early segments show high drop-off before the core product value proposition is delivered.",
+        "source_id": "video-segment_528"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_456",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The presentation and opening edit of the Galaxy Z Fold8 video ad"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm 02 (ad_195) achieved a superior cost per outcome of $8.34 compared to Arm 01 (ad_194) at $11.24. Both arms met the secondary limit of an eligible return rate <= 10.0% (6.56% and 7.46% respectively).",
+        "decision_rule": "",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "control_ad_195",
+          "variant_quick_share_opening"
+        ],
+        "varied": [
+          "Opening hook timing (moving Quick Share demonstration earlier)"
+        ],
+        "held_fixed": [
+          "Audience, placement, offer, destination, CTA, and brand guidelines"
+        ],
+        "finding": "",
+        "decision_rule": "Switch to the variant if cost per retained Fold8 switcher order decreases and return rate remains <= 10.0%.",
+        "estimated_cost_usd": 150.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_456",
+        "detail": "Client request details and budget constraints for the California Fold8 team."
+      },
+      {
+        "source_id": "campaign_09",
+        "detail": "Campaign title and success criteria definition for Galaxy Z Fold8 orders."
+      },
+      {
+        "source_id": "scope_1303",
+        "detail": "Eligible scope for California Facebook feed mobile iOS users."
+      },
+      {
+        "source_id": "ad_195",
+        "detail": "Winning ad variant delivering 93 qualifying outcomes at an $8.34 cost per outcome."
+      },
+      {
+        "source_id": "ad_194",
+        "detail": "Alternative ad variant delivering 69 qualifying outcomes at an $11.24 cost per outcome."
+      },
+      {
+        "source_id": "ab-test_456",
+        "detail": "Randomized pilot comparison between ad_194 and ad_195."
+      },
+      {
+        "source_id": "ad-limit_789",
+        "detail": "Signed trafficking handoff and max spend limit for ad_195."
+      },
+      {
+        "source_id": "video-segment_528",
+        "detail": "Video playback window metrics for ad_195 at timestamp 00:00-00:01.7."
+      }
+    ],
+    "rationale": "The California Fold8 team can renew the top-performing edit, ad_195, which achieved a confirmed cost per outcome of $8.34 and a return rate of 6.56% (well below the 10% limit). The team can fully utilize the observed performance lift from ad_195 over ad_194 (which had an $11.24 cost per outcome). The full $160 budget is allocated to ad_195 under scope_1303 in accordance with active ad limits and placement guidelines. A follow-up test should isolate the opening hook by testing an early product demonstration timestamp to further optimize retention and conversion."
+  }
+}

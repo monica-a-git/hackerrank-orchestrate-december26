@@ -1,0 +1,301 @@
+{
+  "case_id": "case_541",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "summary": "GitHub · Get more teams to complete a first GitHub Copilot app workflow"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_541",
+        "as_of": "2026-11-14"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_541",
+        "as_of": "2026-11-14",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_541",
+        "as_of": "2026-11-14"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_30",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_541",
+        "ad_id": "ad_139"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_541",
+        "ad_id": "ad_140"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_541",
+        "ad_id": "ad_141"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_541",
+        "ad_id": "ad_142"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_541",
+        "ad_id": "ad_187"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_541",
+        "ad_id": "ad_202"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_541",
+        "ad_id": "ad_203"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 14177,
+      "cached_input_tokens": 2033,
+      "output_tokens": 1331,
+      "thinking_tokens": 0,
+      "latency_ms": 3601.92,
+      "estimated_standard_cost_usd": 0.00179763,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_541",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_250"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_250"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 276
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 65
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_250"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 11.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 270
+        },
+        "spend_usd": 255.5,
+        "qualifying_outcomes": 30
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_187",
+        "element": "Opening line / copy framing",
+        "proposed_change": "Remove the unlinked returning-roster retry invitation and isolate the opening hook by ensuring subject keys and installation eligibility checks are properly joined.",
+        "reference": "ab-test_541",
+        "reason": "The existing test is inconclusive because the retry invitation used an unlinked roster of returning practice workspaces whose completion IDs could not be joined back to original subject keys.",
+        "source_id": "ab-test_541"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_541",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening-line caption added to the treatment variant"
+        ],
+        "held_fixed": [
+          "Offer and CTA",
+          "Same media and original body copy",
+          "Same market, channel, and delivery dates"
+        ],
+        "finding": "Arm 01 (ad_139) achieved a confirmed primary cost per outcome of $6.55 and a secondary failure rate of 10.87%. Arm 02 (ad_187) achieved $3.55 pooled across scopes with a 10.48% failure rate, but the test is inconclusive due to confounding from unlinked retry rosters whose accounts do not share first-install eligibility checks.",
+        "decision_rule": "Switch spend to the treatment ad variant only if a properly isolated A/B test confirms superior verified completion without roster confounding.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_541",
+        "detail": "Client request and parameters for the Northeast GitHub exercise."
+      },
+      {
+        "source_id": "campaign_30",
+        "detail": "Campaign brief outlining objectives, success criteria, and budget limits."
+      },
+      {
+        "source_id": "scope_250",
+        "detail": "Eligible scope for the US Northeast cohort on mobile iOS."
+      },
+      {
+        "source_id": "ab-test_541",
+        "detail": "A/B comparison results and confounding notes for the opening-line experiment."
+      },
+      {
+        "source_id": "delivery_711",
+        "detail": "Delivery metrics and performance for ad_139 in scope_250."
+      },
+      {
+        "source_id": "delivery_712",
+        "detail": "Delivery metrics and performance for ad_187 in scope_250."
+      }
+    ],
+    "rationale": "The opening-line experiment is inconclusive because the treatment delivery utilized an unlinked roster of returning practice workspaces that confounded first-install eligibility tracking. As a result, the new opening line does not reliably improve verified completion for this cohort. To fix the design, future tests must maintain strict subject key tracking and consistent eligibility checks across all arms. Funding is allocated entirely to incumbent ad_139 ($130) within scope_250 based on proven baseline performance."
+  }
+}

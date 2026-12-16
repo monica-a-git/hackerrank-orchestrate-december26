@@ -1,0 +1,254 @@
+{
+  "case_id": "case_55",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "summary": "NVIDIA · Get infrastructure teams to download the AI factory guide"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_55",
+        "as_of": "2026-08-19"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_55",
+        "as_of": "2026-08-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_55",
+        "as_of": "2026-08-19"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_10",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_55",
+        "ad_id": "ad_46"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_55",
+        "ad_id": "ad_47"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.8-flash",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.8-flash",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        }
+      ],
+      "input_tokens": 7345,
+      "cached_input_tokens": 0,
+      "output_tokens": 1456,
+      "thinking_tokens": 0,
+      "latency_ms": 40965.62,
+      "estimated_standard_cost_usd": 0.0058435,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_55",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 725
+        },
+        "spend_usd": 266.9,
+        "qualifying_outcomes": 0
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 565
+        },
+        "spend_usd": 316.95,
+        "qualifying_outcomes": 60
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "call to action button and primary copy hook",
+        "proposed_change": "Update call to action from generic 'Learn more' to direct 'Download' and align copy with capacity/ROI framing.",
+        "reference": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "reason": "ad_46 generated zero qualifying downloads in delivery_828 despite 725 form submissions, whereas ad_47 with 'Download' CTA achieved 60 confirmed downloads.",
+        "source_id": "ad_46"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_46_control",
+          "ad_46_revised_cta"
+        ],
+        "varied": [
+          "CTA button label ('Learn more' vs 'Download') and primary copy hook"
+        ],
+        "held_fixed": [
+          "Audience scope (scope_338), creative imagery, landing page destination, and spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Adopt revised creative if cost per unique confirmed AI factory guide download is lower than control while failed guide delivery rate remains <= 8.0%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_55",
+        "detail": "Client request and account note regarding follow-up creative test condition for ad_46."
+      },
+      {
+        "source_id": "scope_338",
+        "detail": "Eligible scope for Northeast mobile iOS infrastructure teams with $120 max spend."
+      },
+      {
+        "source_id": "ad-limit_72",
+        "detail": "Approved spend cap of $60 for ad_47 in scope_338."
+      },
+      {
+        "source_id": "outcome-report_1661",
+        "detail": "Reconciled final report showing 0 unique confirmed downloads for ad_46 on delivery_828."
+      },
+      {
+        "source_id": "outcome-report_1659",
+        "detail": "Confirmed report of 60 unique confirmed downloads for ad_47 on delivery_829."
+      },
+      {
+        "source_id": "secondary-report_897",
+        "detail": "Confirmed failed guide delivery rate of 5.52% for ad_46 meeting <= 8.0% limit."
+      },
+      {
+        "source_id": "secondary-report_898",
+        "detail": "Confirmed failed guide delivery rate of 5.31% for ad_47 meeting <= 8.0% limit."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Creative details for ad_46 featuring 'Learn more' CTA."
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Creative details for ad_47 featuring 'Download' CTA and $5.28 CPO."
+      }
+    ],
+    "rationale": "We commit $60.00 to ad_47 in scope_338, which is its active approved spend limit under ad-limit_72, delivering a confirmed $5.28 cost per download while meeting the secondary failure threshold at 5.31%. ad_46 cannot receive funding because its settled qualifying outcomes count is 0 (delivery_828), leaving cost_per_outcome unavailable. Because the settled cohort for ad_46 is confirmed at exactly zero outcomes, the account condition is satisfied to recommend a follow-up creative test revising its copy and CTA, leaving $60.00 unallocated."
+  }
+}

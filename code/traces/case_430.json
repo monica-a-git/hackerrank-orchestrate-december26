@@ -1,0 +1,248 @@
+{
+  "case_id": "case_430",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_15"
+      },
+      "summary": "Red Bull · Get Red Bull into the festive shop"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_430",
+        "as_of": "2026-12-17"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_430",
+        "as_of": "2026-12-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_430",
+        "as_of": "2026-12-17"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_15",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_430",
+        "ad_id": "ad_67"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_430",
+        "ad_id": "ad_68"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8886,
+      "cached_input_tokens": 0,
+      "output_tokens": 1305,
+      "thinking_tokens": 0,
+      "latency_ms": 3010.96,
+      "estimated_standard_cost_usd": 0.0014106,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_430",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_913"
+        },
+        "allocation_usd": 72.0
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_914"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 38.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_913"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 602
+        },
+        "spend_usd": 1076.18,
+        "qualifying_outcomes": 224
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_913"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 550
+        },
+        "spend_usd": 1076.18,
+        "qualifying_outcomes": 140
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_914"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 663
+        },
+        "spend_usd": 1143.38,
+        "qualifying_outcomes": 98
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_430",
+        "detail": "Client request and budget parameters."
+      },
+      {
+        "source_id": "campaign_15",
+        "detail": "Campaign brief outlining primary and secondary metrics."
+      },
+      {
+        "source_id": "scope_913",
+        "detail": "Greater London scope configuration and max spend."
+      },
+      {
+        "source_id": "scope_914",
+        "detail": "West Midlands scope configuration and max spend."
+      },
+      {
+        "source_id": "delivery_1713",
+        "detail": "Ad 67 performance in Greater London with cost per outcome of $4.80."
+      },
+      {
+        "source_id": "delivery_1714",
+        "detail": "Ad 68 performance in Greater London."
+      },
+      {
+        "source_id": "delivery_1715",
+        "detail": "Ad 68 performance in West Midlands."
+      },
+      {
+        "source_id": "ad-limit_338",
+        "detail": "Placement approval limit for Ad 67 in Greater London."
+      },
+      {
+        "source_id": "ad-limit_339",
+        "detail": "Placement approval limit for Ad 68 in Greater London."
+      }
+    ],
+    "rationale": "Ad 67 is the superior creative variant in Greater London (scope_913) with a lower cost per fulfilled multipack order ($4.80 vs. $7.69 for Ad 68) and meets all stock-related cancellation rate guardrails. We allocate the maximum available spend of $72.00 to Ad 67 in scope_913 and $35.00 to Ad 68 in West Midlands (scope_914), leaving $38.00 unallocated from the total $145.00 budget."
+  }
+}

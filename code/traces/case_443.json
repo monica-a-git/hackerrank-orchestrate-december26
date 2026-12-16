@@ -1,0 +1,229 @@
+{
+  "case_id": "case_443",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "summary": "DraftKings · Get football fans through their first app session"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_443",
+        "as_of": "2026-09-16"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_443",
+        "as_of": "2026-09-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_443",
+        "as_of": "2026-09-16"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_14",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_443",
+        "ad_id": "ad_63"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_443",
+        "ad_id": "ad_64"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 7776,
+      "cached_input_tokens": 0,
+      "output_tokens": 1069,
+      "thinking_tokens": 0,
+      "latency_ms": 3260.14,
+      "estimated_standard_cost_usd": 0.0012052,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8909,
+      "cached_input_tokens": 2025,
+      "output_tokens": 1059,
+      "thinking_tokens": 0,
+      "latency_ms": 2808.04,
+      "estimated_standard_cost_usd": 0.00116263,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Invalid JSON output: Expecting ',' delimiter: line 50 column 10 (char 1101)"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_443",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_923"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_923"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 708
+        },
+        "spend_usd": 986.15,
+        "qualifying_outcomes": 231
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_924"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 936
+        },
+        "spend_usd": 986.15,
+        "qualifying_outcomes": 165
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_443",
+        "detail": "Client request specifying USD 140 budget and objective for eligible first app opens."
+      },
+      {
+        "source_id": "scope_923",
+        "detail": "Scope 923 targeting iOS users in designated area A with a max spend of USD 140."
+      },
+      {
+        "source_id": "scope_924",
+        "detail": "Scope 924 targeting Android users in designated area B with a max spend of USD 70."
+      },
+      {
+        "source_id": "ad-limit_347",
+        "detail": "Active operations approval for ad_63 in scope_923 with an effective limit of USD 140."
+      },
+      {
+        "source_id": "ad-limit_349",
+        "detail": "Active local backup capacity limit for ad_64 in scope_924 with USD 70 max spend."
+      },
+      {
+        "source_id": "delivery_1725",
+        "detail": "Historical delivery for ad_63 yielding a confirmed cost per outcome of $4.27 and 2.54% eligibility rejection rate."
+      },
+      {
+        "source_id": "delivery_1726",
+        "detail": "Historical delivery for ad_64 yielding a confirmed cost per outcome of $5.98 and 1.92% eligibility rejection rate."
+      }
+    ],
+    "rationale": "Based on the client request and active spending limits, a total budget of USD 140 is allocated entirely to ad_63 in scope_923, which achieves a superior cost per qualifying outcome of $4.27 compared to ad_64 ($5.98). Scope_924's ad_64 is constrained by a $70 cap, and the higher-performing iOS placement (ad_63) fully absorbs the remaining available budget up to its $140 active limit. Both candidates meet the secondary limit threshold for install eligibility rejection rate."
+  }
+}

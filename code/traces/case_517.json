@@ -1,0 +1,204 @@
+{
+  "case_id": "case_517",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_07"
+      },
+      "summary": "DailyObjects · Sell the Stack Leatherette case"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_517",
+        "as_of": "2026-05-17"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_517",
+        "as_of": "2026-05-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_517",
+        "as_of": "2026-05-17"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_07",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_517",
+        "ad_id": "ad_33"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_517",
+        "ad_id": "ad_34"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 8932,
+      "cached_input_tokens": 2025,
+      "output_tokens": 1048,
+      "thinking_tokens": 0,
+      "latency_ms": 2939.16,
+      "estimated_standard_cost_usd": 0.00116053,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_517",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 297
+        },
+        "spend_usd": 658.62,
+        "qualifying_outcomes": 180
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 396
+        },
+        "spend_usd": 658.62,
+        "qualifying_outcomes": 144
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_517",
+        "detail": "Client request and parameters for case 517."
+      },
+      {
+        "source_id": "delivery_2303",
+        "detail": "Past campaign report delivery_2304 reference extract / delivery_2303 historical benchmark showing strong cost_per_outcome of 2.87 USD and return rate 7.48%."
+      },
+      {
+        "source_id": "delivery_2304",
+        "detail": "Delivery extract 2304 for scope_1327 which is ineligible and has unavailable metrics."
+      },
+      {
+        "source_id": "delivery_2301",
+        "detail": "Active eligible delivery for ad_33 in scope_1328 with cost_per_outcome 3.66 USD and return rate 6.06%."
+      },
+      {
+        "source_id": "delivery_2302",
+        "detail": "Active eligible delivery for ad_34 in scope_1328 with cost_per_outcome 4.57 USD and return rate 6.82%."
+      },
+      {
+        "source_id": "scope_1328",
+        "detail": "Eligible scope for Mumbai in active campaign delivery."
+      }
+    ],
+    "rationale": "The past campaign report (reference extract delivery_2304 / historical delivery_2303) demonstrates a strong and usable benchmark with a confirmed cost per retained eligible order of $2.87 and a return rate of 7.48%, which successfully meets the secondary threshold of <=10%. For current retained eligible case orders, spending should be allocated entirely to ad_33 under the eligible scope scope_1328, as it outperforms ad_34 with a lower cost per outcome ($3.66 vs $4.57) and well-controlled return rate (6.06%). The full $150 budget is allocated to ad_33 in scope_1328."
+  }
+}

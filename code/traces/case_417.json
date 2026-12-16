@@ -1,0 +1,196 @@
+{
+  "case_id": "case_417",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "summary": "Postman · Get more platform engineering guide downloads"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_417",
+        "as_of": "2026-02-22"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_417",
+        "as_of": "2026-02-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_417",
+        "as_of": "2026-02-22"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_05",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_417",
+        "ad_id": "ad_24"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_417",
+        "ad_id": "ad_25"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7125,
+      "cached_input_tokens": 0,
+      "output_tokens": 901,
+      "thinking_tokens": 0,
+      "latency_ms": 3517.21,
+      "estimated_standard_cost_usd": 0.0010729,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_417",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_540"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_540"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 250
+        },
+        "spend_usd": 335.84,
+        "qualifying_outcomes": 84
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_540"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 150
+        },
+        "spend_usd": 335.84,
+        "qualifying_outcomes": 64
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_417",
+        "detail": "Client request to allocate $140 budget to optimize unique confirmed intended guide downloads while capping the failed guide delivery rate at 8%."
+      },
+      {
+        "source_id": "scope_540",
+        "detail": "Eligible scope for API owners in the US (LinkedIn feed, mobile iOS, en-US)."
+      },
+      {
+        "source_id": "delivery_1136",
+        "detail": "Ad ad_24 achieved 84 qualifying outcomes with a cost per outcome of $4.00 and an 8.0% failed guide delivery rate."
+      },
+      {
+        "source_id": "delivery_1137",
+        "detail": "Ad ad_25 achieved 64 qualifying outcomes with a cost per outcome of $5.25 and a 6.0% failed guide delivery rate."
+      }
+    ],
+    "rationale": "Ad ad_24 is selected to receive the entire $140 budget because it delivers a superior cost per outcome ($4.00 per unique confirmed guide download) compared to ad_25 ($5.25), while successfully meeting the secondary guardrail requirement of a failed guide delivery rate at or below 8.0% (reporting exactly 8.0%). Ad_25 meets the secondary limit with 6.0%, but its higher cost per outcome makes ad_24 the more efficient choice."
+  }
+}

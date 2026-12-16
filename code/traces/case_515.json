@@ -1,0 +1,237 @@
+{
+  "case_id": "case_515",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "summary": "Amul · Bring people to a new Amul parlour"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_515",
+        "as_of": "2026-05-19"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_515",
+        "as_of": "2026-05-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_515",
+        "as_of": "2026-05-19"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_16",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_515",
+        "ad_id": "ad_71"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_515",
+        "ad_id": "ad_72"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 7525,
+      "cached_input_tokens": 0,
+      "output_tokens": 1277,
+      "thinking_tokens": 0,
+      "latency_ms": 3280.57,
+      "estimated_standard_cost_usd": 0.0012633,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_515",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1437"
+        },
+        "allocation_usd": 85.0
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1438"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1437"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 300
+        },
+        "spend_usd": 531.88,
+        "qualifying_outcomes": 104
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1438"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 132
+        },
+        "spend_usd": 531.88,
+        "qualifying_outcomes": 80
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "copy and headline framing",
+        "proposed_change": "Show the correct parlour name first in the headline to evaluate whether it reduces location errors and invalid campaign code rates.",
+        "reference": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "reason": "Addresses the draft creative question of whether showing the correct parlour name first reduces location errors.",
+        "source_id": "ad_71"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control: Standard parlour name placement",
+          "Variant: Correct parlour name shown first"
+        ],
+        "varied": [
+          "Parlour name position in headline and copy"
+        ],
+        "held_fixed": [
+          "Audience segment, geographic scope, offer, and media spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the variant if invalid_campaign_code_rate decreases below the control while maintaining or improving cost_per_outcome.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_515",
+        "detail": "Question details budget of $150 and shared cap parameters for ad_71 and ad_72."
+      },
+      {
+        "source_id": "ad-limit_598",
+        "detail": "Current active spend clearance for ad_72 is $85.0."
+      },
+      {
+        "source_id": "ad-limit_599",
+        "detail": "Current active spend clearance for ad_71 is $65.0."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Creative details for Nashik placement ad_71."
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Creative details for Parbhani placement ad_72."
+      }
+    ],
+    "rationale": "Under the current $150 budget and active ad spend clearance limits ($85 for ad_72 in scope_1437 and $65 for ad_71 in scope_1438), the full $150 is allocated entirely to support receipt-verified eligible in-store purchases across both placements ($85 to ad_72 and $65 to ad_71). The test addressing whether showing the correct parlour name first reduces location errors is currently awaiting approval and can be tested once resources permit."
+  }
+}

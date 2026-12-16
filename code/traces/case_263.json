@@ -1,0 +1,233 @@
+{
+  "case_id": "case_263",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "summary": "Fanout · Publish the first cross-post"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_263",
+        "as_of": "2026-04-07"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_263",
+        "as_of": "2026-04-07",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_263",
+        "as_of": "2026-04-07"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_13",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_263",
+        "ad_id": "ad_58"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_263",
+        "ad_id": "ad_61"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7172,
+      "cached_input_tokens": 0,
+      "output_tokens": 1207,
+      "thinking_tokens": 0,
+      "latency_ms": 3466.3,
+      "estimated_standard_cost_usd": 0.0012,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_263",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_459"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_459"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 252
+        },
+        "spend_usd": 265.16,
+        "qualifying_outcomes": null
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_459"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 356
+        },
+        "spend_usd": 314.84,
+        "qualifying_outcomes": 44
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_58",
+        "element": "copy and CTA preview framing",
+        "proposed_change": "Incorporate a concrete preview element and checklist framing to match the higher-performing variant structure.",
+        "reference": "ad_58",
+        "reason": "Current launch metrics for ad_58 are pending settlement with a disappointing initial cohort trajectory.",
+        "source_id": "ad_58"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (ad_58 current copy)",
+          "Variant (ad_58 with preview/checklist framing)"
+        ],
+        "varied": [
+          "Ad copy and preview messaging"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Platform",
+          "Placement",
+          "Budget"
+        ],
+        "finding": "Pending cohort outcomes for ad_58 indicate a settled count of zero currently, meeting the condition to recommend a follow-up creative test.",
+        "decision_rule": "Switch to the variant if cost per qualifying first cross-post improves while keeping the two-channel publication failure rate at or below 12%.",
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 68,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_263",
+        "detail": "Client request and account notes regarding ad_58 creative revision and test conditions."
+      },
+      {
+        "source_id": "campaign_13",
+        "detail": "Campaign brief details and rules for first cross-post success criteria."
+      },
+      {
+        "source_id": "delivery_1013",
+        "detail": "Delivery and pending outcome metrics for ad_58."
+      },
+      {
+        "source_id": "delivery_1014",
+        "detail": "Confirmed delivery metrics for ad_61."
+      },
+      {
+        "source_id": "ad-limit_99",
+        "detail": "Approved spending ceiling of $67.00 for ad_61."
+      }
+    ],
+    "rationale": "We can commit $67.00 to ad_61 under its active delivery ceiling, leaving $68.00 unallocated from the $135.00 budget. For ad_58, the current cohort has a settled count of zero qualifying outcomes (pending final review), fulfilling the account note condition to recommend a follow-up creative test. We propose testing a revised copy framing for ad_58 while keeping other parameters fixed, which fits comfortably within our unallocated testing allowance."
+  }
+}

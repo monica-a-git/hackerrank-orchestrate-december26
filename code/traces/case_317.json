@@ -1,0 +1,270 @@
+{
+  "case_id": "case_317",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "summary": "AT&T · Switch the whole household"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_317",
+        "as_of": "2026-03-14"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_317",
+        "as_of": "2026-03-14",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_317",
+        "as_of": "2026-03-14"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_06",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_317",
+        "ad_id": "ad_151"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_317",
+        "ad_id": "ad_28"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_317",
+        "ad_id": "ad_29"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9016,
+      "cached_input_tokens": 0,
+      "output_tokens": 1598,
+      "thinking_tokens": 0,
+      "latency_ms": 4082.35,
+      "estimated_standard_cost_usd": 0.0015408,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_317",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 504
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 108
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 280
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 52
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_151",
+        "element": "ad copy opening line",
+        "proposed_change": "Maintain the winning opening line 'Check all four devices before you start switching your household.' across other regional campaigns targeting multi-line switchers.",
+        "reference": "Check all four devices before you start switching your household.",
+        "reason": "A/B test ab-test_317 demonstrated that adding this proactive device check opening line reduced cost per qualifying outcome from $9.15 (ad_28) to $4.40 (ad_151) while keeping transfer failure rates well below the 10% limit.",
+        "source_id": "ad_151"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_317",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening line to existing ad copy ('Check all four devices before you start switching your household.')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm 2 (ad_151) achieved 108 qualifying outcomes at a confirmed cost per outcome of $4.40 and secondary number transfer failure rate of 8.73% (meeting the <= 10% limit), outperforming Arm 1 (ad_28, control), which achieved 52 qualifying outcomes at $9.15 per outcome and 8.57% transfer failure rate. This isolates the positive impact of the creative copy edit.",
+        "decision_rule": "Select the creative variant yielding the lowest confirmed cost per qualifying outcome while maintaining secondary transfer failure rate <= 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_317",
+        "detail": "Client request parameters and budget constraints for case_317."
+      },
+      {
+        "source_id": "campaign_06",
+        "detail": "Campaign brief defining objectives, success criteria, and success event for AT&T household switching."
+      },
+      {
+        "source_id": "scope_148",
+        "detail": "Eligible scope for Dallas–Fort Worth Instagram feed targeting."
+      },
+      {
+        "source_id": "delivery_555",
+        "detail": "Control delivery metrics for ad_28."
+      },
+      {
+        "source_id": "delivery_556",
+        "detail": "Treatment delivery metrics for ad_151."
+      },
+      {
+        "source_id": "ab-test_317",
+        "detail": "A/B test comparison isolating the creative edit between ad_28 and ad_151."
+      },
+      {
+        "source_id": "ad_151",
+        "detail": "Winning ad variant with the verified creative edit."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Control ad variant."
+      },
+      {
+        "source_id": "secondary-report_645",
+        "detail": "Confirmed secondary transfer failure rate for ad_28."
+      },
+      {
+        "source_id": "secondary-report_646",
+        "detail": "Confirmed secondary transfer failure rate for ad_151."
+      }
+    ],
+    "rationale": "We can claim that adding the proactive device-check opening line ('Check all four devices before you start switching your household.') successfully improved household switching performance, reducing cost per qualifying outcome from $9.15 (control ad_28) down to $4.40 (treatment ad_151) while keeping the number transfer failure rate safely below the 10% limit (8.73%). This creative edit can be repeated across similar regional multi-line switcher campaigns in Dallas–Fort Worth and comparable markets. Following the baseline allocation rules, the full $145 budget is allocated to the top-performing variant ad_151 in scope_148."
+  }
+}

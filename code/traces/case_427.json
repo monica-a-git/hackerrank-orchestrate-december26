@@ -1,0 +1,295 @@
+{
+  "case_id": "case_427",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "summary": "Cursor · Get developers to review their first Cursor agent change"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_427",
+        "as_of": "2026-10-09"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_427",
+        "as_of": "2026-10-09",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_427",
+        "as_of": "2026-10-09"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_29",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_427",
+        "ad_id": "ad_135"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_427",
+        "ad_id": "ad_136"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_427",
+        "ad_id": "ad_185"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10170,
+      "cached_input_tokens": 0,
+      "output_tokens": 1737,
+      "thinking_tokens": 0,
+      "latency_ms": 4297.41,
+      "estimated_standard_cost_usd": 0.0017118,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 11995,
+      "cached_input_tokens": 0,
+      "output_tokens": 1733,
+      "thinking_tokens": 0,
+      "latency_ms": 3635.94,
+      "estimated_standard_cost_usd": 0.0018927,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "decision_metrics (ad_185, scope_244) secondary.name='first_winning_secondary_metric_or_failure_rate' != secondary_metric 'first_exercise_test_failure_rate'"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_427",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_185",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 309
+        },
+        "spend_usd": 212.49,
+        "qualifying_outcomes": 36
+      },
+      {
+        "ad_variant_id": "ad_185",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 276
+        },
+        "spend_usd": 212.49,
+        "qualifying_outcomes": 78
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_185",
+        "element": "Opening copy line",
+        "proposed_change": "Claim and repeat the successful creative edit (“Run the starter tests before submitting your first agent-change review.”) that improved first submitted reviews while maintaining a failure rate of 10.87%.",
+        "reference": "Run the starter tests before submitting your first agent-change review.",
+        "reason": "Controlled A/B testing (ab-test_427) confirms that adding this specific opening line to the treatment ad (ad_185) significantly improved primary performance (cost per outcome dropping from $5.90 to $2.72) while keeping the secondary failure rate well below the 12% limit.",
+        "source_id": "ad_185"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_427",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy (\"Run the starter tests before submitting your first agent-change review.\")"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_185) achieved 78 qualifying outcomes at a confirmed cost per outcome of $2.72 and a secondary first_exercise_test_failure_rate of 10.87% (numerator 30, denominator 276, meeting the <=12% limit), outperforming control Arm A (ad_135) which had a cost per outcome of $5.90 and a failure rate of 10.68% (numerator 33, denominator 309). Isolation is maintained as only the opening copy line varied under identical conditions.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_427",
+        "detail": "Client request and parameters for campaign budget allocation."
+      },
+      {
+        "source_id": "campaign_29",
+        "detail": "Campaign brief defining objectives, success criteria, and budget parameters."
+      },
+      {
+        "source_id": "scope_244",
+        "detail": "Active US Northeast LinkedIn scope with $125 max spend cap."
+      },
+      {
+        "source_id": "scope_245",
+        "detail": "Ineligible US West Coast scope."
+      },
+      {
+        "source_id": "delivery_701",
+        "detail": "Control delivery metrics for ad_135 ($212.49 spend, 36 outcomes, $5.90 CPO)."
+      },
+      {
+        "source_id": "delivery_702",
+        "detail": "Treatment delivery metrics for ad_185 ($212.49 spend, 78 outcomes, $2.72 CPO)."
+      },
+      {
+        "source_id": "secondary-report_799",
+        "detail": "Secondary failure rate report for ad_135 (10.68%, 33/309)."
+      },
+      {
+        "source_id": "secondary-report_800",
+        "detail": "Secondary failure rate report for ad_185 (10.87%, 30/276)."
+      },
+      {
+        "source_id": "ab-test_427",
+        "detail": "Completed A/B test isolating the creative edit between ad_135 and ad_185."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Control ad copy and asset details."
+      },
+      {
+        "source_id": "ad_185",
+        "detail": "Winning treatment ad copy including the successful opening line."
+      }
+    ],
+    "rationale": "We can claim that adding the specific opening line ('Run the starter tests before submitting your first agent-change review.') successfully improved first submitted reviews while maintaining the failure rate comfortably below the 12% limit, as confirmed by A/B test ab-test_427. Treatment ad ad_185 achieved a superior cost per outcome ($2.72 vs $5.90) compared to control ad ad_135 while satisfying the secondary threshold (10.87% failure rate, meeting the <=12% limit). Consequently, the entire available budget of $125.00 for scope_244 is allocated to winning ad ad_185, leaving $0.00 unallocated."
+  }
+}

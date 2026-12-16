@@ -1,0 +1,262 @@
+{
+  "case_id": "case_437",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-08",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_27"
+      },
+      "summary": "Hershey’s · Sell the new HERSHEY’S Creme Bars"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_437",
+        "as_of": "2026-05-08"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_437",
+        "as_of": "2026-05-08",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_437",
+        "as_of": "2026-05-08"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_27",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_437",
+        "ad_id": "ad_127"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_437",
+        "ad_id": "ad_128"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_437",
+        "ad_id": "ad_183"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 9556,
+      "cached_input_tokens": 0,
+      "output_tokens": 1564,
+      "thinking_tokens": 0,
+      "latency_ms": 3907.99,
+      "estimated_standard_cost_usd": 0.0015812,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_437",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_237"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_237"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 728
+        },
+        "spend_usd": 652.88,
+        "qualifying_outcomes": 112
+      },
+      {
+        "ad_variant_id": "ad_183",
+        "scope": {
+          "scope_id": "scope_237"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 798
+        },
+        "spend_usd": 652.88,
+        "qualifying_outcomes": 184
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_183",
+        "element": "ad_copy",
+        "proposed_change": "Keep the opening line addition ('Look for the Affogato Creme Bar in your retailer’s current stock.') but wait for settlement of the substitution rate window.",
+        "reference": "Look for the Affogato Creme Bar in your retailer’s current stock.",
+        "reason": "Arm B (ad_183) achieves a lower cost per outcome ($3.55) but its secondary substitution rate metric is currently pending settlement until 2026-05-13.",
+        "source_id": "ad_183"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_437",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the ad copy ('Look for the Affogato Creme Bar in your retailer’s current stock.')"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm A (ad_127) achieved a confirmed cost per outcome of $5.83 and a confirmed secondary substitution rate of 8.79% (meeting the <=10% limit). Arm B (ad_183) achieved a lower cost per outcome of $3.55, but its secondary substitution rate is pending settlement until 2026-05-13, which is past the decision deadline of 2026-05-12.",
+        "decision_rule": "Switch to Arm B (ad_183) if and only if its secondary substitution rate confirms at <= 10.0% upon window settlement.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_437",
+        "detail": "Client question and constraints including the decision deadline of 2026-05-12."
+      },
+      {
+        "source_id": "campaign_27",
+        "detail": "Campaign brief for Hershey's Creme Bars specifying success criteria and total budget."
+      },
+      {
+        "source_id": "scope_237",
+        "detail": "Eligible scope in Northeast US with a max spend of $160.0."
+      },
+      {
+        "source_id": "delivery_690",
+        "detail": "Control delivery data for ad_127 showing confirmed metrics and meeting secondary limit."
+      },
+      {
+        "source_id": "delivery_691",
+        "detail": "Treatment delivery data for ad_183 showing lower cost per outcome but pending secondary metrics."
+      },
+      {
+        "source_id": "ab-test_437",
+        "detail": "A/B test report comparing ad_127 and ad_183 in the Northeast."
+      },
+      {
+        "source_id": "secondary-report_787",
+        "detail": "Confirmed secondary report for ad_127."
+      },
+      {
+        "source_id": "secondary-report_788",
+        "detail": "Pending secondary report for ad_183 settling on 2026-05-13."
+      }
+    ],
+    "rationale": "The team cannot fully apply and roll out the proposed creative edit (ad_183) in the Northeast before the next flight because its secondary substitution rate metric is pending settlement until 2026-05-13, which falls after the required decision deadline of 2026-05-12. Per strict domain rules, an ad with a pending secondary metric cannot be funded or fully approved for scaling. Therefore, budget is allocated to the proven control ad (ad_127) which successfully meets all guardrails and confirmation criteria."
+  }
+}

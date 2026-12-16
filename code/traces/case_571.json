@@ -1,0 +1,254 @@
+{
+  "case_id": "case_571",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "summary": "Cadbury · Secret Santa Postal Service"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_571",
+        "as_of": "2026-12-09"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_571",
+        "as_of": "2026-12-09",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_571",
+        "as_of": "2026-12-09"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_04",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_571",
+        "ad_id": "ad_20"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_571",
+        "ad_id": "ad_21"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_571",
+        "ad_id": "ad_23"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10727,
+      "cached_input_tokens": 2029,
+      "output_tokens": 1291,
+      "thinking_tokens": 0,
+      "latency_ms": 3786.69,
+      "estimated_standard_cost_usd": 0.00143692,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_571",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_628"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_628"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 670
+        },
+        "spend_usd": 444.6,
+        "qualifying_outcomes": 0
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_628"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 495
+        },
+        "spend_usd": 528.0,
+        "qualifying_outcomes": 60
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "hook and opening visual",
+        "proposed_change": "Revise the opening sequence to replace the postal booth blind-opening with a clearer direct-response gift-claim prompt and more prominent QR code display.",
+        "reference": "00:00-00:04",
+        "reason": "Ad_21 delivered zero confirmed claims despite significant spend, indicating weak initial engagement and conversion compared to ad_23.",
+        "source_id": "ad_21"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (ad_21 original)",
+          "Variant (ad_21 revised hook/CTA)"
+        ],
+        "varied": [
+          "Opening hook and visual framing"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer terms",
+          "Daily spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the revised creative if primary cost_per_outcome is confirmed and lower than ad_23 while secondary rejected_eligible_area_claim_rate <= 8.0%.",
+        "estimated_cost_usd": 150.0,
+        "available_for_test_usd": 68.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_571",
+        "detail": "Client question and constraints regarding ad_21 revision and gift claim criteria."
+      },
+      {
+        "source_id": "campaign_04",
+        "detail": "Campaign title, promotion close date, and success criteria."
+      },
+      {
+        "source_id": "scope_628",
+        "detail": "Greater London mobile iOS target scope for ad delivery."
+      },
+      {
+        "source_id": "ad-limit_123",
+        "detail": "Active spending ceiling of USD 67.0 for ad_23 on scope_628."
+      },
+      {
+        "source_id": "delivery_1272",
+        "detail": "Delivery record for ad_21 showing zero qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_1273",
+        "detail": "Delivery record for ad_23 showing 60 qualifying outcomes at USD 8.80 cost per outcome."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Creative inspection details for the postal booth video ad."
+      }
+    ],
+    "rationale": "Ad_21 achieved zero confirmed gift claims in its current cohort, satisfying the account condition to recommend a follow-up creative test for ad_21. We can commit USD 67 to ad_23 under its active spending limit, leaving USD 68 unallocated from the total USD 135 budget. The proposed follow-up test for ad_21 cannot be funded immediately because the estimated test cost exceeds the remaining unallocated budget."
+  }
+}

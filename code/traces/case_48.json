@@ -1,0 +1,270 @@
+{
+  "case_id": "case_48",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "summary": "Ramp · Get finance teams to attend a Ramp AI-spend demo"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_48",
+        "as_of": "2026-01-16"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_48",
+        "as_of": "2026-01-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_48",
+        "as_of": "2026-01-16"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_12",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_48",
+        "ad_id": "ad_160"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_48",
+        "ad_id": "ad_54"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_48",
+        "ad_id": "ad_55"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-4-hydrogen",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 8252,
+      "cached_input_tokens": 0,
+      "output_tokens": 1560,
+      "thinking_tokens": 947,
+      "latency_ms": 9267.55,
+      "estimated_standard_cost_usd": 0.0087431,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_48",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_160",
+        "scope": {
+          "scope_id": "scope_173"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_160",
+        "scope": {
+          "scope_id": "scope_173"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 125
+        },
+        "spend_usd": 342.36,
+        "qualifying_outcomes": 100
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_173"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 176
+        },
+        "spend_usd": 342.36,
+        "qualifying_outcomes": 44
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_48",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening copy line: 'See which team owns a charge before your next AI-spend review.'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "LinkedIn feed placement",
+          "Northeast region (scope_173)",
+          "Delivery date (2025-10-13)",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label ('Learn More')",
+          "Total arm spend ($342.36)"
+        ],
+        "finding": "arm_02 (ad_160) outperformed arm_01 (ad_54) with a cost per attended qualified demo of $3.42 (100 outcomes) vs $7.78 (44 outcomes), while both met the <=20% no-show rate limit (19.2%, 24/125 vs 18.75%, 33/176). Because all other variables were held fixed, the improvement is cleanly isolated to the added opening copy line.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_48",
+        "detail": "Budget is $130 with objective cost_per_outcome and secondary limit qualified_demo_no_show_rate <= 20%."
+      },
+      {
+        "source_id": "scope_173",
+        "detail": "Northeast LinkedIn feed scope is eligible with a $130.00 max spend cap."
+      },
+      {
+        "source_id": "scope_174",
+        "detail": "West Coast LinkedIn feed scope is ineligible (eligible=0) and cannot be funded or used to repeat the creative."
+      },
+      {
+        "source_id": "ab-test_48",
+        "detail": "Randomized test in scope_173 isolating the added opening line in ad_160 against control ad_54."
+      },
+      {
+        "source_id": "ad_160",
+        "detail": "Treatment ad with the added opening line 'See which team owns a charge before your next AI-spend review.'."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Control ad sharing the same image, body copy, and 'Learn More' CTA without the opening line."
+      },
+      {
+        "source_id": "outcome-report_1244",
+        "detail": "Confirmed 100 attended qualified demos for ad_160 (delivery_594)."
+      },
+      {
+        "source_id": "secondary-report_686",
+        "detail": "Confirmed 19.2% no-show rate (24/125) for ad_160, passing the <=20% limit."
+      },
+      {
+        "source_id": "outcome-report_1242",
+        "detail": "Confirmed 44 attended qualified demos for ad_54 (delivery_593)."
+      },
+      {
+        "source_id": "secondary-report_685",
+        "detail": "Confirmed 18.75% no-show rate (33/176) for ad_54, passing the <=20% limit."
+      }
+    ],
+    "rationale": "We can claim that adding the opening line ('See which team owns a charge before your next AI-spend review.') caused the improvement in attended qualified demos, as ab-test_48 isolated this single edit while holding audience, placement, media, CTA, and spend ($342.36) fixed—cutting cost per attended demo from $7.78 (44 outcomes) to $3.42 (100 outcomes) while maintaining a passing no-show rate (19.2% <= 20%). We allocate the full $130 budget to ad_160 in scope_173 (Northeast), which is the only eligible scope; we cannot repeat it in West Coast (scope_174) because that scope is currently ineligible."
+  }
+}

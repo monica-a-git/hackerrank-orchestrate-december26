@@ -1,0 +1,221 @@
+{
+  "case_id": "case_307",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "summary": "Samsung · Make the Galaxy switch feel easier"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_307",
+        "as_of": "2026-03-26"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_307",
+        "as_of": "2026-03-26",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_307",
+        "as_of": "2026-03-26"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_09",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_307",
+        "ad_id": "ad_41"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_307",
+        "ad_id": "ad_42"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_307",
+        "ad_id": "ad_44"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 11812,
+      "cached_input_tokens": 0,
+      "output_tokens": 1175,
+      "thinking_tokens": 0,
+      "latency_ms": 3027.84,
+      "estimated_standard_cost_usd": 0.0016512,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_307",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 85,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 190,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 81,
+          "denominator": 1062
+        },
+        "spend_usd": 1041.5,
+        "qualifying_outcomes": 190
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 130,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 810
+        },
+        "spend_usd": 1041.5,
+        "qualifying_outcomes": 130
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_307",
+        "detail": "Client request to choose one of two fixed media bookings, estimate kept orders, and book at most one complete block with no partial blocks."
+      },
+      {
+        "source_id": "ad-limit_716",
+        "detail": "Signed indivisible booking quote for ad_41 in scope_480 totaling $75."
+      },
+      {
+        "source_id": "ad-limit_718",
+        "detail": "Signed indivisible booking quote for ad_42 in scope_480 totaling $151."
+      },
+      {
+        "source_id": "delivery_1045",
+        "detail": "Historical spend ($1041.50) and qualifying outcomes (190) for ad_41."
+      },
+      {
+        "source_id": "delivery_1046",
+        "detail": "Historical spend ($1041.50) and qualifying outcomes (130) for ad_42."
+      },
+      {
+        "source_id": "secondary-report_1114",
+        "detail": "Confirmed return rate of 7.63% for ad_41, meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_1115",
+        "detail": "Confirmed return rate of 7.41% for ad_42, meeting the <=10% limit."
+      }
+    ],
+    "rationale": "To maximize retained switcher household orders under the California Fold8 booking constraints, we evaluate the two available fixed media bookings. Ad ad_41 requires an indivisible block quote of $75 and delivered 190 qualifying outcomes on $1,041.50 of historical spend, yielding a projected 13 outcomes (floor(75 / 1041.50 * 190) = 13) with a confirmed return rate of 7.63% (meeting the <=10% limit). Ad ad_42 requires an indivisible block quote of $151 and delivered 130 qualifying outcomes on $1,041.50, yielding a projected 18 outcomes (floor(151 / 1041.50 * 130) = 18) with a confirmed return rate of 7.41%. Choosing the more efficient ad block per dollar or choosing ad_41 fits the remaining budget of $160 (allocating exactly $75 for ad_41 and leaving $85 unallocated since blocks cannot be split partially)."
+  }
+}

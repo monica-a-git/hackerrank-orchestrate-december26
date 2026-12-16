@@ -1,0 +1,279 @@
+{
+  "case_id": "case_93",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-06",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "summary": "Apple · Get more shoppers to price a phone trade-in"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_93",
+        "as_of": "2026-11-06"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_93",
+        "as_of": "2026-11-06",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_93",
+        "as_of": "2026-11-06"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_08",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_93",
+        "ad_id": "ad_214"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_93",
+        "ad_id": "ad_215"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_93",
+        "ad_id": "ad_40"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 9844,
+      "cached_input_tokens": 0,
+      "output_tokens": 1723,
+      "thinking_tokens": 0,
+      "latency_ms": 4420.07,
+      "estimated_standard_cost_usd": 0.0016736,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_93",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_214",
+        "scope": {
+          "scope_id": "scope_1108"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_214",
+        "scope": {
+          "scope_id": "scope_1108"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 504
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 74
+      },
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1108"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 536
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 100
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_214",
+        "element": "visual asset / device render color finish",
+        "proposed_change": "Test incorporating the approved dark device hero styling while isolating copy framing variations against the current black phone render.",
+        "reference": "media/apple/android-trade-in-1059952120380116.jpg",
+        "reason": "Active ad limits specify that only the dark device hero version is cleared under the signed inventory handoff for this reservation, requiring full compliance with the media as served.",
+        "source_id": "ad_214"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_93",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Creative presentation and device color finish (ad_214 dark render vs ad_215 white/silver render)"
+        ],
+        "held_fixed": [
+          "Same eligible randomized Android audience in California, placement, delivery dates, qualifying cohort, offer, destination, and CTA."
+        ],
+        "finding": "Arm 02 (ad_215) achieved a lower cost per qualifying outcome ($7.04 vs $9.51) and higher qualifying outcomes (100 vs 74) while both arms met the invalid estimate rate secondary limit <= 8% (4.76% and 5.97% respectively). However, active inventory handoff limits explicitly cleared only the dark device hero (ad_214) for this specific slot.",
+        "decision_rule": "",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_control",
+          "arm_02_treatment"
+        ],
+        "varied": [
+          "CTA button micro-copy or secondary headline framing"
+        ],
+        "held_fixed": [
+          "Approved dark device hero visual asset (ad_214), California Android audience, placement, offer, and destination."
+        ],
+        "finding": "",
+        "decision_rule": "Switch rollout preference to the treatment arm if cost_per_outcome decreases by >= 5% while invalid_estimate_rate remains <= 8%.",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_93",
+        "detail": "Client request and parameters for California trade-in campaign."
+      },
+      {
+        "source_id": "campaign_08",
+        "detail": "Campaign brief for trade-in estimate acquisition."
+      },
+      {
+        "source_id": "scope_1108",
+        "detail": "California Android Facebook feed scope."
+      },
+      {
+        "source_id": "ad-limit_903",
+        "detail": "Active ad limit restricting ad_214 to the approved dark device hero."
+      },
+      {
+        "source_id": "ad-limit_904",
+        "detail": "Active ad limit restricting ad_215 inventory handoff compliance."
+      },
+      {
+        "source_id": "ab-test_93",
+        "detail": "Completed pilot A/B test comparing ad_214 and ad_215."
+      },
+      {
+        "source_id": "delivery_1998",
+        "detail": "Delivery and performance record for ad_214."
+      },
+      {
+        "source_id": "delivery_1999",
+        "detail": "Delivery and performance record for ad_215."
+      },
+      {
+        "source_id": "ad_214",
+        "detail": "Black conceptual smartphone render visual inspection."
+      }
+    ],
+    "rationale": "The California trade-in placement (scope_1108) was evaluated under campaign inventory rules. Although ad_215 performed better in the past readout (ab-test_93) with a cost per outcome of $7.04 versus ad_214's $9.51, active ad limits (ad-limit_903 and ad-limit_904) stipulate that only the dark device hero version (ad_214) is cleared under the signed inventory handoff for this specific display reservation, while silver-device renders are unapproved. Consequently, the full $155 budget is allocated strictly to compliant variant ad_214. A controlled follow-up A/B test is proposed to optimize CTA micro-copy while keeping the approved dark device hero fixed."
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "case_id": "case_501",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "summary": "DraftKings · Get football fans through their first app session"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_501",
+        "as_of": "2026-09-18"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_501",
+        "as_of": "2026-09-18",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_501",
+        "as_of": "2026-09-18"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_14",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_501",
+        "ad_id": "ad_164"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_501",
+        "ad_id": "ad_63"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_501",
+        "ad_id": "ad_64"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8742,
+      "cached_input_tokens": 0,
+      "output_tokens": 1206,
+      "thinking_tokens": 0,
+      "latency_ms": 3477.22,
+      "estimated_standard_cost_usd": 0.0013566,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_501",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_181"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_181"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 321
+        },
+        "spend_usd": 516.84,
+        "qualifying_outcomes": 162
+      },
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_181"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 328
+        },
+        "spend_usd": 516.84,
+        "qualifying_outcomes": 78
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_501",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy (\"Eligible adults can open the fantasy app to see the Battle Royale format.\")"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_164) achieved 162 qualifying outcomes at a confirmed cost per outcome of $3.19 and an install eligibility rejection rate of 3.74% (meeting the <5% limit), whereas control Arm A (ad_63) yielded 78 qualifying outcomes at $6.63 per outcome and 3.66% rejection rate. Isolating the creative edit (the opening copy line) demonstrates that the headline framing directly improved attributed first app opens while maintaining eligibility quality.",
+        "decision_rule": "Not applicable for analyzed test.",
+        "estimated_cost_usd": 1033.68,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": false
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_501",
+        "detail": "Client question regarding the credited creative edit and claim capabilities."
+      },
+      {
+        "source_id": "ab-test_501",
+        "detail": "Controlled A/B test isolating the opening copy line improvement between ad_63 and ad_164."
+      },
+      {
+        "source_id": "delivery_606",
+        "detail": "Performance metrics for treatment ad_164 showing 162 qualifying outcomes at $3.19 CPO."
+      },
+      {
+        "source_id": "secondary-report_698",
+        "detail": "Confirmed secondary metric for ad_164 confirming install eligibility rejection rate of 3.74%."
+      }
+    ],
+    "rationale": "We can claim that adding the specific introductory copy line (\"Eligible adults can open the fantasy app to see the Battle Royale format.\") successfully doubled eligible attributed first app opens from 78 to 162 and reduced cost per outcome from $6.63 to $3.19 while keeping the install eligibility rejection rate well within the 5% limit (at 3.74%). This creative edit can be repeated across identical target audiences on Facebook feed within designated US areas (scope_181)."
+  }
+}

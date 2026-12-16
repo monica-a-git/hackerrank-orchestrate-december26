@@ -1,0 +1,294 @@
+{
+  "case_id": "case_628",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "summary": "Amazon · Win the first Amazon Grocery basket"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_628",
+        "as_of": "2026-07-01"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_628",
+        "as_of": "2026-07-01",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_628",
+        "as_of": "2026-07-01"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_18",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_628",
+        "ad_id": "ad_81"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_628",
+        "ad_id": "ad_82"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_628",
+        "ad_id": "ad_84"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 10096,
+      "cached_input_tokens": 2028,
+      "output_tokens": 1633,
+      "thinking_tokens": 0,
+      "latency_ms": 4191.98,
+      "estimated_standard_cost_usd": 0.0015107,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_628",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1449"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1450"
+        },
+        "allocation_usd": 90.0
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1449"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 525
+        },
+        "spend_usd": 898.9,
+        "qualifying_outcomes": 230
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "scope": {
+          "scope_id": "scope_1449"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 14.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 80,
+          "denominator": 535
+        },
+        "spend_usd": 898.9,
+        "qualifying_outcomes": 310
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1450"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 608
+        },
+        "spend_usd": 898.9,
+        "qualifying_outcomes": 160
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_81",
+        "element": "video sequence / opening framing",
+        "proposed_change": "Test placing the ZIP availability check prompt before the basket/household example in the opening sequence.",
+        "reference": "00:00-00:03",
+        "reason": "Evaluates whether front-loading delivery ZIP verification improves conversion or lower funnel metrics.",
+        "source_id": "ad_81"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Original sequence)",
+          "Variant (ZIP check before basket example)"
+        ],
+        "varied": [
+          "Position of the ZIP availability check in the opening video sequence"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Spend"
+        ],
+        "finding": "Test is awaiting approval and pending results; it should not affect today's spend allocations.",
+        "decision_rule": "Switch to the variant if it improves the cost per fulfilled first grocery order while keeping substitution rate <= 10%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 10.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_628",
+        "detail": "Client question and budget parameters."
+      },
+      {
+        "source_id": "campaign_18",
+        "detail": "Campaign objectives and success criteria."
+      },
+      {
+        "source_id": "scope_1449",
+        "detail": "Atlanta scope definition and spending limit."
+      },
+      {
+        "source_id": "scope_1450",
+        "detail": "Chicago scope definition and spending limit."
+      },
+      {
+        "source_id": "ad-limit_618",
+        "detail": "Current spend clearance cap of $60 for ad_81 in Atlanta."
+      },
+      {
+        "source_id": "ad-limit_619",
+        "detail": "Current spend clearance cap of $90 for ad_82 in Chicago."
+      },
+      {
+        "source_id": "ad_81",
+        "detail": "Eligible passing ad for Atlanta meeting secondary substitution rate limit."
+      },
+      {
+        "source_id": "ad_84",
+        "detail": "Ineligible ad for Atlanta due to failing secondary substitution rate limit (14.95% > 10%)."
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "Eligible passing ad for Chicago meeting secondary substitution rate limit."
+      }
+    ],
+    "rationale": "To split the $160 budget across the two approved markets (Atlanta and Chicago), allocate $60 to ad_81 in Atlanta (governed by its active spend clearance limit) and $90 to ad_82 in Chicago (governed by its active spend clearance limit), leaving $10 unallocated. Ad_84 in Atlanta is excluded because its substitution rate of 14.95% violates the 10% secondary limit. The draft creative comparison addressing whether the ZIP availability check should appear before the basket example is currently awaiting approval and pending results, so it should not affect today's spend allocations."
+  }
+}

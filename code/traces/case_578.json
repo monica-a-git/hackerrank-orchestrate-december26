@@ -1,0 +1,274 @@
+{
+  "case_id": "case_578",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-21",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "summary": "Stripe · Get merchants to complete their first Payment Link checkout"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_578",
+        "as_of": "2026-10-21"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_578",
+        "as_of": "2026-10-21",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_578",
+        "as_of": "2026-10-21"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_23",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 11
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_578",
+        "ad_id": "ad_107"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_578",
+        "ad_id": "ad_108"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_578",
+        "ad_id": "ad_109"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_578",
+        "ad_id": "ad_110"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 12889,
+      "cached_input_tokens": 2032,
+      "output_tokens": 1364,
+      "thinking_tokens": 0,
+      "latency_ms": 3956.62,
+      "estimated_standard_cost_usd": 0.0016821,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_578",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_632"
+        },
+        "allocation_usd": 70.0
+      }
+    ],
+    "unallocated_budget_usd": 70.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_632"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 564
+        },
+        "spend_usd": 223.68,
+        "qualifying_outcomes": 0
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_632"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 380
+        },
+        "spend_usd": 265.64,
+        "qualifying_outcomes": 52
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_107",
+        "element": "copy and opening framing",
+        "proposed_change": "Remove the complex consulting testimonial framing and replace it with a direct product-first instruction on how to complete a test-mode payment link checkout.",
+        "reference": "ad_107",
+        "reason": "Ad ad_107 delivered zero qualifying outcomes after 30,922 impressions, whereas the straightforward UI-demo ad ad_108 achieved 52 qualifying outcomes at $5.11 per outcome.",
+        "source_id": "ad_107"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (ad_107 original consulting framing)",
+          "Variant (ad_107 revised product-first UI walkthrough)"
+        ],
+        "varied": [
+          "creative copy and opening hook"
+        ],
+        "held_fixed": [
+          "audience scope_632",
+          "placement",
+          "test-mode payment link objective"
+        ],
+        "finding": "Ad ad_107 has a settled count of zero qualifying outcomes, triggering the recommendation for a follow-up creative test.",
+        "decision_rule": "Switch budget to the revised creative variant if its primary cost per qualifying outcome drops below ad_108's benchmark of $5.11 while maintaining live_mode_misrouting_rate <= 2.0%.",
+        "estimated_cost_usd": 70.0,
+        "available_for_test_usd": 70.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_578",
+        "detail": "Client question and account rules requiring a follow-up test for ad_107 upon a settled count of zero."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Campaign brief establishing objectives and testing allowances."
+      },
+      {
+        "source_id": "ad-limit_124",
+        "detail": "Active spending limit capping ad_108 at USD 70.0."
+      },
+      {
+        "source_id": "delivery_1278",
+        "detail": "Delivery metrics showing zero qualifying outcomes for ad_107."
+      },
+      {
+        "source_id": "delivery_1279",
+        "detail": "Delivery metrics showing 52 qualifying outcomes for ad_108 at a cost of $5.11 each."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Creative inspection of ad_107 revealing complex consulting narrative."
+      },
+      {
+        "source_id": "ad_108",
+        "detail": "Creative inspection of ad_108 showing clear UI-demo approach."
+      }
+    ],
+    "rationale": "We commit the remaining USD 70.0 of the $140 budget to top-performing ad_108 under its active spending limit. Because ad_107 yielded a settled count of zero qualifying outcomes, we recommend revising its creative to adopt a direct product-first UI walkthrough inspired by ad_108, and propose a controlled A/B test for ad_107 that fits within the unallocated testing allowance."
+  }
+}

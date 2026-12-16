@@ -1,0 +1,317 @@
+{
+  "case_id": "case_531",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-24",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "summary": "Stripe · Get merchants to complete their first Payment Link checkout"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_531",
+        "as_of": "2026-10-24",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_531",
+        "as_of": "2026-10-24"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_23",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 11
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_531",
+        "ad_id": "ad_107"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_531",
+        "ad_id": "ad_108"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_531",
+        "ad_id": "ad_109"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_531",
+        "ad_id": "ad_110"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_531",
+        "ad_id": "ad_177"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 14557,
+      "cached_input_tokens": 0,
+      "output_tokens": 1609,
+      "thinking_tokens": 0,
+      "latency_ms": 4477.66,
+      "estimated_standard_cost_usd": 0.0020993,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 16411,
+      "cached_input_tokens": 2035,
+      "output_tokens": 1587,
+      "thinking_tokens": 0,
+      "latency_ms": 3779.85,
+      "estimated_standard_cost_usd": 0.00212327,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 3 validation errors for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.meets_limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_531",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_177",
+        "scope": {
+          "scope_id": "scope_219"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_219"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.99,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 606
+        },
+        "spend_usd": 689.7,
+        "qualifying_outcomes": 84
+      },
+      {
+        "ad_variant_id": "ad_177",
+        "scope": {
+          "scope_id": "scope_219"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 1.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 510
+        },
+        "spend_usd": 689.7,
+        "qualifying_outcomes": 168
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_177",
+        "element": "Opening line of ad copy",
+        "proposed_change": "Add the explicit instruction 'Open the assigned Payment Link in test mode before starting checkout.' as the opening line to prime merchants on test-mode mechanics.",
+        "reference": "Open the assigned Payment Link in test mode before starting checkout.",
+        "reason": "Controlled A/B testing demonstrates that adding this specific instructional opening line doubles qualifying first completed test-mode checkouts and halves the cost per outcome from USD 8.21 to USD 4.11 while maintaining guardrails.",
+        "source_id": "ad_177"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_531",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the ad copy ('Open the assigned Payment Link in test mode before starting checkout.')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (ad_177) achieved 168 qualifying outcomes at a cost per outcome of USD 4.11 with a live mode misrouting rate of 1.18% (meeting the <=2% limit), outperforming Arm A (ad_107, control), which achieved 84 outcomes at USD 8.21 with a 0.99% misrouting rate. The test cleanly isolates the single copy edit.",
+        "decision_rule": "Select ad variant with lowest cost per outcome meeting secondary live mode misrouting rate limit <= 2.0%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_531",
+        "detail": "Client request and context for evaluating the credit of the creative edit."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Campaign brief outlining success criteria and testing allowance."
+      },
+      {
+        "source_id": "scope_219",
+        "detail": "Eligible scope in US Eastern with a max spend of USD 140."
+      },
+      {
+        "source_id": "ab-test_531",
+        "detail": "A/B test comparing control ad_107 against treatment ad_177 in US Eastern."
+      },
+      {
+        "source_id": "delivery_663",
+        "detail": "Delivery metrics for ad_107 showing 84 qualifying outcomes and USD 8.21 CPO."
+      },
+      {
+        "source_id": "delivery_664",
+        "detail": "Delivery metrics for ad_177 showing 168 qualifying outcomes and USD 4.11 CPO."
+      },
+      {
+        "source_id": "secondary-report_758",
+        "detail": "Secondary misrouting rate report for ad_107 confirming 0.99%."
+      },
+      {
+        "source_id": "secondary-report_759",
+        "detail": "Secondary misrouting rate report for ad_177 confirming 1.18%."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Control ad variant copy and details."
+      },
+      {
+        "source_id": "ad_177",
+        "detail": "Treatment ad variant copy including the successful creative edit."
+      }
+    ],
+    "rationale": "The account team can claim that adding the instructional opening line ('Open the assigned Payment Link in test mode before starting checkout.') to the creative successfully doubled first completed assigned test-mode checkouts and halved the cost per outcome from USD 8.21 to USD 4.11 while keeping the live mode misrouting rate well within the 2.0% limit (1.18%). This edit can be repeated across any US regional campaigns targeting small merchants working through payment link exercises. Per the greedy allocation baseline and budget constraints, the full USD 140 is allocated to top-performing ad_177 in scope_219."
+  }
+}

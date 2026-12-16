@@ -1,0 +1,355 @@
+{
+  "case_id": "case_592",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "summary": "Renault · Get small fleets to a Kangoo test drive"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_592",
+        "as_of": "2026-04-22"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_592",
+        "as_of": "2026-04-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 5
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_592",
+        "as_of": "2026-04-22"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_17",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_592",
+        "ad_id": "ad_168"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_592",
+        "ad_id": "ad_169"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_592",
+        "ad_id": "ad_75"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_592",
+        "ad_id": "ad_76"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_592",
+        "ad_id": "ad_77"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_592",
+        "ad_id": "ad_78"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_592",
+        "ad_id": "ad_79"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_592",
+        "ad_id": "ad_80"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 12362,
+      "cached_input_tokens": 0,
+      "output_tokens": 1692,
+      "thinking_tokens": 0,
+      "latency_ms": 4124.89,
+      "estimated_standard_cost_usd": 0.001913,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_592",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "allocation_usd": 69.0
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_316"
+        },
+        "allocation_usd": 78.0
+      }
+    ],
+    "unallocated_budget_usd": 57.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 50
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 23
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 20.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false,
+          "numerator": 12,
+          "denominator": 58
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 30
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_316"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 46
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 16
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "copy and booking cue",
+        "proposed_change": "Test an explicit booking cue clarifying participating dealer attendance steps to lower the no-show rate observed in high-volume placements like scope_315.",
+        "reference": "ad_76 copy: 'Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.'",
+        "reason": "Ad_76 achieved high volume but breached the secondary limit (20.69% no-show rate) in scope_315, requiring a clearer booking cue to maintain guardrail compliance.",
+        "source_id": "ad_76"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (ad_76 standard booking copy)",
+          "Variant (ad_76 with clearer dealer appointment/booking cue)"
+        ],
+        "varied": [
+          "booking cue clarity in ad copy"
+        ],
+        "held_fixed": [
+          "visual asset",
+          "target audience",
+          "placement channel",
+          "media spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the variant if it achieves a confirmed dealer_no_show_rate <= 18.0% while maintaining or improving cost_per_outcome.",
+        "estimated_cost_usd": 56.0,
+        "available_for_test_usd": 57.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_592",
+        "detail": "Client request specifying budget, Greater London / West Midlands scopes, and test constraints."
+      },
+      {
+        "source_id": "campaign_17",
+        "detail": "Campaign brief defining primary and secondary success criteria."
+      },
+      {
+        "source_id": "ad-limit_52",
+        "detail": "Governing ad limit capping ad_75 at $69 in scope_315."
+      },
+      {
+        "source_id": "scope_315",
+        "detail": "Greater London scope definition and max spend cap."
+      },
+      {
+        "source_id": "scope_316",
+        "detail": "West Midlands scope definition and max spend cap."
+      },
+      {
+        "source_id": "delivery_792",
+        "detail": "Confirmed metrics for ad_75 in scope_315 passing secondary limit."
+      },
+      {
+        "source_id": "delivery_793",
+        "detail": "Confirmed metrics for ad_76 in scope_316 passing secondary limit."
+      },
+      {
+        "source_id": "delivery_794",
+        "detail": "Confirmed metrics for ad_76 in scope_315 failing secondary dealer no-show rate limit."
+      }
+    ],
+    "rationale": "Rollout allocations fund approved compliant placements in Greater London (ad_75 capped at $69 by ad-limit_52) and West Midlands (ad_76 at $78), exhausting $147 of the $204 budget. Ad_76 in Greater London is excluded due to failing the secondary no-show rate guardrail (20.69% vs 18% limit). The remaining unallocated balance of $57 fully supports a proposed two-arm A/B test of a clearer booking cue in Greater London ($28 minimum per arm required, totaling $56 estimated cost), which fits within the budget and meets the 4-day decision deadline."
+  }
+}

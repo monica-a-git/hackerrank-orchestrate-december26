@@ -1,0 +1,233 @@
+{
+  "case_id": "case_260",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_10"
+      },
+      "summary": "NVIDIA · Get infrastructure teams to download the AI factory guide"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_260",
+        "as_of": "2026-08-19"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_260",
+        "as_of": "2026-08-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_260",
+        "as_of": "2026-08-19"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_10",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_260",
+        "ad_id": "ad_46"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_260",
+        "ad_id": "ad_47"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7390,
+      "cached_input_tokens": 0,
+      "output_tokens": 1210,
+      "thinking_tokens": 0,
+      "latency_ms": 3119.72,
+      "estimated_standard_cost_usd": 0.001223,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_260",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 290
+        },
+        "spend_usd": 160.35,
+        "qualifying_outcomes": null
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 226
+        },
+        "spend_usd": 190.41,
+        "qualifying_outcomes": 36
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "copy and CTA framing",
+        "proposed_change": "Test a direct 'Download' CTA and benefit-focused ROI framing instead of the current 'Learn more' overview copy to improve conversion performance.",
+        "reference": "Planning an AI factory? Read the NVIDIA DGX guide... CTA: Learn more",
+        "reason": "Ad 46 experienced a disappointing launch with a pending/zero settled outcome count in its current cohort, triggering the recommended creative test condition.",
+        "source_id": "ad_46"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_current_framing",
+          "arm_02_revised_framing"
+        ],
+        "varied": [
+          "ad copy and call-to-action"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "budget allocation",
+          "brand asset"
+        ],
+        "finding": null,
+        "decision_rule": "Switch primary creative to the winning arm if cost per unique confirmed AI factory guide download is lower while keeping failed_guide_delivery_rate <= 8.0%.",
+        "estimated_cost_usd": 60.0,
+        "available_for_test_usd": 60.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_260",
+        "detail": "Client question and constraints regarding ad_46 creative revision and test commitment."
+      },
+      {
+        "source_id": "scope_457",
+        "detail": "Eligible delivery scope in US Northeast."
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "High-performing baseline ad variant with confirmed outcomes."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Underperforming ad variant targeted for creative follow-up testing."
+      },
+      {
+        "source_id": "ad-limit_98",
+        "detail": "Active spend ceiling for ad_47 limiting allocation to USD 60."
+      }
+    ],
+    "rationale": "We commit USD 60 to ad_47 under scope_457, adhering to its active spend limit, leaving USD 60 unallocated from the USD 120 total budget. Ad_46 currently shows a pending outcome status with a settled count of zero for its recent cohort, fulfilling the account note condition to recommend a follow-up creative test. We propose testing a revised copy and CTA framing for ad_46 using the available unallocated budget."
+  }
+}

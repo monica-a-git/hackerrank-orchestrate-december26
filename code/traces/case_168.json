@@ -1,0 +1,261 @@
+{
+  "case_id": "case_168",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "summary": "AT&T · Switch the whole household"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_168",
+        "as_of": "2026-03-11"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_168",
+        "as_of": "2026-03-11",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_168",
+        "as_of": "2026-03-11"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_06",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_168",
+        "ad_id": "ad_28"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_168",
+        "ad_id": "ad_29"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8226,
+      "cached_input_tokens": 0,
+      "output_tokens": 1348,
+      "thinking_tokens": 0,
+      "latency_ms": 3168.86,
+      "estimated_standard_cost_usd": 0.0013618,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9637,
+      "cached_input_tokens": 0,
+      "output_tokens": 1344,
+      "thinking_tokens": 0,
+      "latency_ms": 2957.39,
+      "estimated_standard_cost_usd": 0.0015013,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Invalid JSON output: Expecting value: line 61 column 24 (char 1403)"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_168",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "allocation_usd": 72.0
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 254
+        },
+        "spend_usd": 470.7,
+        "qualifying_outcomes": 0
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 318
+        },
+        "spend_usd": 558.95,
+        "qualifying_outcomes": 60
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_28",
+        "element": "hook_and_framing",
+        "proposed_change": "Revise the still image hook to lead with a clearer step-by-step switcher checklist and explicit compatibility prompt similar to ad_29.",
+        "reference": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "reason": "Current cohort delivered zero qualifying outcomes after a disappointing launch.",
+        "source_id": "ad_28"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_current_ad28",
+          "arm_02_revised_ad28"
+        ],
+        "varied": [
+          "creative hook and switcher checklist framing"
+        ],
+        "held_fixed": [
+          "audience scope_404",
+          "offer",
+          "channel"
+        ],
+        "finding": null,
+        "decision_rule": "Switch budget to revised ad_28 if cost_per_outcome is confirmed below ad_29 benchmark and number_transfer_failure_rate <= 10.0%.",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 73.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_168",
+        "detail": "Client question and constraints specifying follow-up creative test for ad_28 due to settled zero count."
+      },
+      {
+        "source_id": "campaign_06",
+        "detail": "Campaign brief defining target audience and primary/secondary success criteria."
+      },
+      {
+        "source_id": "ad-limit_87",
+        "detail": "Active spending ceiling of USD 72.0 for ad_29 in scope_404."
+      },
+      {
+        "source_id": "delivery_929",
+        "detail": "Delivery metrics for ad_28 showing 0 qualifying outcomes and unavailable primary status."
+      },
+      {
+        "source_id": "delivery_930",
+        "detail": "Delivery metrics for ad_29 showing confirmed cost_per_outcome of 9.32 USD."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Creative inspection and visual analysis for ad_28."
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Creative inspection and visual analysis for ad_29."
+      }
+    ],
+    "rationale": "We commit the maximum available budget of USD 72.0 to ad_29 under scope_404, leaving USD 73.0 unallocated from the total USD 145.0 budget, restricted by ad-limit_87. Ad_28 is ineligible for immediate funding due to a settled cohort count of zero qualifying outcomes (unavailable cost per outcome). Per account notes, we recommend a follow-up creative test for ad_28, but the proposed test exceeds the current unallocated testing allowance of USD 73.0 (estimated test cost USD 100.0)."
+  }
+}

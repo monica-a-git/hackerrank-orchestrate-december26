@@ -1,0 +1,337 @@
+{
+  "case_id": "case_219",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "summary": "Starbucks · From ad click to first app order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_219",
+        "as_of": "2026-06-05"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_219",
+        "as_of": "2026-06-05",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_219",
+        "as_of": "2026-06-05"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_03",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_219",
+        "ad_id": "ad_12"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_219",
+        "ad_id": "ad_13"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_219",
+        "ad_id": "ad_14"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_219",
+        "ad_id": "ad_146"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_219",
+        "ad_id": "ad_15"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_219",
+        "ad_id": "ad_16"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_219",
+        "ad_id": "ad_17"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_219",
+        "ad_id": "ad_192"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_219",
+        "ad_id": "ad_193"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 17961,
+      "cached_input_tokens": 0,
+      "output_tokens": 1527,
+      "thinking_tokens": 0,
+      "latency_ms": 4281.86,
+      "estimated_standard_cost_usd": 0.0024069,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_219",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1008
+        },
+        "spend_usd": 880.16,
+        "qualifying_outcomes": 104
+      },
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        },
+        "spend_usd": 528.08,
+        "qualifying_outcomes": 48
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_146",
+        "element": "caption",
+        "proposed_change": "Remove or isolate the added caption opening line ('Choose a pickup time in the Starbucks app before you leave.') and run a clean controlled test against ad_13.",
+        "reference": "ab-test_219",
+        "reason": "The delivery blocks for ad_146 were confounded by automatic audience expansion into general Seattle install pools rather than strictly maintaining the first-install assignment roster.",
+        "source_id": "ab-test_219"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_219",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The caption adds 'Choose a pickup time in the Starbucks app before you leave.' before the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates."
+        ],
+        "finding": "Arm 1 (ad_13) achieved a confirmed cost per outcome of $8.46 with a 8.73% seven-day uninstall rate. Arm 2 (ad_146) showed a lower combined cost per outcome of $4.58 and 8.89% uninstall rate, but the delivery data is confounded because automatic audience expansion replenished the edit from the general Seattle install pool, bypassing the first-install assignment roster.",
+        "decision_rule": "Switch to the new opening only if isolated testing on the primary first-install cohort confirms a lower cost per first fulfilled attributed app order while keeping the seven_day_uninstall_rate <= 10%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_219",
+        "detail": "Client request and constraints for Seattle booking."
+      },
+      {
+        "source_id": "campaign_03",
+        "detail": "Campaign definition and success criteria for first fulfilled attributed app orders."
+      },
+      {
+        "source_id": "scope_137",
+        "detail": "Eligible scope for Seattle mobile iOS users with a max spend of $130."
+      },
+      {
+        "source_id": "delivery_539",
+        "detail": "Historical performance of ad_13 in scope_137."
+      },
+      {
+        "source_id": "delivery_540",
+        "detail": "Historical performance of ad_146 in scope_137."
+      },
+      {
+        "source_id": "delivery_541",
+        "detail": "Unfiltered refill delivery of ad_146 in scope_139."
+      },
+      {
+        "source_id": "ab-test_219",
+        "detail": "A/B test comparison showing audience expansion confounds for the caption lift."
+      },
+      {
+        "source_id": "secondary-report_629",
+        "detail": "Confirmed seven-day uninstall rate for ad_13."
+      },
+      {
+        "source_id": "secondary-report_630",
+        "detail": "Confirmed seven-day uninstall rate for ad_146 in scope_137."
+      }
+    ],
+    "rationale": "We cannot fully credit the new opening and promote ad_146 because the delivery blocks behind the reported lift were confounded by automatic audience expansion from the general install pool rather than strictly utilizing the first-install assignment roster. Therefore, the next test requires a properly isolated assignment roster rather than expanded delivery pools. Based on confirmed historical performance under strict scope limits for Seattle (scope_137), ad_13 is allocated the full $130 budget, achieving a confirmed cost per outcome of $8.46 and meeting the secondary uninstall rate limit of 10%."
+  }
+}

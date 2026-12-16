@@ -1,0 +1,219 @@
+{
+  "case_id": "case_62",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-07",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "summary": "Cursor · Get developers to review their first Cursor agent change"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_62",
+        "as_of": "2026-10-07"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_62",
+        "as_of": "2026-10-07",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_62",
+        "as_of": "2026-10-07"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_29",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_62",
+        "ad_id": "ad_135"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_62",
+        "ad_id": "ad_136"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 2,
+      "fallback_attempts": [
+        {
+          "model": "gemini-4-hydrogen",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        },
+        {
+          "model": "gemini-4-hydrogen",
+          "api_key_index": 1,
+          "reason": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+          "status_code": 503,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 8322,
+      "cached_input_tokens": 0,
+      "output_tokens": 1128,
+      "thinking_tokens": 717,
+      "latency_ms": 8773.44,
+      "estimated_standard_cost_usd": 0.0071091,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_62",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_675"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_674"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.72,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 720
+        },
+        "spend_usd": 447.55,
+        "qualifying_outcomes": 110
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_675"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 580
+        },
+        "spend_usd": 447.55,
+        "qualifying_outcomes": 80
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_62",
+        "detail": "Budget is $125 as of 2026-10-07 with decision deadline 2026-10-10."
+      },
+      {
+        "source_id": "ad-limit_138",
+        "detail": "Active limit sets ad_135 in scope_674 to $0 max spend and 0 remaining capacity effective 2026-10-06."
+      },
+      {
+        "source_id": "ad-limit_139",
+        "detail": "Future limit for ad_135 in scope_674 ($125) is not effective until 2026-10-11."
+      },
+      {
+        "source_id": "ad-limit_140",
+        "detail": "Active limit caps ad_136 in scope_675 at $62 effective 2026-10-06."
+      },
+      {
+        "source_id": "outcome-report_2835",
+        "detail": "ad_136 in scope_675 delivered 80 first submitted reviews of passing agent changes ($5.59 cost per outcome)."
+      },
+      {
+        "source_id": "secondary-report_1415",
+        "detail": "ad_136 in scope_675 passed the guardrail with 10.34% (60/580) first_exercise_test_failure_rate <= 12%."
+      }
+    ],
+    "rationale": "Only $62 of the $125 budget can be used before the next operating cutoff, allocated to ad_136 in scope_675 (US West Coast), which passes the 12% test failure rate guardrail (10.34%) at $5.59 per qualifying review and is capped at $62 by ad-limit_140. Although ad_135 in scope_674 (US Northeast) has a lower $4.07 cost per outcome and passes the guardrail (9.72%), it is currently blocked with $0 remaining capacity under ad-limit_138, and its $125 capacity release (ad-limit_139) does not take effect until 2026-10-11, leaving $63 unallocated."
+  }
+}

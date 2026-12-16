@@ -1,0 +1,295 @@
+{
+  "case_id": "case_513",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "summary": "CHAGEE · Sell the new tiramisu teas"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_513",
+        "as_of": "2026-07-24"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_513",
+        "as_of": "2026-07-24",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 2
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_513",
+        "as_of": "2026-07-24"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_22",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_513",
+        "ad_id": "ad_101"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_513",
+        "ad_id": "ad_102"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_513",
+        "ad_id": "ad_103"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_513",
+        "ad_id": "ad_104"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_513",
+        "ad_id": "ad_105"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_513",
+        "ad_id": "ad_106"
+      },
+      "summary": {
+        "media_type": "carousel",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_513",
+        "ad_id": "ad_175"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_513",
+        "ad_id": "ad_176"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 14286,
+      "cached_input_tokens": 0,
+      "output_tokens": 1279,
+      "thinking_tokens": 0,
+      "latency_ms": 3323.22,
+      "estimated_standard_cost_usd": 0.0019402,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_513",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 8.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 31,
+          "denominator": 348
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 306
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_101",
+        "element": "Product card artwork and layout",
+        "proposed_change": "Ensure the product card strictly shows both matcha presentations together, including the green-topped cup, while excluding single-serve oolong artwork to comply with current placement sign-offs.",
+        "reference": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "reason": "Ad ad_101 failed the secondary cancellation rate limit (8.91% vs 8.0% limit) and its placement requires adherence to the updated multi-presentation matcha card artwork.",
+        "source_id": "ad_101"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_513",
+        "detail": "Client request to reserve budget for LA pickup slot under campaign_22."
+      },
+      {
+        "source_id": "campaign_22",
+        "detail": "Campaign brief for CHAGEE tiramisu teas with secondary cancellation rate limit of 8.0%."
+      },
+      {
+        "source_id": "scope_1323",
+        "detail": "Los Angeles pickup scope with eligible budget allocation cap of USD 135."
+      },
+      {
+        "source_id": "ad-limit_656",
+        "detail": "Ad limit for ad_101 requiring the matcha presentation together with the green-topped cup."
+      },
+      {
+        "source_id": "ad-limit_659",
+        "detail": "Ad limit for ad_102 governing the Da Hong Pao product card."
+      },
+      {
+        "source_id": "delivery_2295",
+        "detail": "Delivery metrics for ad_102 showing 138 qualifying outcomes and a 5.88% cancellation rate (meets limit)."
+      },
+      {
+        "source_id": "delivery_2296",
+        "detail": "Delivery metrics for ad_101 showing an 8.91% cancellation rate, which violates the 8.0% limit."
+      }
+    ],
+    "rationale": "For the Los Angeles pickup slot (scope_1323), ad_102 is the matching inventory-approved product card (featuring Da Hong Pao oolong with cocoa dusting) that meets the secondary cancellation rate limit of 8.0% with a confirmed rate of 5.88% (numerator 18, denominator 306). Conversely, ad_101 exceeds the cancellation limit at 8.91% (31/348) and fails the secondary guardrail. Therefore, we reserve the full USD 135 budget today entirely on ad_102. For the designer, ad_101's creative must preserve the multi-presentation matcha card layout featuring both drinks and the green-topped cup while excluding single-serve oolong artwork as specified in ad-limit_656."
+  }
+}

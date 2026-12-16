@@ -1,0 +1,246 @@
+{
+  "case_id": "case_176",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-28",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "summary": "Samsung · Make the Galaxy switch feel easier"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_176",
+        "as_of": "2026-03-28"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_176",
+        "as_of": "2026-03-28",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_176",
+        "as_of": "2026-03-28"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_09",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_176",
+        "ad_id": "ad_41"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_176",
+        "ad_id": "ad_42"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_176",
+        "ad_id": "ad_44"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 10640,
+      "cached_input_tokens": 0,
+      "output_tokens": 1303,
+      "thinking_tokens": 0,
+      "latency_ms": 3530.8,
+      "estimated_standard_cost_usd": 0.0015852,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_176",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 507
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 195
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 693
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 143
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_41",
+        "element": "carousel or visual overlay",
+        "proposed_change": "Incorporate a glowing notification or status indicator style inspired by Google Pixel's HiLight feature preview to highlight instant messaging sync.",
+        "reference": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+        "reason": "Peer ad ad_44 successfully drove high engagement and messaging feature demos by emphasizing distinct notification visual cues.",
+        "source_id": "ad_44"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Standard Therapy Framing (ad_41)",
+          "Arm B: Glowing Notification Accent Framing"
+        ],
+        "varied": [
+          "Visual notification cue inspired by peer ad ad_44"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Spend"
+        ],
+        "finding": "Pending test execution.",
+        "decision_rule": "Switch budget to Arm B if cost per retained Fold8 switcher order improves and eligible_fold8_return_rate remains <= 10.0%.",
+        "estimated_cost_usd": 160.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_176",
+        "detail": "Client request specifies evaluation parameters, budget, and reference extracts."
+      },
+      {
+        "source_id": "delivery_2061",
+        "detail": "Ad ad_41 historical performance in scope scope_1154 with confirmed cost per outcome and return rate."
+      },
+      {
+        "source_id": "delivery_2062",
+        "detail": "Ad ad_42 historical performance in scope scope_1154."
+      },
+      {
+        "source_id": "delivery_2064",
+        "detail": "Google Pixel peer delivery reference extract for messaging feature engagement."
+      },
+      {
+        "source_id": "ad_44",
+        "detail": "Peer creative featuring glowing notification elements."
+      }
+    ],
+    "rationale": "Using delivery_2064 as the reference extract, Google Pixel cannot be used to set an engagement target for Samsung's conversion objective because engagement metrics are unavailable and incomparable to Samsung's primary cost_per_outcome objective. For retained Fold8 switcher orders in California (scope_1154), ad_41 remains the optimal allocation choice with a lower cost per outcome ($6.18) compared to ad_42 ($8.43), while both meet the return rate guardrail of <= 10.0%. The full budget of USD 160 is allocated to ad_41. Inspired by peer ad ad_44 (Google Pixel), a creative recommendation is proposed to test glowing notification UI elements."
+  }
+}

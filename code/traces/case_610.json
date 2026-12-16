@@ -1,0 +1,271 @@
+{
+  "case_id": "case_610",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "summary": "Bose · Sell the Bose Coastal Collection before it sells out"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_610",
+        "as_of": "2026-06-19"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_610",
+        "as_of": "2026-06-19",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_610",
+        "as_of": "2026-06-19"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_26",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_610",
+        "ad_id": "ad_123"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_610",
+        "ad_id": "ad_124"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_610",
+        "ad_id": "ad_126"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8354,
+      "cached_input_tokens": 0,
+      "output_tokens": 1276,
+      "thinking_tokens": 0,
+      "latency_ms": 3600.59,
+      "estimated_standard_cost_usd": 0.0013458,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 9745,
+      "cached_input_tokens": 2027,
+      "output_tokens": 1269,
+      "thinking_tokens": 0,
+      "latency_ms": 2894.58,
+      "estimated_standard_cost_usd": 0.00133008,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.parallel\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_610",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1369"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1369"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 4185.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 360
+        },
+        "spend_usd": 518.72,
+        "qualifying_outcomes": 112
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1369"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 4185.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 248
+        },
+        "spend_usd": 518.72,
+        "qualifying_outcomes": 112
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_124",
+        "element": "opening shot / title card",
+        "proposed_change": "Put actual SKU availability information up front in the opening frame (00:00-00:02) before transitioning to the collection message, to better match customer delivery intent.",
+        "reference": "00:00-00:02",
+        "reason": "Audience intent in scope_1369 specifically checks delivery and availability for limited-edition items.",
+        "source_id": "ad_124"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Collection message first)",
+          "Variant (SKU availability first)"
+        ],
+        "varied": [
+          "Opening frame copy/visual order"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Platform",
+          "Offer",
+          "Overall video structure"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to SKU-availability-first if net value per dollar and return rate improve while keeping coastal_collection_return_rate <= 8%.",
+        "estimated_cost_usd": 150.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_610",
+        "detail": "Client request and constraints for case_610 including scope_1369 and $155 budget."
+      },
+      {
+        "source_id": "campaign_26",
+        "detail": "Campaign brief for Bose Coastal Collection."
+      },
+      {
+        "source_id": "scope_1369",
+        "detail": "Eligible scope in New York for mobile iOS Facebook feed targeting open-ear earbuds."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Compliant ad featuring Bose Sport Open Earbuds in the Coastal Collection with confirmed return rate meeting limit."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Ad featuring QuietComfort Headphones with collection messaging."
+      },
+      {
+        "source_id": "delivery_2357",
+        "detail": "Historical delivery and performance metrics for ad_123."
+      }
+    ],
+    "rationale": "Under the placement review guidelines, ad_123 is funded because it explicitly features the required Coastal Collection open-ear earbuds and meets all primary and secondary return rate thresholds within scope_1369. Ad_124 focuses on over-ear headphones rather than the required open-ear earbuds. Putting actual SKU availability before the collection message in ad variants like ad_124 can help align with customer delivery intent for limited-edition items, and a proposed test is outlined to evaluate this change."
+  }
+}

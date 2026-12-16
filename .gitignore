@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Development artifacts & caches (not for scored repo)
+code/traces/sample/
+code/cache/sample_predictions.csv
+code/cache/eval_preview_*.md
+
+# Development transcript & submission artifacts (keep out of version control)
+log.txt
+agent-trace/
+submission-stage/
+*.zip
+/output.csv

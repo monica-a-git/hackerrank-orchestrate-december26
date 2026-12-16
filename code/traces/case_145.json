@@ -1,0 +1,290 @@
+{
+  "case_id": "case_145",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_20"
+      },
+      "summary": "Nike · Sell the Air Monarch IV on and off the field"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_145",
+        "as_of": "2026-09-25"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_145",
+        "as_of": "2026-09-25",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_145",
+        "as_of": "2026-09-25"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_20",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_145",
+        "ad_id": "ad_173"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_145",
+        "ad_id": "ad_218"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_145",
+        "ad_id": "ad_219"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_145",
+        "ad_id": "ad_92"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_145",
+        "ad_id": "ad_93"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_145",
+        "ad_id": "ad_94"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_145",
+        "ad_id": "ad_95"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_145",
+        "ad_id": "ad_96"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 12662,
+      "cached_input_tokens": 2032,
+      "output_tokens": 1200,
+      "thinking_tokens": 0,
+      "latency_ms": 2857.47,
+      "estimated_standard_cost_usd": 0.0015938,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_145",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 102,
+          "denominator": 1428
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 221
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 119,
+          "denominator": 1700
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 289
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_145",
+        "detail": "Client question requesting comparison of reservation terms, retained mix, and net value for ad_92 and ad_93."
+      },
+      {
+        "source_id": "scope_389",
+        "detail": "California scope eligible for Google Display mobile iOS placement with a max spend of $125."
+      },
+      {
+        "source_id": "ad-limit_749",
+        "detail": "Signed account finance terms for ad_92: contribution is $28.00 per qualifying order before incentive."
+      },
+      {
+        "source_id": "ad-limit_751",
+        "detail": "Signed account finance terms for ad_93: contribution is $18.00 per qualifying order before incentive."
+      },
+      {
+        "source_id": "delivery_906",
+        "detail": "Historical performance for ad_92 showing 1,428 orders placed and 221 qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_907",
+        "detail": "Historical performance for ad_93 showing 1,700 orders placed and 289 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_975",
+        "detail": "Confirmed return rate for ad_92 at 7.14%, meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_976",
+        "detail": "Confirmed return rate for ad_93 at 7.0%, meeting the <=10% limit."
+      }
+    ],
+    "rationale": "Ad_92 and Ad_93 both meet the secondary return rate limit with confirmed rates of 7.14% and 7.0% respectively. For Ad_92, projected whole qualifying outcomes are floor(125 * (221 / 1480.87)) = 18; subtracting the $2.00 incentive leaves a net contribution of $26.00 per outcome, yielding a total net value of $343.00. For Ad_93, projected outcomes are floor(125 * (289 / 1480.87)) = 24; subtracting the $2.00 incentive leaves $16.00 per outcome, yielding a total net value of $259.00. Both ads offer positive net value, but Ad_92 provides the higher net value ($343.00 vs $259.00) and is selected to fill the full-$125 California media block."
+  }
+}

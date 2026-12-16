@@ -1,0 +1,248 @@
+{
+  "case_id": "case_472",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "summary": "Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_472",
+        "as_of": "2026-12-17"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_472",
+        "as_of": "2026-12-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_472",
+        "as_of": "2026-12-17"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_11",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_472",
+        "ad_id": "ad_50"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_472",
+        "ad_id": "ad_51"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9956,
+      "cached_input_tokens": 2027,
+      "output_tokens": 1366,
+      "thinking_tokens": 0,
+      "latency_ms": 3368.12,
+      "estimated_standard_cost_usd": 0.00138998,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_472",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "allocation_usd": 62.0
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_950"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 28.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2982.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 510
+        },
+        "spend_usd": 553.6,
+        "qualifying_outcomes": 136
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 4230.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 660
+        },
+        "spend_usd": 553.6,
+        "qualifying_outcomes": 184
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_950"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2323.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 903
+        },
+        "spend_usd": 588.16,
+        "qualifying_outcomes": 112
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_472",
+        "detail": "Client question and constraints specifying net value objective and budget."
+      },
+      {
+        "source_id": "campaign_11",
+        "detail": "Campaign brief outlining Barnes & Noble Calico Critters playset promotion and success criteria."
+      },
+      {
+        "source_id": "scope_949",
+        "detail": "Scope defining Northeast audience and max spend of USD 62.0."
+      },
+      {
+        "source_id": "scope_950",
+        "detail": "Scope defining Midwest audience and max spend of USD 35.0."
+      },
+      {
+        "source_id": "ad-limit_368",
+        "detail": "Placement approval limit for ad_50 in scope_949."
+      },
+      {
+        "source_id": "ad-limit_369",
+        "detail": "Placement approval limit for ad_51 in scope_949."
+      },
+      {
+        "source_id": "delivery_1766",
+        "detail": "Historical delivery and performance for ad_50 in scope_949."
+      },
+      {
+        "source_id": "delivery_1767",
+        "detail": "Historical delivery and performance for ad_51 in scope_949."
+      },
+      {
+        "source_id": "delivery_1768",
+        "detail": "Historical delivery and performance for ad_51 in scope_950."
+      }
+    ],
+    "rationale": "We fund creative ad_51 because it substantially outperforms ad_50, delivering a higher net value per spend ($7.64 vs $5.39) and greater qualifying outcomes (184 vs 136) in scope_949 while successfully meeting the late gift delivery rate guardrail (5.45% <= 8.0%). We allocate the full available room across approved markets, funding USD 62.0 in scope_949 (Northeast) and USD 35.0 in scope_950 (Midwest), leaving USD 28.0 unallocated from the USD 125.0 budget due to market spend caps."
+  }
+}

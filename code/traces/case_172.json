@@ -1,0 +1,271 @@
+{
+  "case_id": "case_172",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "summary": "Renault · Get small fleets to a Kangoo test drive"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_172",
+        "as_of": "2026-04-22"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_172",
+        "as_of": "2026-04-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 5
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_172",
+        "as_of": "2026-04-22"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_17",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_172",
+        "ad_id": "ad_75"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_172",
+        "ad_id": "ad_76"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_172",
+        "ad_id": "ad_77"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_172",
+        "ad_id": "ad_78"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 10784,
+      "cached_input_tokens": 2029,
+      "output_tokens": 1451,
+      "thinking_tokens": 0,
+      "latency_ms": 3848.2,
+      "estimated_standard_cost_usd": 0.00150663,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_172",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_406"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_406"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 38,
+          "denominator": 244
+        },
+        "spend_usd": 448.88,
+        "qualifying_outcomes": 0
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_406"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 452
+        },
+        "spend_usd": 533.04,
+        "qualifying_outcomes": 44
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "copy and call-to-action",
+        "proposed_change": "Update copy to incorporate explicit small-fleet utility framing ('Run a small fleet?') and revise CTA from 'Learn More' to 'Book Now'.",
+        "reference": "ad_copy: 'Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.'",
+        "reason": "Ad ad_75 has a settled qualifying outcome count of zero in scope_406, whereas ad_76 featuring direct fleet framing and a 'Book Now' CTA successfully drove 44 outcomes.",
+        "source_id": "ad_75"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_baseline_ad_75",
+          "arm_02_updated_cta_and_fleet_copy"
+        ],
+        "varied": [
+          "Ad copy framing (adding small fleet operator context)",
+          "Call-to-action button ('Learn More' vs 'Book Now')"
+        ],
+        "held_fixed": [
+          "Target audience (Greater London local tradespeople)",
+          "Placement (Instagram Stories)",
+          "Vehicle imagery and branding"
+        ],
+        "finding": null,
+        "decision_rule": "Switch budget to ad_75 if primary cost_per_outcome is confirmed below $15.00 and secondary dealer_no_show_rate remains <= 18.0% after a test spend of $50.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 78.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_172",
+        "detail": "Client question and budget constraints for Renault Kangoo E-Tech test drives."
+      },
+      {
+        "source_id": "campaign_17",
+        "detail": "Campaign objectives, success criteria, and testing allowance."
+      },
+      {
+        "source_id": "scope_406",
+        "detail": "Active delivery scope in Greater London meeting eligibility criteria."
+      },
+      {
+        "source_id": "ad-limit_88",
+        "detail": "Governing ad limit capping ad_76 spend at USD 77.0."
+      },
+      {
+        "source_id": "delivery_932",
+        "detail": "Delivery and outcome report for ad_75 showing zero qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_933",
+        "detail": "Delivery and outcome report for ad_76 showing 44 qualifying outcomes at $12.11 cost per outcome."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Creative inspection and copy details for underperforming ad variant ad_75."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Creative inspection and copy details for successful ad variant ad_76."
+      }
+    ],
+    "rationale": "Following a disappointing launch where ad_75 recorded zero settled qualifying outcomes, we commit USD 77 to the high-performing ad_76 under ad-limit_88, leaving USD 78 unallocated from the total USD 155 budget. Because ad_75's current cohort has a settled count of zero, we recommend a follow-up creative test for ad_75 to evaluate updating its copy and CTA to match ad_76's successful 'Book Now' small-fleet framing. This proposed test fits comfortably within our available testing budget and decision deadline."
+  }
+}

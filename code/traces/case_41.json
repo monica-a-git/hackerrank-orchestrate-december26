@@ -1,0 +1,266 @@
+{
+  "case_id": "case_41",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "summary": "Cadbury · Secret Santa Postal Service"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_41",
+        "as_of": "2026-12-12"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_41",
+        "as_of": "2026-12-12",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_41",
+        "as_of": "2026-12-12"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_04",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_41",
+        "ad_id": "ad_147"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_41",
+        "ad_id": "ad_20"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_41",
+        "ad_id": "ad_21"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_41",
+        "ad_id": "ad_23"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 11700,
+      "cached_input_tokens": 0,
+      "output_tokens": 1460,
+      "thinking_tokens": 1290,
+      "latency_ms": 31694.65,
+      "estimated_standard_cost_usd": 0.010385,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_41",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.86,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 714
+        },
+        "spend_usd": 665.35,
+        "qualifying_outcomes": 175
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 770
+        },
+        "spend_usd": 665.35,
+        "qualifying_outcomes": 77
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_41",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening line 'Find a participating Secret Santa poster to start your gift claim.' to ad_147 (arm_02) vs control ad_21 (arm_01)"
+        ],
+        "held_fixed": [
+          "Audience eligibility (Adults near participating Secret Santa posters in Greater London)",
+          "Platform and placement (Facebook feed, mobile iOS)",
+          "Delivery date (2026-11-23)",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label (Learn More)",
+          "Total arm spend ($665.35)"
+        ],
+        "finding": "arm_02 (ad_147) achieved 175 confirmed claims at $3.80 CPO and 6.86% rejected_eligible_area_claim_rate (49/714, meets <=8% limit), outperforming arm_01 (ad_21) with 77 confirmed claims at $8.64 CPO and 7.27% rejected_eligible_area_claim_rate (56/770, meets <=8% limit). The test cleanly isolates the added opening line with no confounding variables.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_41",
+        "detail": "Request parameters: $135 budget, cost_per_outcome objective, <=8% rejected_eligible_area_claim_rate limit."
+      },
+      {
+        "source_id": "ab-test_41",
+        "detail": "Randomized A/B test isolating the opening line addition in ad_147 vs ad_21 in scope_140."
+      },
+      {
+        "source_id": "ad_147",
+        "detail": "Treatment ad with opening line 'Find a participating Secret Santa poster to start your gift claim.'"
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Control ad without the opening line."
+      },
+      {
+        "source_id": "scope_140",
+        "detail": "Eligible Greater London Facebook feed (mobile iOS) scope with $135 max_spend_usd."
+      },
+      {
+        "source_id": "scope_141",
+        "detail": "Ineligible West Midlands Facebook feed (mobile Android) scope (eligible=0)."
+      },
+      {
+        "source_id": "outcome-report_1144",
+        "detail": "175 confirmed_eligible_gift_claim outcomes for ad_147 (delivery_544)."
+      },
+      {
+        "source_id": "secondary-report_634",
+        "detail": "6.86% (49/714) rejected_eligible_area_claim_rate for ad_147, meeting <=8% limit."
+      }
+    ],
+    "rationale": "We can credit the single opening-line edit ('Find a participating Secret Santa poster to start your gift claim.') for increasing confirmed free-gift claims from 77 to 175 and lowering cost per claim from $8.64 to $3.80 while keeping rejected_eligible_area_claim_rate at 6.86% (within the 8% limit), because ab-test_41 held audience, placement, media, offer, CTA, and spend fixed. We repeat this winner immediately by allocating the full $135 budget to ad_147 in eligible scope_140 (Greater London, mobile iOS); scope_141 (West Midlands, mobile Android) is currently ineligible (eligible=0) and cannot be funded today."
+  }
+}

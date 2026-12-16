@@ -1,0 +1,240 @@
+{
+  "case_id": "case_495",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "summary": "LinkedIn · Get B2B marketers to launch their first LinkedIn ad"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_495",
+        "as_of": "2026-08-25"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_495",
+        "as_of": "2026-08-25",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_495",
+        "as_of": "2026-08-25"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_28",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_495",
+        "ad_id": "ad_131"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_495",
+        "ad_id": "ad_132"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7403,
+      "cached_input_tokens": 2020,
+      "output_tokens": 1309,
+      "thinking_tokens": 0,
+      "latency_ms": 3210.34,
+      "estimated_standard_cost_usd": 0.0011124,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_495",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1433"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1434"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1433"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 240
+        },
+        "spend_usd": 546,
+        "qualifying_outcomes": 84
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1434"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 288
+        },
+        "spend_usd": 546,
+        "qualifying_outcomes": 60
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_131",
+        "element": "copy and sequence structure",
+        "proposed_change": "Test shifting the draft-to-publish instructional step to appear prior to the high-level benefit statement.",
+        "reference": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "reason": "Address the draft creative question regarding whether the draft-to-publish step should precede the high-level benefit.",
+        "source_id": "ad_131"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control: Benefit-first copy ('New to LinkedIn Campaign Manager? Use the sandbox exercise...')",
+          "Variant: Draft-to-publish step first ('Take your first campaign from draft to published using the sandbox exercise...')"
+        ],
+        "varied": [
+          "Copy sequence and framing of the draft-to-publish step relative to the high-level benefit"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Visual asset",
+          "CTA button"
+        ],
+        "finding": "Test is awaiting approval and cannot be executed until signed off.",
+        "decision_rule": "Switch to the variant if primary cost per verified first campaign published improves while keeping the first sandbox publish failure rate at or below 10%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_495",
+        "detail": "Client question specifies $120 total budget and shared cap structure."
+      },
+      {
+        "source_id": "ad-limit_590",
+        "detail": "Current signed spend clearance for ad_131 is $70."
+      },
+      {
+        "source_id": "ad-limit_591",
+        "detail": "Current signed spend clearance for ad_132 is $50."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Ad copy and creative inspection for ad_131."
+      },
+      {
+        "source_id": "campaign_28",
+        "detail": "Campaign brief for campaign_28."
+      }
+    ],
+    "rationale": "With a total client budget of $120, allocations fully utilize the available current signed spend clearance limits: $70 for ad_131 under scope_1433 and $50 for ad_132 under scope_1434, leaving an unallocated budget of $0. The draft creative question regarding whether the draft-to-publish step should appear before the high-level benefit is currently awaiting approval, so a proposed comparison has been outlined to test this copy reordering once approved."
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "case_id": "case_132",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "summary": "Target · Sell more Apple gifts"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_132",
+        "as_of": "2026-12-18"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_132",
+        "as_of": "2026-12-18",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_132",
+        "as_of": "2026-12-18"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_02",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_132",
+        "ad_id": "ad_09"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_132",
+        "ad_id": "ad_10"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_132",
+        "ad_id": "ad_11"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_132",
+        "ad_id": "ad_145"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10149,
+      "cached_input_tokens": 0,
+      "output_tokens": 1018,
+      "thinking_tokens": 0,
+      "latency_ms": 2889.25,
+      "estimated_standard_cost_usd": 0.0014221,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_132",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1127"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1127"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 170,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 480
+        },
+        "spend_usd": 790.8,
+        "qualifying_outcomes": 170
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1127"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 170,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 306
+        },
+        "spend_usd": 790.8,
+        "qualifying_outcomes": 170
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_09",
+        "element": "Ad copy opening",
+        "proposed_change": "Prepend holiday pickup availability lead copy ('Check holiday pickup availability for this Apple Watch before you order.') matching compliant placement framing.",
+        "reference": "ad_09",
+        "reason": "Placement approval requires the ad copy to feature holiday pickup availability leading the text alongside the Apple Watch close-up visual.",
+        "source_id": "ad_09"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_132",
+        "detail": "Client question and constraints specifying Apple Watch close-up requirement and holiday pickup lead."
+      },
+      {
+        "source_id": "scope_1127",
+        "detail": "Eligible scope for Twin Cities with a max spend budget of USD 125."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Campaign ad featuring Apple Watch Series 12 close-up visual and meeting guardrails."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "AirPods Max 2 ad inspected but does not feature the required Apple Watch close-up."
+      },
+      {
+        "source_id": "delivery_2025",
+        "detail": "Historical performance and secondary metric confirmation for ad_09."
+      }
+    ],
+    "rationale": "Under the placement review and creative constraints, ad_09 ('Apple Watch Series 12') is the correct existing ad to fund because it features the required Apple Watch close-up visual, whereas ad_11 features AirPods Max. Holiday pickup availability should lead the ad copy as specified by placement requirements (matching ad_145's framing). Ad_09 is funded for the full USD 125 scope budget under scope_1127, achieving confirmed qualifying outcomes while fully meeting the late gift fulfillment rate secondary limit."
+  }
+}

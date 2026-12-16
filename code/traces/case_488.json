@@ -1,0 +1,238 @@
+{
+  "case_id": "case_488",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-23",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_17"
+      },
+      "summary": "Renault · Get small fleets to a Kangoo test drive"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_488",
+        "as_of": "2026-04-23"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_488",
+        "as_of": "2026-04-23",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 5
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_488",
+        "as_of": "2026-04-23"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_17",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_488",
+        "ad_id": "ad_75"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_488",
+        "ad_id": "ad_76"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_488",
+        "ad_id": "ad_77"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_488",
+        "ad_id": "ad_78"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 10533,
+      "cached_input_tokens": 2028,
+      "output_tokens": 1099,
+      "thinking_tokens": 0,
+      "latency_ms": 2838.86,
+      "estimated_standard_cost_usd": 0.0013408,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_488",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_961"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_961"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 352
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 88
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_962"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 292
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 64
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_488",
+        "detail": "Client request for additional spend on attended Kangoo E-Tech test drives with $155 budget."
+      },
+      {
+        "source_id": "campaign_17",
+        "detail": "Campaign brief for Renault Kangoo E-Tech test drives in Greater London and West Midlands."
+      },
+      {
+        "source_id": "scope_961",
+        "detail": "Greater London scope with max spend limit of $155."
+      },
+      {
+        "source_id": "scope_962",
+        "detail": "West Midlands scope with max spend limit of $130."
+      },
+      {
+        "source_id": "ad-limit_383",
+        "detail": "Active operations approval for ad_75 on scope_961 allowing up to $155.0 on as_of date."
+      },
+      {
+        "source_id": "ad-limit_385",
+        "detail": "Active operations approval for ad_76 on scope_962 allowing up to $77.0 (exhausted/not used as budget is fully allocated to scope_961)."
+      },
+      {
+        "source_id": "delivery_1779",
+        "detail": "Historical delivery for ad_75 showing confirmed cost per outcome of $3.23 and dealer no-show rate of 15.62%."
+      },
+      {
+        "source_id": "delivery_1780",
+        "detail": "Historical delivery for ad_76 showing confirmed cost per outcome of $4.44 and dealer no-show rate of 15.07%."
+      }
+    ],
+    "rationale": "Following the greedy allocation baseline and active operations limits, the entire $155 budget is allocated to ad_75 in scope_961 (Greater London), which achieved a superior cost per outcome of $3.23 while meeting the dealer no-show rate limit of 18%. Scope_962 (ad_76) receives $0 since the budget is fully exhausted on the more efficient Greater London placement. Future announced limits like ad-limit_384 are not active as of today's cutoff and cannot be utilized."
+  }
+}

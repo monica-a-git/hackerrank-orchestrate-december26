@@ -1,0 +1,238 @@
+{
+  "case_id": "case_327",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "summary": "Flipkart · Turn a Flipkart app visit into a first order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_327",
+        "as_of": "2026-11-17"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_327",
+        "as_of": "2026-11-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_327",
+        "as_of": "2026-11-17"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_19",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 13
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_327",
+        "ad_id": "ad_85"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_327",
+        "ad_id": "ad_86"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_327",
+        "ad_id": "ad_88"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_327",
+        "ad_id": "ad_91"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10424,
+      "cached_input_tokens": 2028,
+      "output_tokens": 1016,
+      "thinking_tokens": 0,
+      "latency_ms": 2656.92,
+      "estimated_standard_cost_usd": 0.0012967,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_327",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_492"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_492"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 113
+        },
+        "spend_usd": 82.23,
+        "qualifying_outcomes": null
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_492"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 73
+        },
+        "spend_usd": 82.23,
+        "qualifying_outcomes": 13
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_327",
+        "detail": "Client request to commit remaining budget today for first paid delivered eligible app orders before the deadline."
+      },
+      {
+        "source_id": "campaign_19",
+        "detail": "Campaign brief for Flipkart targeting new app shoppers in Hyderabad and Pune."
+      },
+      {
+        "source_id": "scope_492",
+        "detail": "Eligible target scope in Hyderabad for Flipkart campaign."
+      },
+      {
+        "source_id": "ad-limit_104",
+        "detail": "Active ad spending ceiling limit of $60.00 for ad_86."
+      },
+      {
+        "source_id": "delivery_1064",
+        "detail": "Delivery metrics and pending outcome status for ad_85."
+      },
+      {
+        "source_id": "delivery_1065",
+        "detail": "Delivery metrics and confirmed 13 outcomes at $6.33 CPO for ad_86."
+      },
+      {
+        "source_id": "secondary-report_1133",
+        "detail": "Confirmed delivery failure rate of 7.08% for ad_85."
+      },
+      {
+        "source_id": "secondary-report_1134",
+        "detail": "Confirmed delivery failure rate of 8.22% for ad_86."
+      }
+    ],
+    "rationale": "Ad_86 is fully funded up to its active ad spending limit of $60.00 because it has 13 confirmed qualifying outcomes with a confirmed cost per outcome of $6.33 and a delivery failure rate of 8.22% (meeting the <=10% limit). Ad_85 cannot be funded because its primary qualifying outcomes remain pending. The remaining $60.00 of the $120.00 budget is unallocated due to ad spending caps."
+  }
+}

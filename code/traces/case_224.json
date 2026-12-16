@@ -1,0 +1,294 @@
+{
+  "case_id": "case_224",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_21"
+      },
+      "summary": "PUMA · Turn early-access interest into a first PUMA app order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_224",
+        "as_of": "2026-10-14"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_224",
+        "as_of": "2026-10-14",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_224",
+        "as_of": "2026-10-14"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_21",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_224",
+        "ad_id": "ad_97"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_224",
+        "ad_id": "ad_98"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_224",
+        "ad_id": "ad_99"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 8636,
+      "cached_input_tokens": 0,
+      "output_tokens": 1661,
+      "thinking_tokens": 0,
+      "latency_ms": 3405.4,
+      "estimated_standard_cost_usd": 0.001528,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_224",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1398"
+        },
+        "allocation_usd": 45.0
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1399"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1398"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 312
+        },
+        "spend_usd": 880.64,
+        "qualifying_outcomes": 160
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_1398"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 15.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 48,
+          "denominator": 320
+        },
+        "spend_usd": 880.64,
+        "qualifying_outcomes": 224
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1399"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 518
+        },
+        "spend_usd": 880.64,
+        "qualifying_outcomes": 104
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "copy and CTA framing",
+        "proposed_change": "Move the first-order cue earlier in the copy to test whether it reduces low-intent installs.",
+        "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "reason": "Addresses the draft creative question to see if framing reduces uninstall rates while preserving qualifying order volume.",
+        "source_id": "ad_97"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Standard Copy)",
+          "Variant (Earlier First-Order Cue)"
+        ],
+        "varied": [
+          "Position of the first-order cue in ad copy"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Visual asset",
+          "Offer"
+        ],
+        "finding": "Test is awaiting approval and does not affect today's spend clearance or allocations.",
+        "decision_rule": "Adopt the variant if cost per fulfilled first app order remains efficient and seven-day uninstall rate stays at or below 10%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 10.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_224",
+        "detail": "Client request and budget parameters."
+      },
+      {
+        "source_id": "campaign_21",
+        "detail": "Campaign definition and success criteria."
+      },
+      {
+        "source_id": "scope_1398",
+        "detail": "Approved market scope for Colorado."
+      },
+      {
+        "source_id": "scope_1399",
+        "detail": "Approved market scope for Texas."
+      },
+      {
+        "source_id": "ad-limit_522",
+        "detail": "Current signed spend clearance of $45 for ad_97 in scope_1398."
+      },
+      {
+        "source_id": "ad-limit_523",
+        "detail": "Current signed spend clearance of $75 for ad_98 in scope_1399."
+      },
+      {
+        "source_id": "delivery_2397",
+        "detail": "Performance metrics and guardrail status for ad_97."
+      },
+      {
+        "source_id": "delivery_2398",
+        "detail": "Performance metrics and guardrail status for ad_98."
+      },
+      {
+        "source_id": "delivery_2399",
+        "detail": "Ad ad_99 fails secondary uninstall rate limit."
+      }
+    ],
+    "rationale": "To split the $130 budget across the two approved markets, allocate $45 to ad_97 in Colorado (scope_1398) and $75 to ad_98 in Texas (scope_1399), matching active signed spend clearance limits while leaving $10 unallocated. Ad_99 is excluded because its 15% seven-day uninstall rate breaches the 10% secondary limit. The proposed creative comparison ('does moving the first-order cue earlier reduce low-intent installs?') is currently awaiting approval, so it does not affect today's active spend clearance or allocations."
+  }
+}

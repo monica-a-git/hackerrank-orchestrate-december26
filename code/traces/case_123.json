@@ -1,0 +1,296 @@
+{
+  "case_id": "case_123",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "summary": "CHAGEE · Sell the new tiramisu teas"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_123",
+        "as_of": "2026-07-25"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_123",
+        "as_of": "2026-07-25",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 2
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_123",
+        "as_of": "2026-07-25"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_22",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_123",
+        "ad_id": "ad_101"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_123",
+        "ad_id": "ad_102"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_123",
+        "ad_id": "ad_105"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_123",
+        "ad_id": "ad_176"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9919,
+      "cached_input_tokens": 0,
+      "output_tokens": 1521,
+      "thinking_tokens": 0,
+      "latency_ms": 4006.68,
+      "estimated_standard_cost_usd": 0.0016003,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11620,
+      "cached_input_tokens": 0,
+      "output_tokens": 1505,
+      "thinking_tokens": 0,
+      "latency_ms": 3311.26,
+      "estimated_standard_cost_usd": 0.001764,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 2 validation errors for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value='<=', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=8.0, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_123",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_176",
+        "scope": {
+          "scope_id": "scope_217"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_217"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 424
+        },
+        "spend_usd": 606.06,
+        "qualifying_outcomes": 78
+      },
+      {
+        "ad_variant_id": "ad_176",
+        "scope": {
+          "scope_id": "scope_217"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 480
+        },
+        "spend_usd": 606.06,
+        "qualifying_outcomes": 162
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_176",
+        "element": "ad copy opening and CTA button",
+        "proposed_change": "Incorporate the inventory availability check opening line (\"Picking up one tiramisu tea? Check which drinks your shop has available.\") and add the \"Learn More\" CTA button to high-performing baseline creative.",
+        "reference": "ad_176 ad copy and CTA",
+        "reason": "A/B testing proves that adding this opening line and CTA improves fulfilled paid orders and halves cost per outcome from $7.77 to $3.74 while maintaining cancellation rates below the 8% limit.",
+        "source_id": "ad_176"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_123",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the ad copy (\"Picking up one tiramisu tea? Check which drinks your shop has available.\")",
+          "Changed CTA from no label to \"Learn More\""
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "Total arm spend"
+        ],
+        "finding": "Arm 2 (ad_176) achieved 162 qualifying outcomes at a cost per outcome of $3.74 and a 7.5% cancellation rate (meeting the <=8% limit), outperforming Arm 1 (ad_102) which yielded 78 outcomes at $7.77 and a 6.6% cancellation rate. The creative edit successfully isolated the copy and CTA changes.",
+        "decision_rule": "Select the variant with the lowest cost per outcome meeting the <=8% secondary cancellation rate limit.",
+        "estimated_cost_usd": 1212.12,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_123",
+        "detail": "Defines the client request, budget, objective, and success criteria."
+      },
+      {
+        "source_id": "campaign_22",
+        "detail": "Campaign brief for selling tiramisu teas in Los Angeles and Orange County."
+      },
+      {
+        "source_id": "scope_217",
+        "detail": "Eligible scope in Los Angeles with a max spend of USD 135."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Control ad variant used in arm_01."
+      },
+      {
+        "source_id": "ad_176",
+        "detail": "Treatment ad variant used in arm_02 with improved headline and CTA."
+      },
+      {
+        "source_id": "ab-test_123",
+        "detail": "A/B test comparing ad_102 and ad_176 in Los Angeles."
+      },
+      {
+        "source_id": "delivery_660",
+        "detail": "Delivery metrics for ad_102."
+      },
+      {
+        "source_id": "delivery_661",
+        "detail": "Delivery metrics for ad_176."
+      }
+    ],
+    "rationale": "The account team can claim that adding an availability check opening line and a 'Learn More' CTA to the ad copy significantly improves performance, dropping the cost per fulfilled paid featured-drink order from $7.77 to $3.74 while keeping the paid pickup cancellation rate at 7.5% (below the 8% limit). This successful creative edit can be repeated across active and future Los Angeles placements (scope_217). Accordingly, the entire $135 budget is allocated to ad_176 in scope_217."
+  }
+}

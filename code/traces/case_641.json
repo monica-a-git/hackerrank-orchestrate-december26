@@ -1,0 +1,391 @@
+{
+  "case_id": "case_641",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_19"
+      },
+      "summary": "Flipkart · Turn a Flipkart app visit into a first order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_641",
+        "as_of": "2026-11-20"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_641",
+        "as_of": "2026-11-20",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_641",
+        "as_of": "2026-11-20"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_19",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 13
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_641",
+        "ad_id": "ad_171"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_641",
+        "ad_id": "ad_172"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_641",
+        "ad_id": "ad_189"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_641",
+        "ad_id": "ad_190"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_641",
+        "ad_id": "ad_216"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_641",
+        "ad_id": "ad_217"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_641",
+        "ad_id": "ad_85"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_641",
+        "ad_id": "ad_86"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_641",
+        "ad_id": "ad_87"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_641",
+        "ad_id": "ad_88"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_641",
+        "ad_id": "ad_89"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_641",
+        "ad_id": "ad_90"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_641",
+        "ad_id": "ad_91"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 14596,
+      "cached_input_tokens": 2034,
+      "output_tokens": 1447,
+      "thinking_tokens": 0,
+      "latency_ms": 3655.19,
+      "estimated_standard_cost_usd": 0.00188585,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_641",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_190",
+        "scope": {
+          "scope_id": "scope_1460"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_190",
+        "scope": {
+          "scope_id": "scope_1460"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 904
+        },
+        "spend_usd": 723.84,
+        "qualifying_outcomes": 224
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1460"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 792
+        },
+        "spend_usd": 723.84,
+        "qualifying_outcomes": 112
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_641",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Primary ad copy language from English to Telugu",
+          "CTA changed from 'Shop Now' to 'Learn More'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Destination",
+          "Total arm spend"
+        ],
+        "finding": "Arm B (Telugu ad_190) achieved 224 qualifying outcomes at a confirmed cost per outcome of $3.23 and a delivery failure rate of 8.85% (meeting the <=10% limit), doubling the qualifying outcomes and halving the cost per outcome compared to Arm A (English ad_85, $6.46 per outcome, 9.09% failure rate).",
+        "decision_rule": "Select the variant with the lower cost per outcome while meeting the secondary delivery failure rate limit.",
+        "estimated_cost_usd": 1447.68,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_641",
+        "detail": "Client request and parameters for Flipkart Hyderabad campaign analysis."
+      },
+      {
+        "source_id": "campaign_19",
+        "detail": "Campaign brief for Flipkart first-order app campaign."
+      },
+      {
+        "source_id": "scope_1460",
+        "detail": "Scope definition for Hyderabad targeting Telugu preferred new app shoppers."
+      },
+      {
+        "source_id": "ab-test_641",
+        "detail": "A/B test comparing English ad_85 and Telugu ad_190 in Hyderabad."
+      },
+      {
+        "source_id": "delivery_2479",
+        "detail": "Delivery performance for ad_85 in Hyderabad showing 112 outcomes at $6.46 cost per outcome."
+      },
+      {
+        "source_id": "delivery_2480",
+        "detail": "Delivery performance for ad_190 in Hyderabad showing 224 outcomes at $3.23 cost per outcome."
+      },
+      {
+        "source_id": "secondary-report_2490",
+        "detail": "Delivery failure rate for ad_85 at 9.09%."
+      },
+      {
+        "source_id": "secondary-report_2491",
+        "detail": "Delivery failure rate for ad_190 at 8.85%."
+      },
+      {
+        "source_id": "ad_190",
+        "detail": "Telugu ad variant details."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "English ad variant details."
+      }
+    ],
+    "rationale": "The Telugu version (ad_190) earned significantly better first-order results in Hyderabad, doubling qualifying outcomes (224 vs 112) and cutting the cost per outcome in half ($3.23 vs $6.46) while comfortably meeting the secondary delivery failure rate limit (8.85% <= 10%). The team can directly credit this performance gain to the Telugu translation and updated CTA in ad_190, as isolated by ab-test_641. Accordingly, the next budget of $120 should be allocated entirely to ad_190 in scope_1460."
+  }
+}

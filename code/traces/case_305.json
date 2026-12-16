@@ -1,0 +1,365 @@
+{
+  "case_id": "case_305",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "summary": "IKEA · Get the free wall-anchoring kit"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_305",
+        "as_of": "2026-01-29"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_305",
+        "as_of": "2026-01-29",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_305",
+        "as_of": "2026-01-29"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_01",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_305",
+        "ad_id": "ad_01"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_305",
+        "ad_id": "ad_02"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_305",
+        "ad_id": "ad_03"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_305",
+        "ad_id": "ad_04"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_305",
+        "ad_id": "ad_05"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_305",
+        "ad_id": "ad_143"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_305",
+        "ad_id": "ad_144"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_305",
+        "ad_id": "ad_212"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_305",
+        "ad_id": "ad_213"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 12295,
+      "cached_input_tokens": 2031,
+      "output_tokens": 1641,
+      "thinking_tokens": 0,
+      "latency_ms": 4238.05,
+      "estimated_standard_cost_usd": 0.00173358,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_305",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 357
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 36
+      },
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 476
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 49
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_213",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate a more prominent model-number lookup reminder directly into the headline text to further reduce eligibility rejection.",
+        "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "reason": "Ad_213 outperformed ad_212 in cost per outcome while keeping rejection rate well below the 12% limit.",
+        "source_id": "ad_213"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_305",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad variant presentation and imagery"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 01 (ad_213) achieved a lower cost per outcome ($14.07 vs $19.15) and a lower rejection rate (8.82% vs 9.80%), both meeting the secondary limit of <=12%.",
+        "decision_rule": "Select ad variant with lower cost per outcome provided secondary rejection rate <= 12%.",
+        "estimated_cost_usd": 1378.86,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "control_ad_213",
+          "treatment_copy_edit"
+        ],
+        "varied": [
+          "headline copy emphasis on model check"
+        ],
+        "held_fixed": [
+          "audience (scope_1229)",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": "",
+        "decision_rule": "Switch to treatment if cost per outcome drops and rejection rate remains <= 12%.",
+        "estimated_cost_usd": 120.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_305",
+        "detail": "Client request details and budget constraints."
+      },
+      {
+        "source_id": "campaign_01",
+        "detail": "Campaign brief and success criteria."
+      },
+      {
+        "source_id": "scope_1229",
+        "detail": "Eligible New York wall-anchoring placement scope."
+      },
+      {
+        "source_id": "ad-limit_891",
+        "detail": "Active ad limit and trafficking handoff for ad_213."
+      },
+      {
+        "source_id": "ad-limit_892",
+        "detail": "Active ad limit and trafficking handoff for ad_212."
+      },
+      {
+        "source_id": "delivery_2166",
+        "detail": "Delivery performance for ad_213."
+      },
+      {
+        "source_id": "delivery_2167",
+        "detail": "Delivery performance for ad_212."
+      },
+      {
+        "source_id": "ab-test_305",
+        "detail": "Completed A/B comparison between ad_213 and ad_212."
+      },
+      {
+        "source_id": "ad_213",
+        "detail": "Winning ad variant asset inspected."
+      }
+    ],
+    "rationale": "Ad_213 is selected for live deployment under scope_1229, absorbing the full USD 120 budget based on superior cost-per-outcome performance ($14.07 vs $19.15 for ad_212) while successfully meeting the kit eligibility rejection rate limit of 8.82% (<=12%). The existing completed A/B test (ab-test_305) confirms ad_213's efficacy while holding audience, placement, offer, and destination fixed. A follow-up A/B test on copy framing is proposed using ad_213 as the baseline, though its execution is currently constrained by the allocated budget limit."
+  }
+}

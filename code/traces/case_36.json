@@ -1,0 +1,300 @@
+{
+  "case_id": "case_36",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_02"
+      },
+      "summary": "Target · Sell more Apple gifts"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_36",
+        "as_of": "2026-12-16"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_36",
+        "as_of": "2026-12-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_36",
+        "as_of": "2026-12-16"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_02",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_36",
+        "ad_id": "ad_06"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_36",
+        "ad_id": "ad_07"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_36",
+        "ad_id": "ad_08"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_36",
+        "ad_id": "ad_09"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_36",
+        "ad_id": "ad_10"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_36",
+        "ad_id": "ad_11"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_36",
+        "ad_id": "ad_145"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.8-flash",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        },
+        {
+          "model": "gemini-3.8-flash",
+          "api_key_index": 1,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "exhausted"
+        }
+      ],
+      "input_tokens": 10343,
+      "cached_input_tokens": 0,
+      "output_tokens": 1238,
+      "thinking_tokens": 1159,
+      "latency_ms": 8641.27,
+      "estimated_standard_cost_usd": 0.0090954,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_36",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 1162
+        },
+        "spend_usd": 1340.64,
+        "qualifying_outcomes": 280
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 728
+        },
+        "spend_usd": 1340.64,
+        "qualifying_outcomes": 224
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_36",
+        "detail": "Request for $125 Target block with $22/unit contribution for ad_09 and $25/unit for ad_11, subject to <=6% late_gift_fulfillment_rate."
+      },
+      {
+        "source_id": "scope_1379",
+        "detail": "Eligible Twin Cities Instagram feed scope with max_spend_usd of $125."
+      },
+      {
+        "source_id": "delivery_2372",
+        "detail": "ad_09 spent $1,340.64 in scope_1379."
+      },
+      {
+        "source_id": "outcome-report_4980",
+        "detail": "ad_09 generated 280 net_fulfilled_featured_apple_unit outcomes."
+      },
+      {
+        "source_id": "secondary-report_2383",
+        "detail": "ad_09 confirmed late_gift_fulfillment_rate of 3.61% (42/1162), meeting the <=6% limit."
+      },
+      {
+        "source_id": "delivery_2373",
+        "detail": "ad_11 spent $1,340.64 in scope_1379."
+      },
+      {
+        "source_id": "outcome-report_4982",
+        "detail": "ad_11 generated 224 net_fulfilled_featured_apple_unit outcomes."
+      },
+      {
+        "source_id": "secondary-report_2384",
+        "detail": "ad_11 confirmed late_gift_fulfillment_rate of 3.85% (28/728), meeting the <=6% limit."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Apple Watch Series 12 campaign creative."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "AirPods Max 2 campaign creative."
+      }
+    ],
+    "rationale": "ad_09 (Apple Watch Series 12) should lead and receive the full $125 allocation in scope_1379. Using the signed contribution terms, ad_09 generated $4,819.36 in net value (280 * $22 - $1,340.64, or $3.59 per $1 spent) with a confirmed 3.61% late gift fulfillment rate (<= 6%), outperforming ad_11 (AirPods Max 2), which generated $4,259.36 in net value (224 * $25 - $1,340.64, or $3.18 per $1 spent) at a 3.85% late gift fulfillment rate."
+  }
+}

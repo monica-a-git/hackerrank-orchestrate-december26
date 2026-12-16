@@ -1,0 +1,221 @@
+{
+  "case_id": "case_288",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-15",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_06"
+      },
+      "summary": "AT&T · Switch the whole household"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_288",
+        "as_of": "2026-03-15"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_288",
+        "as_of": "2026-03-15",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_288",
+        "as_of": "2026-03-15"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_06",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_288",
+        "ad_id": "ad_28"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_288",
+        "ad_id": "ad_29"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8575,
+      "cached_input_tokens": 0,
+      "output_tokens": 909,
+      "thinking_tokens": 0,
+      "latency_ms": 2354.76,
+      "estimated_standard_cost_usd": 0.0012211,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9541,
+      "cached_input_tokens": 0,
+      "output_tokens": 910,
+      "thinking_tokens": 0,
+      "latency_ms": 2412.28,
+      "estimated_standard_cost_usd": 0.0013181,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "decision_metrics ad 'delivery_2153' not found in ads.sqlite"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_288",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1220"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1220"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 225
+        },
+        "spend_usd": 566.5,
+        "qualifying_outcomes": 105
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1220"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 300
+        },
+        "spend_usd": 566.5,
+        "qualifying_outcomes": 85
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_288",
+        "detail": "Client request and parameters for case 288."
+      },
+      {
+        "source_id": "delivery_2155",
+        "detail": "Delivery extract delivery_2155 referenced as reference extract review containing partial window data."
+      },
+      {
+        "source_id": "delivery_2152",
+        "detail": "Ad 28 performance in Dallas-Fort Worth scope 1220 showing lower cost per outcome ($5.40)."
+      },
+      {
+        "source_id": "delivery_2153",
+        "detail": "Ad 29 performance in Dallas-Fort Worth scope 1220 showing higher cost per outcome ($6.66)."
+      },
+      {
+        "source_id": "scope_1220",
+        "detail": "Eligible scope in Dallas-Fort Worth with max spend cap of USD 145."
+      }
+    ],
+    "rationale": "Reference extract delivery_2155 contains partial-window data and unavailable metrics from a past flight, meaning it does not provide a reliable benchmark for active decision-making. For households in Dallas–Fort Worth with four active lines and completed ports (scope_1220), the budget is allocated entirely to ad_28 because it achieves a superior cost per outcome ($5.40 vs $6.66) while remaining well within the number transfer failure rate guardrail."
+  }
+}

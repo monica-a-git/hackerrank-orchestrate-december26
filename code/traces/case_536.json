@@ -1,0 +1,371 @@
+{
+  "case_id": "case_536",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-23",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "summary": "Stripe · Get merchants to complete their first Payment Link checkout"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_536",
+        "as_of": "2026-10-23"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_536",
+        "as_of": "2026-10-23",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_536",
+        "as_of": "2026-10-23"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_23",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 11
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_536",
+        "ad_id": "ad_107"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_536",
+        "ad_id": "ad_108"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_536",
+        "ad_id": "ad_109"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_536",
+        "ad_id": "ad_110"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_536",
+        "ad_id": "ad_111"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_536",
+        "ad_id": "ad_112"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_536",
+        "ad_id": "ad_177"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_536",
+        "ad_id": "ad_178"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_536",
+        "ad_id": "ad_191"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_536",
+        "ad_id": "ad_204"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_536",
+        "ad_id": "ad_205"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 25748,
+      "cached_input_tokens": 0,
+      "output_tokens": 1532,
+      "thinking_tokens": 0,
+      "latency_ms": 4210.17,
+      "estimated_standard_cost_usd": 0.0031876,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_536",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_204",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 275
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 34
+      },
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 220
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 46
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_205",
+        "element": "cta",
+        "proposed_change": "Test an explicit 'Learn More' CTA button instead of 'Sign Up' while keeping the creator talking head and product demo fully fixed.",
+        "reference": "00:44-00:45",
+        "reason": "Ad_205 outperformed ad_204 (cost per outcome of $7.87 vs $10.65), and isolating the CTA variation helps determine engagement impact.",
+        "source_id": "ad_205"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_536",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm 02 (ad_205) achieved 46 qualifying outcomes at a cost per outcome of $7.87 and 0.0% live mode misrouting rate, outperforming Arm 01 (ad_204) which achieved 34 outcomes at $10.65. Both arms met the secondary limit (<=",
+        "decision_rule": "",
+        "estimated_cost_usd": 724.4,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": true
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "control_cta",
+          "variant_cta"
+        ],
+        "varied": [
+          "CTA button text"
+        ],
+        "held_fixed": [
+          "Approved creator cue, audience, placement, offer, destination, and core video asset"
+        ],
+        "finding": "",
+        "decision_rule": "Switch to variant if cost per outcome decreases while live_mode_misrouting_rate remains <= 2.0%.",
+        "estimated_cost_usd": 140,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_536",
+        "detail": "Client request for one US Eastern Payment Link placement with a $140 budget."
+      },
+      {
+        "source_id": "scope_1333",
+        "detail": "Eligible US Eastern LinkedIn desktop feed scope for small merchants."
+      },
+      {
+        "source_id": "ad_205",
+        "detail": "Winning test variant ad delivering a $7.87 cost per outcome."
+      },
+      {
+        "source_id": "ad_204",
+        "detail": "Comparative test variant ad delivering a $10.65 cost per outcome."
+      },
+      {
+        "source_id": "ab-test_536",
+        "detail": "Completed A/B test results separating ad_204 and ad_205 performance."
+      },
+      {
+        "source_id": "ad-limit_849",
+        "detail": "Active trafficking handoff limit for ad_205 in scope_1333."
+      }
+    ],
+    "rationale": "Stripe's US Eastern Payment Link placement should allocate the full $140 budget to ad_205, which achieved the superior cost per outcome ($7.87 versus ad_204's $10.65) while maintaining a 0.0% live mode misrouting rate. The analyzed A/B test (ab-test_536) confirmed ad_205's stronger conversion efficiency under identical audience and placement conditions. A controlled follow-up test is proposed to evaluate a CTA adjustment on ad_205 while keeping the approved creator video and destination fixed."
+  }
+}

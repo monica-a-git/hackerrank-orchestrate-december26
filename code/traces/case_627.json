@@ -1,0 +1,365 @@
+{
+  "case_id": "case_627",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_30"
+      },
+      "summary": "GitHub · Get more teams to complete a first GitHub Copilot app workflow"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_627",
+        "as_of": "2026-11-13"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_627",
+        "as_of": "2026-11-13",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_627",
+        "as_of": "2026-11-13"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_30",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_627",
+        "ad_id": "ad_139"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_627",
+        "ad_id": "ad_140"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_627",
+        "ad_id": "ad_141"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_627",
+        "ad_id": "ad_142"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_627",
+        "ad_id": "ad_187"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_627",
+        "ad_id": "ad_202"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_627",
+        "ad_id": "ad_203"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 16694,
+      "cached_input_tokens": 2035,
+      "output_tokens": 1723,
+      "thinking_tokens": 0,
+      "latency_ms": 4810.75,
+      "estimated_standard_cost_usd": 0.00220597,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 18598,
+      "cached_input_tokens": 0,
+      "output_tokens": 1706,
+      "thinking_tokens": 0,
+      "latency_ms": 3827.64,
+      "estimated_standard_cost_usd": 0.0025422,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 2 validation errors for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value='<=', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=12.0, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_627",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1377"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_202",
+        "scope": {
+          "scope_id": "scope_1377"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 305
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 47
+      },
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1377"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 294
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 64
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_203",
+        "element": "video timeline and highlights section display",
+        "proposed_change": "Ensure the generated draft with its visible Highlights section remains prominently featured while adjusting the concluding CTA framing.",
+        "reference": "00:05-00:11",
+        "reason": "Meets output-verification slot requirements from the signed trafficking handoff.",
+        "source_id": "ad_203"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_627",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad presentation / variant footage (ad_202 vs ad_203)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 02 (ad_203) achieved a lower cost per outcome ($6.55 vs $8.92) with a confirmed secondary workflow verification failure rate of 8.16% (meeting the <=12% limit). Arm 01 (ad_202) achieved 8.20% failure rate. Delivery was isolated by variant under matched conditions.",
+        "decision_rule": "",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "control_ad_203",
+          "test_variant"
+        ],
+        "varied": [
+          "refined CTA timing and highlight text framing"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "core video demo"
+        ],
+        "finding": "",
+        "decision_rule": "Switch to test variant if cost_per_outcome improves by >=5% while workflow_verification_failure_rate remains <=12%.",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_627",
+        "detail": "Client request and request parameters."
+      },
+      {
+        "source_id": "campaign_30",
+        "detail": "Campaign brief and success criteria."
+      },
+      {
+        "source_id": "scope_1377",
+        "detail": "Northeast YouTube in-feed eligible scope."
+      },
+      {
+        "source_id": "ad-limit_837",
+        "detail": "Signed trafficking handoff and placement rules for ad_202."
+      },
+      {
+        "source_id": "ad-limit_838",
+        "detail": "Signed trafficking handoff and placement rules for ad_203."
+      },
+      {
+        "source_id": "delivery_2369",
+        "detail": "Performance and segment metrics for ad_202 in scope_1377."
+      },
+      {
+        "source_id": "delivery_2370",
+        "detail": "Performance and segment metrics for ad_203 in scope_1377."
+      },
+      {
+        "source_id": "ab-test_627",
+        "detail": "Completed A/B test comparison between ad_202 and ad_203."
+      },
+      {
+        "source_id": "ad_202",
+        "detail": "Ad variant 202 visual inspection and copy."
+      },
+      {
+        "source_id": "ad_203",
+        "detail": "Ad variant 203 visual inspection and copy."
+      }
+    ],
+    "rationale": "The Northeast GitHub Copilot exercise slot is allocated entirely to ad_203 ($130.00 spend), which outperformed ad_202 with a lower cost per outcome ($6.55 vs $8.92) and a passing secondary failure rate (8.16% vs 8.20%), both well within the 12% limit. The completed A/B test (ab-test_627) confirmed Arm 02's superior primary metric while holding audience, placement, and offer fixed. The served cut conforms to the live brief and signed handoff requiring visible draft highlights rather than setup modals. One follow-up test is proposed to refine CTA timing while keeping the approved cue and destination fixed."
+  }
+}

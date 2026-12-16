@@ -1,0 +1,244 @@
+{
+  "case_id": "case_419",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-28",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "summary": "IKEA · Get the free wall-anchoring kit"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_419",
+        "as_of": "2026-01-28"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_419",
+        "as_of": "2026-01-28",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_419",
+        "as_of": "2026-01-28"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_01",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_419",
+        "ad_id": "ad_01"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_419",
+        "ad_id": "ad_05"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 8225,
+      "cached_input_tokens": 0,
+      "output_tokens": 1414,
+      "thinking_tokens": 0,
+      "latency_ms": 3011.83,
+      "estimated_standard_cost_usd": 0.0013881,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_419",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_906"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_907"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 25.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_906"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 370
+        },
+        "spend_usd": 224.19,
+        "qualifying_outcomes": 63
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_906"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 224
+        },
+        "spend_usd": 224.19,
+        "qualifying_outcomes": 45
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_907"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 226
+        },
+        "spend_usd": 238.2,
+        "qualifying_outcomes": 36
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_419",
+        "detail": "Client request specifies $120 budget and rules for funding confirmed eligible kit requests."
+      },
+      {
+        "source_id": "scope_906",
+        "detail": "New York City scope with maximum spend limit of $60.00."
+      },
+      {
+        "source_id": "scope_907",
+        "detail": "Chicago scope with maximum spend limit of $35.00."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Top-performing creative variant ad_01 in New York City with a cost per outcome of $3.56."
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "Creative variant ad_05 delivering in Chicago with a cost per outcome of $6.62."
+      },
+      {
+        "source_id": "ad-limit_332",
+        "detail": "Active placement approval cap for ad_01 in scope_906 set to $60.00."
+      },
+      {
+        "source_id": "delivery_1702",
+        "detail": "Confirmed delivery metrics for ad_01 in NYC showing 63 qualifying outcomes and 9.46% rejection rate."
+      },
+      {
+        "source_id": "delivery_1704",
+        "detail": "Confirmed delivery metrics for ad_05 in Chicago showing 36 qualifying outcomes and 9.73% rejection rate."
+      }
+    ],
+    "rationale": "We should fund variant ad_01 in New York City (scope_906) up to its maximum approved spend limit of $60.00, and variant ad_05 in Chicago (scope_907) up to its maximum available limit of $35.00. Variant ad_01 demonstrated superior cost efficiency with a cost per qualifying outcome of $3.56 compared to ad_05's $4.98 in NYC. Both ads successfully met the secondary guardrail requiring a kit eligibility rejection rate of 12% or lower. With a total budget of $120.00, allocating $60.00 to ad_01 (NYC) and $35.00 to ad_05 (Chicago) fully exhausts the available room across approved market limits while leaving $25.00 unallocated."
+  }
+}

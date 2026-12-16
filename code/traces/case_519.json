@@ -1,0 +1,241 @@
+{
+  "case_id": "case_519",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "summary": "Postman · Get more platform engineering guide downloads"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_519",
+        "as_of": "2026-02-21"
+      },
+      "summary": {
+        "scopes": 4,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_519",
+        "as_of": "2026-02-21",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_519",
+        "as_of": "2026-02-21"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_05",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_519",
+        "ad_id": "ad_24"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_519",
+        "ad_id": "ad_25"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8348,
+      "cached_input_tokens": 0,
+      "output_tokens": 1306,
+      "thinking_tokens": 0,
+      "latency_ms": 3262.37,
+      "estimated_standard_cost_usd": 0.0013572,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_519",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_984"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_984"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 189
+        },
+        "spend_usd": 376.56,
+        "qualifying_outcomes": 138
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_985"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 19,
+          "denominator": 342
+        },
+        "spend_usd": 376.56,
+        "qualifying_outcomes": 90
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_986"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 312
+        },
+        "spend_usd": 376.56,
+        "qualifying_outcomes": 108
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_519",
+        "detail": "Client question and budget constraints for case_519."
+      },
+      {
+        "source_id": "campaign_05",
+        "detail": "Campaign briefing defining success criteria and primary/secondary metrics."
+      },
+      {
+        "source_id": "scope_984",
+        "detail": "Eligible scope for US mobile iOS traffic with a max spend cap of USD 140."
+      },
+      {
+        "source_id": "scope_985",
+        "detail": "Eligible scope for US desktop web traffic with a max spend cap of USD 0."
+      },
+      {
+        "source_id": "scope_986",
+        "detail": "Eligible scope for CA mobile Android traffic with a max spend cap of USD 140."
+      },
+      {
+        "source_id": "scope_987",
+        "detail": "Ineligible scope for CA desktop traffic."
+      },
+      {
+        "source_id": "delivery_1814",
+        "detail": "Historical performance for ad_24 on scope_984 showing cost per outcome of $2.73."
+      },
+      {
+        "source_id": "delivery_1816",
+        "detail": "Historical performance for ad_25 on scope_986 showing cost per outcome of $3.49."
+      },
+      {
+        "source_id": "secondary-report_1883",
+        "detail": "Confirmed failed guide delivery rate of 6.35% for scope_984 meeting the <=8% limit."
+      }
+    ],
+    "rationale": "The next spend is backed by the most efficient qualified delivery for unique intended PDF downloads in scope_984 (US mobile iOS), achieving a confirmed cost per outcome of $2.73 and a failed guide delivery rate of 6.35% (meeting the <=8% limit). The geographic and device breakdown matters because performance varies across markets and platforms, with scope_984 offering the lowest cost per outcome among eligible scopes with active spending capacity. The full USD 140 budget is allocated to scope_984 in accordance with its maximum spend cap."
+  }
+}

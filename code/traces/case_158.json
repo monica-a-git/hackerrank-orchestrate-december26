@@ -1,0 +1,196 @@
+{
+  "case_id": "case_158",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "summary": "Bose · Sell the Bose Coastal Collection before it sells out"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_158",
+        "as_of": "2026-06-17"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_158",
+        "as_of": "2026-06-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_158",
+        "as_of": "2026-06-17"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_26",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_158",
+        "ad_id": "ad_123"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_158",
+        "ad_id": "ad_124"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 6589,
+      "cached_input_tokens": 0,
+      "output_tokens": 1015,
+      "thinking_tokens": 0,
+      "latency_ms": 2909.07,
+      "estimated_standard_cost_usd": 0.0010649,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_158",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1387"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1387"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 858
+        },
+        "spend_usd": 996.93,
+        "qualifying_outcomes": 220
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1387"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 720
+        },
+        "spend_usd": 996.93,
+        "qualifying_outcomes": 176
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_158",
+        "detail": "Client question requesting allocation of $155 block for Bose and specifying signed contribution values ($22 for ad_123, $25 for ad_124)."
+      },
+      {
+        "source_id": "scope_1387",
+        "detail": "Active scope in New York meeting return rate limits and spend caps."
+      },
+      {
+        "source_id": "delivery_2383",
+        "detail": "Historical performance for ad_123 yielding 0.220677 outcomes per spend dollar and 5.13% return rate."
+      },
+      {
+        "source_id": "delivery_2384",
+        "detail": "Historical performance for ad_124 yielding 0.176542 outcomes per spend dollar and 4.17% return rate."
+      }
+    ],
+    "rationale": "To maximize net contribution from retained eligible units, we evaluate the net value per dollar for both eligible ads using the specified signed contributions ($22 per qualifying unit for ad_123 and $25 for ad_124) minus ad spend. Ad_123 achieves an outcomes-per-spend ratio of 0.220677, yielding an expected net value per dollar of (0.220677 * $22) - $1 = $3.86 per dollar spent. Ad_124 achieves 0.176542 outcomes per spend dollar, yielding (0.176542 * $25) - $1 = $3.41 per dollar spent. Both ads meet the coastal collection return rate limit of <=8% (ad_123 at 5.13% and ad_124 at 4.17%). Because ad_123 delivers higher net value per dollar, it should lead and receive the full $155 allocation."
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "case_id": "case_257",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-17",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "summary": "DraftKings · Get football fans through their first app session"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_257",
+        "as_of": "2026-09-17"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_257",
+        "as_of": "2026-09-17",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_257",
+        "as_of": "2026-09-17"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_14",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_257",
+        "ad_id": "ad_164"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_257",
+        "ad_id": "ad_63"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_257",
+        "ad_id": "ad_64"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8336,
+      "cached_input_tokens": 0,
+      "output_tokens": 1294,
+      "thinking_tokens": 0,
+      "latency_ms": 3727.05,
+      "estimated_standard_cost_usd": 0.0013512,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9690,
+      "cached_input_tokens": 0,
+      "output_tokens": 1296,
+      "thinking_tokens": 0,
+      "latency_ms": 2877.44,
+      "estimated_standard_cost_usd": 0.0014874,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 3,
+      "phase": "repair_2",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9695,
+      "cached_input_tokens": 0,
+      "output_tokens": 1294,
+      "thinking_tokens": 961,
+      "latency_ms": 8628.88,
+      "estimated_standard_cost_usd": 0.0018715,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Proposed comparison fits_budget (True) inconsistent with available (0) vs cost (140)"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": false,
+      "errors": [
+        "Proposed comparison available_for_test_usd (140) != unallocated_budget_usd (0)"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_257",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1192"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1192"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 360
+        },
+        "spend_usd": 604.38,
+        "qualifying_outcomes": 78
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1192"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 264
+        },
+        "spend_usd": 604.38,
+        "qualifying_outcomes": 78
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_63",
+        "element": "Ad copy and framing",
+        "proposed_change": "Incorporate explicit framing explaining the first app session more plainly to improve verified opens and eligibility.",
+        "reference": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "reason": "Placement approval requires the shipped creative to use the Battle Royale first-session explainer while maintaining compliance with the secondary rejection rate limit.",
+        "source_id": "ad_63"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_standard_battle_royale",
+          "arm_02_plain_first_session_explanation"
+        ],
+        "varied": [
+          "First session explainer clarity in copy"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to plain first-session explanation if it lowers install eligibility rejection rate below 1.67% while maintaining cost per eligible first app open <= $7.75.",
+        "estimated_cost_usd": 140,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_257",
+        "detail": "Client request and constraints for case_257."
+      },
+      {
+        "source_id": "campaign_14",
+        "detail": "Campaign brief for DraftKings first session campaign."
+      },
+      {
+        "source_id": "scope_1192",
+        "detail": "Eligible scope 1192 with max spend of USD 140."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Ad variant 63 featuring Battle Royale formatting."
+      },
+      {
+        "source_id": "ad_64",
+        "detail": "Ad variant 64 featuring football season app content."
+      },
+      {
+        "source_id": "delivery_2116",
+        "detail": "Delivery metrics for ad_63 showing confirmed primary and secondary performance."
+      },
+      {
+        "source_id": "delivery_2117",
+        "detail": "Delivery metrics for ad_64 showing confirmed primary and secondary performance."
+      }
+    ],
+    "rationale": "Under the placement review and campaign constraints, ad_63 is fully compliant, featuring the required Battle Royale first-session explainer and meeting the secondary install eligibility rejection rate limit (1.67% vs. 5.0% cap). Ad_64 features general football season content rather than the mandatory Battle Royale framing. We allocate the full $140 budget to ad_63 under scope_1192. Explaining the first session more plainly in future copy tests can further improve verified opens and reduce rejection rates."
+  }
+}

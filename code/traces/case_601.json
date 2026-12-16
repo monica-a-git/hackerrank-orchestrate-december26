@@ -1,0 +1,249 @@
+{
+  "case_id": "case_601",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_03"
+      },
+      "summary": "Starbucks · From ad click to first app order"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_601",
+        "as_of": "2026-06-06"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_601",
+        "as_of": "2026-06-06",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_601",
+        "as_of": "2026-06-06"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_03",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_601",
+        "ad_id": "ad_12"
+      },
+      "summary": {
+        "media_type": "text_only",
+        "cache_hit": false,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_601",
+        "ad_id": "ad_13"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_601",
+        "ad_id": "ad_17"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10553,
+      "cached_input_tokens": 0,
+      "output_tokens": 1286,
+      "thinking_tokens": 0,
+      "latency_ms": 3593.44,
+      "estimated_standard_cost_usd": 0.0015697,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_601",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 31,
+          "denominator": 403
+        },
+        "spend_usd": 732.72,
+        "qualifying_outcomes": 128
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        },
+        "spend_usd": 732.72,
+        "qualifying_outcomes": 160
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "image/visual bundle deal frame",
+        "proposed_change": "Incorporate a UGC-style selfie or close-up aesthetic featuring an influencer or customer holding the product and highlighting a clear bundled offer or value meal deal inspired by Dunkin' ad_17.",
+        "reference": "ad_17",
+        "reason": "Dunkin' ad_17 demonstrates strong click-through and social proof via a UGC selfie style framing holding the bundle items, inspiring a controlled test to improve engagement.",
+        "source_id": "ad_17"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_control",
+          "arm_02_ugc_bundle"
+        ],
+        "varied": [
+          "visual creative style (standard app UI/pickup demonstration vs UGC selfie style product bundle presentation)"
+        ],
+        "held_fixed": [
+          "audience (New iPhone customers in Seattle)",
+          "placement (Facebook feed)",
+          "offer and CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to UGC bundle variant if cost per qualifying outcome is lower and seven_day_uninstall_rate remains <= 10.0%.",
+        "estimated_cost_usd": 280.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_601",
+        "detail": "Client question and budget constraints for case_601."
+      },
+      {
+        "source_id": "campaign_03",
+        "detail": "Starbucks campaign brief and testing allowance rules."
+      },
+      {
+        "source_id": "delivery_2345",
+        "detail": "Performance metrics for ad_13 in scope_1361."
+      },
+      {
+        "source_id": "delivery_2346",
+        "detail": "Performance metrics for ad_12 in scope_1361."
+      },
+      {
+        "source_id": "delivery_2348",
+        "detail": "Dunkin peer reference extract for delivery review."
+      },
+      {
+        "source_id": "ad_17",
+        "detail": "Peer ad creative inspiring the UGC bundle recommendation."
+      }
+    ],
+    "rationale": "Dunkin' ad delivery delivery_2348 shows a cost per outcome of $6.95 with an unavailable secondary uninstall rate (making it unsuitable for setting a strict engagement target). For first fulfilled orders, ad_13 in scope_1361 makes complete client sense as it passes guardrails with a superior cost per outcome of $4.58 and a 6.52% uninstall rate, receiving the full $130 budget allocation. Inspired by peer ad_17's UGC-style breakfast bundle presentation, a creative test is proposed combining UGC framing, though deferred due to current budget limits."
+  }
+}

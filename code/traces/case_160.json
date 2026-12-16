@@ -1,0 +1,250 @@
+{
+  "case_id": "case_160",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-13",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "summary": "Cadbury · Secret Santa Postal Service"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_160",
+        "as_of": "2026-12-13"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_160",
+        "as_of": "2026-12-13",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 4
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_160",
+        "as_of": "2026-12-13"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_04",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_160",
+        "ad_id": "ad_20"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_160",
+        "ad_id": "ad_21"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_160",
+        "ad_id": "ad_23"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10425,
+      "cached_input_tokens": 0,
+      "output_tokens": 1277,
+      "thinking_tokens": 0,
+      "latency_ms": 3227.83,
+      "estimated_standard_cost_usd": 0.0015533,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_160",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1144"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1144"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 19,
+          "denominator": 475
+        },
+        "spend_usd": 1135.4,
+        "qualifying_outcomes": 140
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1144"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 520
+        },
+        "spend_usd": 1135.4,
+        "qualifying_outcomes": 100
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "image",
+        "proposed_change": "Incorporate traditional holiday warmth and luxury decorative framing inspired by Lindt's holiday aesthetic while keeping the Secret Santa hook.",
+        "reference": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+        "reason": "Lindt ad_20 demonstrates strong visual engagement with rich red velvet framing and festive tree decoration that can inspire elevated seasonal appeal for Cadbury.",
+        "source_id": "ad_20"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_current_postal_worker",
+          "arm_02_lindt_inspired_luxury_framing"
+        ],
+        "varied": [
+          "visual framing and holiday tree background inspired by Lindt luxury style"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to Lindt-inspired framing if cost_per_outcome decreases by >= 5% while rejected_eligible_area_claim_rate remains <= 8.0%.",
+        "estimated_cost_usd": 135.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_160",
+        "detail": "Client request and budget details."
+      },
+      {
+        "source_id": "delivery_2050",
+        "detail": "Reference extract for Lindt peer delivery and engagement."
+      },
+      {
+        "source_id": "delivery_2047",
+        "detail": "Confirmed metrics for ad_21 in scope_1144."
+      },
+      {
+        "source_id": "delivery_2048",
+        "detail": "Confirmed metrics for ad_23 in scope_1144."
+      },
+      {
+        "source_id": "ad_20",
+        "detail": "Peer creative inspection for Lindt luxury framing."
+      },
+      {
+        "source_id": "scope_1144",
+        "detail": "Eligible scope and max spend cap for Greater London."
+      }
+    ],
+    "rationale": "Lindt cannot be used to set a direct quantitative engagement target for Cadbury because Lindt ads operate as peer campaigns with unavailable primary qualifying claim metrics. Client spend for confirmed free-gift claims makes sense on ad_21 in scope_1144, which achieves a confirmed cost per outcome of $8.11 and meets the secondary limit. Peer ad_20 from Lindt inspires a creative recommendation to test luxury holiday visual framing, though the proposed test does not fit the remaining zero unallocated budget."
+  }
+}

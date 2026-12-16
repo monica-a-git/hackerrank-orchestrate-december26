@@ -1,0 +1,200 @@
+{
+  "case_id": "case_602",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "summary": "LinkedIn · Get B2B marketers to launch their first LinkedIn ad"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_602",
+        "as_of": "2026-08-28"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_602",
+        "as_of": "2026-08-28",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 6,
+        "scope_ad_pairs": 6,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_602",
+        "as_of": "2026-08-28"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_28",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_602",
+        "ad_id": "ad_131"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_602",
+        "ad_id": "ad_132"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9610,
+      "cached_input_tokens": 0,
+      "output_tokens": 969,
+      "thinking_tokens": 0,
+      "latency_ms": 2610.58,
+      "estimated_standard_cost_usd": 0.0013486,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_602",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 205
+        },
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 110
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 584
+        },
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 70
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_602",
+        "detail": "Client request and budget constraints for campaign_28"
+      },
+      {
+        "source_id": "scope_1047",
+        "detail": "Eligible scope in Texas for first sandbox campaigns published with a max spend of USD 120"
+      },
+      {
+        "source_id": "delivery_1905",
+        "detail": "Ad ad_131 in Texas achieved confirmed cost per outcome of $3.49 and failure rate of 4.88%"
+      },
+      {
+        "source_id": "delivery_1906",
+        "detail": "Ad ad_132 in Texas achieved confirmed cost per outcome of $5.49 and failure rate of 7.53%"
+      },
+      {
+        "source_id": "secondary-report_1974",
+        "detail": "Secondary metric failure rate confirmed at 4.88% for ad_131"
+      }
+    ],
+    "rationale": "The next spend is backed by ad_131 in scope_1047 (Texas), which delivered the most efficient qualified cost per verified first sandbox campaign published at $3.49 per outcome and a confirmed failure rate of 4.88%, well below the 10% limit. The breakdown by geographic scope and ad variant matters because only scope_1047 is eligible (with each eligible organization counted once upon publication), and ad_131 outperforms ad_132 ($5.49 per outcome). The entire $120 budget is allocated to ad_131 within scope_1047, leaving $0 unallocated."
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "case_id": "case_406",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_24"
+      },
+      "summary": "Lovable · Get first-time builders to publish a working project"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_406",
+        "as_of": "2026-02-04"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_406",
+        "as_of": "2026-02-04",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_406",
+        "as_of": "2026-02-04"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_24",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_406",
+        "ad_id": "ad_113"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_406",
+        "ad_id": "ad_114"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 8668,
+      "cached_input_tokens": 2024,
+      "output_tokens": 1245,
+      "thinking_tokens": 0,
+      "latency_ms": 3288.1,
+      "estimated_standard_cost_usd": 0.001213,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_406",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "allocation_usd": 72.0
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 459
+        },
+        "spend_usd": 352.45,
+        "qualifying_outcomes": null
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 321
+        },
+        "spend_usd": 418.5,
+        "qualifying_outcomes": 50
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_113",
+        "element": "copy",
+        "proposed_change": "Revise copy to incorporate starter workflow verification emphasis similar to ad_114 to improve conversion clarity.",
+        "reference": "ad_copy",
+        "reason": "Current cohort qualifying outcomes count is settled at zero/pending review while meeting failure rate guards.",
+        "source_id": "ad_113"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_original_copy",
+          "arm_02_revised_workflow_copy"
+        ],
+        "varied": [
+          "ad copy framing"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "budget",
+          "media asset"
+        ],
+        "finding": "Current cohort for ad_113 has a settled count of zero qualifying outcomes pending review.",
+        "decision_rule": "Switch budget to ad_113 variant if cost per verified project drops below ad_114 benchmark while keeping post_publish_verification_failure_rate <= 10.0%.",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 73.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_406",
+        "detail": "Client question and account constraints regarding ad_113 cohort and test recommendations."
+      },
+      {
+        "source_id": "campaign_24",
+        "detail": "Campaign brief for Lovable first-time builders."
+      },
+      {
+        "source_id": "scope_534",
+        "detail": "Active delivery scope for US Northeast LinkedIn mobile iOS."
+      },
+      {
+        "source_id": "ad-limit_108",
+        "detail": "Governing ad spend limit of USD 72.0 for ad_114."
+      },
+      {
+        "source_id": "delivery_1127",
+        "detail": "Delivery metrics and pending outcome status for ad_113."
+      },
+      {
+        "source_id": "delivery_1128",
+        "detail": "Delivery metrics and confirmed cost per outcome for ad_114."
+      }
+    ],
+    "rationale": "We commit USD 72.0 to ad_114 under its governing ad limit, leaving USD 73.0 unallocated from the USD 145 budget. Ad_113 currently has a settled count of zero qualifying outcomes pending review and cannot be funded further until outcomes clear. A follow-up creative test for ad_113 is proposed with revised workflow copy, but its estimated cost exceeds the current unallocated testing budget."
+  }
+}

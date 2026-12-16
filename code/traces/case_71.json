@@ -1,0 +1,345 @@
+{
+  "case_id": "case_71",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "summary": "JBL · Sell Soundgear Clips for everyday plans"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_71",
+        "as_of": "2026-07-16"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_71",
+        "as_of": "2026-07-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_71",
+        "as_of": "2026-07-16"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_25",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_71",
+        "ad_id": "ad_117"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_71",
+        "ad_id": "ad_118"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_71",
+        "ad_id": "ad_119"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_71",
+        "ad_id": "ad_120"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_71",
+        "ad_id": "ad_121"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_71",
+        "ad_id": "ad_122"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_71",
+        "ad_id": "ad_181"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_71",
+        "ad_id": "ad_200"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_71",
+        "ad_id": "ad_201"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.6-flash",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 23906,
+      "cached_input_tokens": 0,
+      "output_tokens": 1540,
+      "thinking_tokens": 0,
+      "latency_ms": 8816.94,
+      "estimated_standard_cost_usd": 0.0110218,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_71",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_200",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 300
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 51
+      },
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 315
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 69
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_201",
+        "element": "video hook and opening segment",
+        "proposed_change": "Test an opening segment featuring an extreme close-up side profile shot of the blue open-ear clip on the ear during movement to evaluate impact on click-through and retained order cost.",
+        "reference": "00:00-00:03",
+        "reason": "The initial seconds of ad_201 currently show a forward-facing runner advice scene; introducing a clear side profile product hook may increase early engagement.",
+        "source_id": "ad_201"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_71",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation format / video edit variant (ad_200 vs ad_201)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience, placement, delivery dates, qualifying cohort, offer, and destination"
+        ],
+        "finding": "Arm 02 (ad_201) achieved a lower cost per outcome ($9.94 vs $13.45) with 69 qualifying outcomes vs 51 for Arm 01 (ad_200). Both arms met the secondary return rate limit (6.35% and 6.67% <= 10.0%). The test isolated the presentation change across identical targeting and delivery conditions.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control: ad_201 (standard training-story hook)",
+          "Treatment: ad_201 with side-profile product hook"
+        ],
+        "varied": [
+          "video opening segment / hook footage"
+        ],
+        "held_fixed": [
+          "audience (scope_1094), placement, offer, destination, CTA, and spend"
+        ],
+        "finding": null,
+        "decision_rule": "Adopt the treatment hook if it achieves a lower cost_per_outcome than control while maintaining an eligible_soundgear_clips_return_rate <= 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_71",
+        "detail": "Client request and campaign parameters for JBL Soundgear Clips in California."
+      },
+      {
+        "source_id": "scope_1094",
+        "detail": "Eligible California scope for Instagram feed open-ear earbuds audience."
+      },
+      {
+        "source_id": "ab-test_71",
+        "detail": "Completed A/B test comparing ad_200 (arm_01) and ad_201 (arm_02)."
+      },
+      {
+        "source_id": "ad-limit_820",
+        "detail": "Signed handoff and spend limit governing ad_201 in scope_1094."
+      },
+      {
+        "source_id": "delivery_1979",
+        "detail": "Delivery performance data for ad_201 showing 69 qualifying outcomes at $9.94 cost per outcome."
+      },
+      {
+        "source_id": "ad_201",
+        "detail": "Winning ad variant asset details and visual timeline."
+      }
+    ],
+    "rationale": "Both ad_200 and ad_201 are compliant and eligible for buy under scope_1094. The completed trial (ab-test_71) established that ad_201 outperforms ad_200 with a cost per outcome of $9.94 vs $13.45 and 69 vs 51 retained orders, with both passing the secondary return rate limit (6.35% and 6.67% <= 10%). We allocate the full $150 budget to ad_201 today. A follow-up A/B test is proposed to test an updated opening hook while holding audience, placement, CTA, and offer fixed."
+  }
+}

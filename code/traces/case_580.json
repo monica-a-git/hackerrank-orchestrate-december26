@@ -1,0 +1,229 @@
+{
+  "case_id": "case_580",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_18"
+      },
+      "summary": "Amazon · Win the first Amazon Grocery basket"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_580",
+        "as_of": "2026-07-05"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_580",
+        "as_of": "2026-07-05",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_580",
+        "as_of": "2026-07-05"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_18",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 7
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_580",
+        "ad_id": "ad_81"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_580",
+        "ad_id": "ad_82"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 7928,
+      "cached_input_tokens": 0,
+      "output_tokens": 986,
+      "thinking_tokens": 0,
+      "latency_ms": 2711.77,
+      "estimated_standard_cost_usd": 0.0011872,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 9031,
+      "cached_input_tokens": 0,
+      "output_tokens": 980,
+      "thinking_tokens": 0,
+      "latency_ms": 2550.96,
+      "estimated_standard_cost_usd": 0.0012951,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_580",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_634"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_634"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 121,
+          "denominator": 1100
+        },
+        "spend_usd": 1198.68,
+        "qualifying_outcomes": 204
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_634"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 96,
+          "denominator": 1200
+        },
+        "spend_usd": 1198.68,
+        "qualifying_outcomes": 144
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_580",
+        "detail": "Question specifies optimizing for fulfilled first grocery orders with a maximum substitution rate of 10% and a $160 budget."
+      },
+      {
+        "source_id": "campaign_18",
+        "detail": "Campaign brief for Amazon Grocery first-order acquisition."
+      },
+      {
+        "source_id": "scope_634",
+        "detail": "Eligible scope in Atlanta for mobile iOS users aged 35-54 with a max spend of $160."
+      },
+      {
+        "source_id": "delivery_1281",
+        "detail": "Ad 81 in scope 634 exceeded the substitution rate limit at 11% (limit 10%), failing guardrails."
+      },
+      {
+        "source_id": "delivery_1282",
+        "detail": "Ad 82 in scope 634 met the substitution rate guardrail at 8% (limit 10%) and is eligible for funding."
+      },
+      {
+        "source_id": "secondary-report_1350",
+        "detail": "Confirmation report for Ad 81 substitution rate (11%)."
+      },
+      {
+        "source_id": "secondary-report_1351",
+        "detail": "Confirmation report for Ad 82 substitution rate (8%)."
+      }
+    ],
+    "rationale": "Ad 81 is disqualified because its substitution rate of 11% violates the client's 10% maximum substitution rate guardrail. Ad 82 successfully meets the substitution rate limit at 8% and is therefore allocated the full $160 budget for scope 634. No unallocated budget remains."
+  }
+}

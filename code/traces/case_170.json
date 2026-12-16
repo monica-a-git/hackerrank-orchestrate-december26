@@ -1,0 +1,267 @@
+{
+  "case_id": "case_170",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-25",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_23"
+      },
+      "summary": "Stripe · Get merchants to complete their first Payment Link checkout"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_170",
+        "as_of": "2026-10-25"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_170",
+        "as_of": "2026-10-25",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_170",
+        "as_of": "2026-10-25"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_23",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 11
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_170",
+        "ad_id": "ad_107"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_170",
+        "ad_id": "ad_108"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_170",
+        "ad_id": "ad_109"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_170",
+        "ad_id": "ad_110"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 1,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "api_key_index": 0,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 12519,
+      "cached_input_tokens": 0,
+      "output_tokens": 1232,
+      "thinking_tokens": 0,
+      "latency_ms": 3437.0,
+      "estimated_standard_cost_usd": 0.0017447,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_170",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1149"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1149"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 175
+        },
+        "spend_usd": 427.85,
+        "qualifying_outcomes": 90
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1149"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 175
+        },
+        "spend_usd": 427.85,
+        "qualifying_outcomes": 70
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_110",
+        "element": "image",
+        "proposed_change": "Incorporate a fast-paced retail or cafe checkout visual showing contactless payment terminals to emulate Square's high-intent merchant onboarding framing.",
+        "reference": "delivery_2057",
+        "reason": "Peer ad delivery_2057 demonstrates effective engagement around merchant payment verification and setup.",
+        "source_id": "delivery_2057"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_stripe_original",
+          "arm_02_square_inspired_visual"
+        ],
+        "varied": [
+          "visual checkout setting"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to arm_02 if cost_per_outcome is lower than arm_01 while keeping live_mode_misrouting_rate <= 2.0 percent.",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_170",
+        "detail": "Client request and parameters for case_170."
+      },
+      {
+        "source_id": "campaign_23",
+        "detail": "Campaign brief for Stripe payment link checkouts."
+      },
+      {
+        "source_id": "scope_1149",
+        "detail": "Eligible US Eastern scope with USD 140 max spend."
+      },
+      {
+        "source_id": "delivery_2054",
+        "detail": "Delivery metrics for ad_107 confirming cost per outcome of $4.75."
+      },
+      {
+        "source_id": "delivery_2057",
+        "detail": "Square peer delivery reference extract demonstrating merchant payment verification."
+      }
+    ],
+    "rationale": "Square cannot be used to set engagement targets or direct metrics for Stripe's campaign tests since Square operates as a peer brand with distinct conversion tracking. For client spend on first completed checkouts, ad_107 in scope_1149 is fully funded up to its $140 limit with a confirmed cost per outcome of $4.75 and zero misrouting rate. The peer creative from Square (delivery_2057, utilizing ad_110) inspires a visual recommendation featuring real-world retail checkout interactions. Because unallocated budget is $0.00, the proposed test-mode creative comparison is deferred due to budget constraints."
+  }
+}

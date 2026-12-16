@@ -1,0 +1,364 @@
+{
+  "case_id": "case_379",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-08",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_29"
+      },
+      "summary": "Cursor · Get developers to review their first Cursor agent change"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_379",
+        "as_of": "2026-10-08"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_379",
+        "as_of": "2026-10-08",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_379",
+        "as_of": "2026-10-08"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_29",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_379",
+        "ad_id": "ad_135"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_379",
+        "ad_id": "ad_136"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_379",
+        "ad_id": "ad_137"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_379",
+        "ad_id": "ad_138"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_379",
+        "ad_id": "ad_185"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_379",
+        "ad_id": "ad_186"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_379",
+        "ad_id": "ad_206"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_379",
+        "ad_id": "ad_207"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 3
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 17831,
+      "cached_input_tokens": 0,
+      "output_tokens": 1999,
+      "thinking_tokens": 0,
+      "latency_ms": 4912.14,
+      "estimated_standard_cost_usd": 0.0025827,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_379",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 402
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 31
+      },
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 414
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 42
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_207",
+        "element": "call-to-action",
+        "proposed_change": "Update the CTA from 'Sign Up' to 'Open the starter exercise' to align with the higher engagement observed on variant ad_206 while keeping the visual framing and core offer fixed.",
+        "reference": "00:23-00:25",
+        "reason": "Variant ad_207 outperformed ad_206 on primary cost-per-outcome ($11.27 vs $15.26), but ad_206 utilized a more specific CTA ('Open the starter exercise') that drove higher initial click interaction.",
+        "source_id": "ad_207"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_379",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Presentation, opening shot/framing, and call-to-action between ad_206 and ad_207"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates, qualifying cohort, offer, and destination"
+        ],
+        "finding": "Arm 02 (ad_207) achieved a lower cost per outcome ($11.27 vs $15.26) and a lower secondary test failure rate (8.7% vs 8.96%), both safely meeting the 12% limit. Arm 01 (ad_206) used the work-session opening shot and 'Open the starter exercise' CTA, while Arm 02 used the discussion teaser opening shot and 'Sign Up' CTA.",
+        "decision_rule": "",
+        "estimated_cost_usd": 946.32,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Call-to-action button copy ('Sign Up' vs 'Open the starter exercise')"
+        ],
+        "held_fixed": [
+          "Audience, Northeast LinkedIn feed placement, video asset ad_207, offer, and landing page"
+        ],
+        "finding": "",
+        "decision_rule": "If cost per first verified agent-change review decreases while first_exercise_test_failure_rate remains <= 12%, adopt the winning CTA.",
+        "estimated_cost_usd": 125.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_379",
+        "detail": "Client request and parameters for Northeast Cursor starter exercise promo."
+      },
+      {
+        "source_id": "campaign_29",
+        "detail": "Campaign brief defining objectives, success criteria, and budget parameters."
+      },
+      {
+        "source_id": "scope_1268",
+        "detail": "Eligible US Northeast LinkedIn feed scope with a max spend limit of USD 125.0."
+      },
+      {
+        "source_id": "ad-limit_861",
+        "detail": "Signed trafficking handoff restricting ad_206 to approved placement footage."
+      },
+      {
+        "source_id": "ad-limit_862",
+        "detail": "Signed trafficking handoff restricting ad_207 to approved placement footage."
+      },
+      {
+        "source_id": "delivery_2219",
+        "detail": "Performance metrics and video segment data for ad_206."
+      },
+      {
+        "source_id": "delivery_2220",
+        "detail": "Performance metrics and video segment data for ad_207."
+      },
+      {
+        "source_id": "ab-test_379",
+        "detail": "Completed A/B test comparing ad_206 and ad_207 in scope_1268."
+      },
+      {
+        "source_id": "secondary-report_2248",
+        "detail": "Secondary metric failure rate for ad_206 (8.96%)."
+      },
+      {
+        "source_id": "secondary-report_2249",
+        "detail": "Secondary metric failure rate for ad_207 (8.70%)."
+      },
+      {
+        "source_id": "outcome-report_5248",
+        "detail": "Final outcome count for ad_206 (31 outcomes)."
+      },
+      {
+        "source_id": "outcome-report_5249",
+        "detail": "Final outcome count for ad_207 (42 outcomes)."
+      },
+      {
+        "source_id": "ad_206",
+        "detail": "Creative inspection and copy details for ad_206."
+      },
+      {
+        "source_id": "ad_207",
+        "detail": "Creative inspection and copy details for ad_207."
+      }
+    ],
+    "rationale": "The Northeast Cursor account selects variant ad_207 for live allocation of USD 125.0 because it achieved a superior primary cost per outcome ($11.27) and lower test failure rate (8.70%) compared to ad_206 ($15.26 and 8.96%). Both variants successfully passed the secondary failure rate limit of 12%. The completed A/B test (ab-test_379) demonstrated that ad_207's discussion teaser framing and 'Sign Up' CTA outperformed ad_206's work-session framing. A follow-up test is proposed to isolate the CTA copy while holding the winning visual asset fixed."
+  }
+}

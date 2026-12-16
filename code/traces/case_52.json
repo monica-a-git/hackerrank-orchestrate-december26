@@ -1,0 +1,284 @@
+{
+  "case_id": "case_52",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "summary": "Amul · Bring people to a new Amul parlour"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_52",
+        "as_of": "2026-05-22"
+      },
+      "summary": {
+        "scopes": 3,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_52",
+        "as_of": "2026-05-22",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 4,
+        "scope_ad_pairs": 4,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_52",
+        "as_of": "2026-05-22"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_16",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_52",
+        "ad_id": "ad_167"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_52",
+        "ad_id": "ad_71"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_52",
+        "ad_id": "ad_72"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 2,
+      "fallback_attempts": [],
+      "input_tokens": 10363,
+      "cached_input_tokens": 0,
+      "output_tokens": 2089,
+      "thinking_tokens": 1574,
+      "latency_ms": 62247.99,
+      "estimated_standard_cost_usd": 0.0122664,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_52",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 180
+        },
+        "spend_usd": 211.32,
+        "qualifying_outcomes": 24
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 327
+        },
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 48
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "image",
+        "proposed_change": "Crop the common storefront photo to display only the top 76% of its height, removing the bottom section showing the Sambhajinagar store address, while keeping the supplied Nashik caption and 'Learn more' CTA unchanged.",
+        "reference": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+        "reason": "Active placement clearance (ad-limit_703) excludes artwork showing another store address and only clears the top 76% crop for the next Nashik booking.",
+        "source_id": "ad_71"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_52",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening line 'Visit the Panchvati parlour in Nashik for this campaign.' in arm_02",
+          "Scope/audience mix (arm_02 includes ineligible open-prospecting scope_193 via delivery_623)"
+        ],
+        "held_fixed": [
+          "Offer and CTA ('Learn more')",
+          "Original body copy and full uncropped storefront media",
+          "Channel (facebook_feed) and delivery dates (2026-03-19)"
+        ],
+        "finding": "arm_01 (ad_71, scope_191) achieved $7.34 CPO (48 outcomes on $352.23 spend) and 9.17% invalid_campaign_code_rate (30/327 <= 10%). arm_02 (ad_167, pooled scope_191 + scope_193) achieved $4.35 CPO (81 outcomes on $352.23 spend) and 8.41% invalid_campaign_code_rate (27/321 <= 10%). However, arm_02 is confounded by ineligible open-prospecting delivery_623 (scope_193, 57 outcomes at $2.47 CPO); within eligible scope_191 alone, ad_167 had $8.80 CPO (24 outcomes on $211.32) vs. $7.34 for ad_71. Nothing can be credited to the new opening line.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_71 (original opening line, top 76% crop)",
+          "ad_167 (new Panchvati opening line, top 76% crop)"
+        ],
+        "varied": [
+          "Opening line ('Visit the Panchvati parlour in Nashik for this campaign.' vs. incumbent)"
+        ],
+        "held_fixed": [
+          "Eligible Nashik audience (scope_191) only",
+          "Top 76% cropped storefront image",
+          "CTA ('Learn more'), body copy, channel, and equal spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the new opening line only if it achieves lower cost_per_outcome than ad_71 in scope_191 while keeping invalid_campaign_code_rate <= 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_52",
+        "detail": "Request parameters: $150 budget, cost_per_outcome objective, invalid_campaign_code_rate <= 10%."
+      },
+      {
+        "source_id": "scope_191",
+        "detail": "Eligible Nashik mobile Android cohort with $150.00 max_spend_usd."
+      },
+      {
+        "source_id": "scope_193",
+        "detail": "Ineligible open prospecting cohort in Nashik (eligible=0)."
+      },
+      {
+        "source_id": "delivery_621",
+        "detail": "ad_71 in scope_191: $352.23 spend, 48 outcomes, $7.34 CPO, 9.17% invalid code rate (30/327)."
+      },
+      {
+        "source_id": "delivery_622",
+        "detail": "ad_167 in scope_191: $211.32 spend, 24 outcomes, $8.80 CPO, 8.33% invalid code rate (15/180)."
+      },
+      {
+        "source_id": "delivery_623",
+        "detail": "ad_167 in ineligible scope_193: $140.91 spend, 57 outcomes, $2.47 CPO, 8.51% invalid code rate (12/141)."
+      },
+      {
+        "source_id": "ab-test_52",
+        "detail": "Pooled comparison confounded by scope_193 refill delivery and unlinked countertop QR repeat-shopper batches."
+      },
+      {
+        "source_id": "ad-limit_703",
+        "detail": "Requires displaying only the top 76% of the storefront photo with supplied Nashik caption and CTA unchanged."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Full image contains Sambhajinagar store address in bottom section, which must be cropped out."
+      }
+    ],
+    "rationale": "Allocate the full $150 budget to ad_71 in eligible Nashik scope_191 ($7.34 CPO, 9.17% invalid code rate <= 10%), which outperformed ad_167 within scope_191 ($8.80 CPO, 8.33% invalid code rate). The dashboard's $4.35 CPO for arm_02 in ab-test_52 is confounded by ineligible open-prospecting delivery_623 (scope_193) and unlinked countertop QR repeat-shopper batches, so nothing can be credited to the new opening line; a clean test in scope_191 is proposed. For the next booking, ad-limit_703 requires displaying only the top 76% of the storefront photo (excluding the Sambhajinagar address) with the supplied Nashik caption and CTA unchanged."
+  }
+}

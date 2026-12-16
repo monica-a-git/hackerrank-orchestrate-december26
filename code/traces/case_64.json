@@ -1,0 +1,234 @@
+{
+  "case_id": "case_64",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "summary": "LinkedIn · Get B2B marketers to launch their first LinkedIn ad"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_64",
+        "as_of": "2026-08-27"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_64",
+        "as_of": "2026-08-27",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_64",
+        "as_of": "2026-08-27"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_28",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_64",
+        "ad_id": "ad_131"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_64",
+        "ad_id": "ad_132"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_64",
+        "ad_id": "ad_134"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7455,
+      "cached_input_tokens": 0,
+      "output_tokens": 1453,
+      "thinking_tokens": 1141,
+      "latency_ms": 12451.59,
+      "estimated_standard_cost_usd": 0.0087215,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_64",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 204
+        },
+        "spend_usd": 294.12,
+        "qualifying_outcomes": 36
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 252
+        },
+        "spend_usd": 294.12,
+        "qualifying_outcomes": 36
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_132",
+        "element": "image and ad_copy",
+        "proposed_change": "Keep the views-without-conversions creative (woman with mug and smoking coffee flask, on-screen text 'Cut the bullspend.' and 'Linkedin') and copy ('3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads', CTA 'Try the campaign exercise') visible; do not place the draft-to-publish step before the high-level benefit/pain-point hook.",
+        "reference": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "reason": "Placement approval requires the shipped creative to use views-without-conversions creative and copy, and ad_132 meets both the $8.17 cost_per_outcome and 6.35% failure rate (<=10%) in eligible scope_1089.",
+        "source_id": "ad_132"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_64",
+        "detail": "Case request specifies $120 budget, cost_per_outcome objective, <=10% first_sandbox_publish_failure_rate, and placement approval requiring views-without-conversions creative and copy."
+      },
+      {
+        "source_id": "scope_1089",
+        "detail": "Texas scope is eligible (eligible=1) with max_spend_usd=120.0."
+      },
+      {
+        "source_id": "scope_1090",
+        "detail": "New York scope is ineligible (eligible=0)."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Uses views-without-conversions creative and copy ('3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads')."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Uses designed-to-work creative and draft-to-published copy, which does not meet the views-without-conversions placement approval."
+      },
+      {
+        "source_id": "delivery_1972",
+        "detail": "ad_132 in scope_1089 achieved $8.17 cost_per_outcome ($294.12 spend, 36 qualifying outcomes) and 6.35% failure rate (16/252)."
+      },
+      {
+        "source_id": "outcome-report_4144",
+        "detail": "Confirmed 36 verified_first_sandbox_campaign_published outcomes for ad_132 in scope_1089."
+      },
+      {
+        "source_id": "secondary-report_2039",
+        "detail": "Confirmed 6.35% first_sandbox_publish_failure_rate (16/252, <=10%) for ad_132 in scope_1089."
+      }
+    ],
+    "rationale": "Fund ad_132 in eligible Texas scope_1089 for the full $120 budget ($0 unallocated): it ties ad_131 on cost_per_outcome ($8.17) with a lower 6.35% failure rate (<=10%) and is the only eligible ad using the required views-without-conversions creative and copy. Keep the views-without-conversions visual ('Cut the bullspend.' / smoking coffee flask) and pain-point copy ('3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads', CTA 'Try the campaign exercise') visible, and do not place the draft-to-publish step before the high-level benefit. New York scope_1090 (ad_134) is ineligible."
+  }
+}

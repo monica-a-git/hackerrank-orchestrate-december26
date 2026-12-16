@@ -1,0 +1,307 @@
+{
+  "case_id": "case_315",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_25"
+      },
+      "summary": "JBL · Sell Soundgear Clips for everyday plans"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_315",
+        "as_of": "2026-07-14"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_315",
+        "as_of": "2026-07-14",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 6
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_315",
+        "as_of": "2026-07-14"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_25",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_315",
+        "ad_id": "ad_117"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_315",
+        "ad_id": "ad_118"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_315",
+        "ad_id": "ad_119"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_315",
+        "ad_id": "ad_122"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 12280,
+      "cached_input_tokens": 0,
+      "output_tokens": 1389,
+      "thinking_tokens": 0,
+      "latency_ms": 3532.96,
+      "estimated_standard_cost_usd": 0.0017836,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 13786,
+      "cached_input_tokens": 0,
+      "output_tokens": 1383,
+      "thinking_tokens": 0,
+      "latency_ms": 3300.14,
+      "estimated_standard_cost_usd": 0.0019318,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 3,
+      "phase": "repair_2",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 13727,
+      "cached_input_tokens": 0,
+      "output_tokens": 1380,
+      "thinking_tokens": 854,
+      "latency_ms": 5001.72,
+      "estimated_standard_cost_usd": 0.0022663,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 1 validation error for CampaignPlan\ndecision_metrics.1.primary.secondary\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": false,
+      "errors": [
+        "Proposed comparison fits_budget (True) inconsistent with available (0.0) vs cost (150.0)"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_315",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 28
+        },
+        "spend_usd": 85.12,
+        "qualifying_outcomes": 20
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 50
+        },
+        "spend_usd": 85.12,
+        "qualifying_outcomes": 11
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_118",
+        "element": "copy and CTA",
+        "proposed_change": "Incorporate a direct promotional call-out in the opening hook to match the efficiency of top-performing variant ad_117.",
+        "reference": "Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.",
+        "reason": "ad_118 achieves a higher cost per outcome ($7.74 vs $4.26) despite strong return rate compliance (8.0%).",
+        "source_id": "ad_118"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_lifestyle_vlog",
+          "arm_02_direct_promo_hook"
+        ],
+        "varied": [
+          "opening hook and promotional framing"
+        ],
+        "held_fixed": [
+          "audience scope_487",
+          "platform Instagram",
+          "daily spend cap"
+        ],
+        "finding": null,
+        "decision_rule": "If cost_per_outcome decreases below $5.00 while eligible_soundgear_clips_return_rate remains <= 10.0%, shift allocation to the winning arm.",
+        "estimated_cost_usd": 150.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_315",
+        "detail": "Client request to commit the last $150 today for retained Soundgear Clips orders."
+      },
+      {
+        "source_id": "scope_487",
+        "detail": "Eligible delivery scope in California with max spend USD 150.0."
+      },
+      {
+        "source_id": "ad-limit_103",
+        "detail": "Active ad limit capping ad_118 spend at USD 75.0."
+      },
+      {
+        "source_id": "delivery_1056",
+        "detail": "ad_117 confirmed 20 qualifying outcomes at $4.26 CPO and 7.14% return rate."
+      },
+      {
+        "source_id": "delivery_1057",
+        "detail": "ad_118 confirmed 11 qualifying outcomes at $7.74 CPO and 8.0% return rate."
+      }
+    ],
+    "rationale": "We can fully commit the $150 budget today while respecting the active ad limit of $75.00 on ad_118. Allocating $75.00 to ad_118 and the remaining $75.00 to ad_117 satisfies both ad-limit_103 and scope_487 constraints. Both placements meet the secondary return rate limit <= 10.0% (ad_117 at 7.14% and ad_118 at 8.0%) and comfortably exceed the requirement of at least 9 confirmed outcomes (yielding 31 historical qualifying outcomes combined)."
+  }
+}

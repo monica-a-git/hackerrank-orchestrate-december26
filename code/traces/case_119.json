@@ -1,0 +1,233 @@
+{
+  "case_id": "case_119",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_12"
+      },
+      "summary": "Ramp · Get finance teams to attend a Ramp AI-spend demo"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_119",
+        "as_of": "2026-01-13"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_119",
+        "as_of": "2026-01-13",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_119",
+        "as_of": "2026-01-13"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_12",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 6
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_119",
+        "ad_id": "ad_54"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_119",
+        "ad_id": "ad_55"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 7605,
+      "cached_input_tokens": 0,
+      "output_tokens": 1293,
+      "thinking_tokens": 0,
+      "latency_ms": 3205.48,
+      "estimated_standard_cost_usd": 0.0012777,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_119",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_377"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "unallocated_budget_usd": 65.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_377"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 153
+        },
+        "spend_usd": 268.44,
+        "qualifying_outcomes": 0
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_377"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 216
+        },
+        "spend_usd": 318.78,
+        "qualifying_outcomes": 30
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "copy and CTA framing",
+        "proposed_change": "Shift primary hook and CTA from general awareness to direct demo request framing matching ad_55, testing a clearer value proposition for Token Spend Management.",
+        "reference": "ad_54 copy: 'Need to know which teams own your AI spend? ... Learn More'",
+        "reason": "ad_54 settled with zero qualifying outcomes despite $268.44 spend, whereas ad_55 achieved 30 qualifying outcomes with a strong 10.63 USD cost per outcome.",
+        "source_id": "ad_54"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01 (ad_54 control copy)",
+          "arm_02 (ad_54 revised direct demo CTA copy)"
+        ],
+        "varied": [
+          "Ad copy framing and CTA button"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Visual asset style",
+          "Spend level"
+        ],
+        "finding": null,
+        "decision_rule": "Switch budget to ad_54 revision if cost_per_outcome <= 15 USD and qualified_demo_no_show_rate <= 20%",
+        "estimated_cost_usd": 100.0,
+        "available_for_test_usd": 65.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_119",
+        "detail": "Client request specifies follow-up creative test for ad_54 due to a settled count of zero qualifying outcomes."
+      },
+      {
+        "source_id": "campaign_12",
+        "detail": "Campaign targets finance and operations leads in US Northeast and West Coast for Token Spend Management demos."
+      },
+      {
+        "source_id": "delivery_887",
+        "detail": "ad_54 achieved 0 qualifying outcomes on 268.44 USD spend in scope_377."
+      },
+      {
+        "source_id": "delivery_888",
+        "detail": "ad_55 achieved 30 qualifying outcomes on 318.78 USD spend in scope_377."
+      },
+      {
+        "source_id": "ad-limit_82",
+        "detail": "Current approved ceiling for ad_55 is 65.00 USD."
+      }
+    ],
+    "rationale": "Following the disappointing launch for ad_54 with a settled count of zero qualifying outcomes, we commit 65.00 USD to the high-performing ad_55 under its active spend limit within scope_377, leaving 65.00 USD unallocated from our 130.00 USD budget. A follow-up creative test for ad_54 is recommended to refine its copy and CTA framing, but the test is currently deferred because its estimated cost exceeds the available unallocated budget."
+  }
+}

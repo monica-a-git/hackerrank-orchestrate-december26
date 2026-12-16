@@ -1,0 +1,312 @@
+{
+  "case_id": "case_454",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-06",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "summary": "Apple · Get more shoppers to price a phone trade-in"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_454",
+        "as_of": "2026-11-06"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 4,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_454",
+        "as_of": "2026-11-06",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_454",
+        "as_of": "2026-11-06"
+      },
+      "summary": {
+        "comparisons": 1
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_08",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_454",
+        "ad_id": "ad_214"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_454",
+        "ad_id": "ad_215"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_454",
+        "ad_id": "ad_40"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 9834,
+      "cached_input_tokens": 0,
+      "output_tokens": 1866,
+      "thinking_tokens": 0,
+      "latency_ms": 4526.12,
+      "estimated_standard_cost_usd": 0.0017298,
+      "actual_cost_usd": 0.0
+    },
+    {
+      "attempt": 2,
+      "phase": "repair_1",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 11945,
+      "cached_input_tokens": 2031,
+      "output_tokens": 1844,
+      "thinking_tokens": 0,
+      "latency_ms": 3855.61,
+      "estimated_standard_cost_usd": 0.00177977,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": false,
+      "errors": [
+        "Pydantic CampaignPlan validation error: 3 validation errors for CampaignPlan\ndecision_metrics.1.primary.operator\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndecision_metrics.1.primary.meets_limit\n  Extra inputs are not permitted [type=extra_forbidden, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+      ],
+      "warnings": []
+    },
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_454",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_214",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 504
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 74
+      },
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 536
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 100
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_215",
+        "element": "visual finish / device hero color",
+        "proposed_change": "Test a darker space black/matte black finish variant against the currently cleared light silver device hero.",
+        "reference": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "reason": "Previous delivery data shows ad_215 (light silver hero) outperformed ad_214 (black hero) on cost per outcome ($7.04 vs $9.51), but ad_214 had a lower invalid estimate rate (4.76% vs 5.97%). Isolating the color finish will test consumer intent differences.",
+        "source_id": "ad_215"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_454",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "device hero finish (light silver vs black)"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": "Arm 01 (ad_215, light silver hero) delivered 100 qualifying outcomes at a confirmed cost per outcome of $7.04 and an invalid estimate rate of 5.97% (meeting the <=8% limit). Arm 02 (ad_214, black hero) delivered 74 qualifying outcomes at $9.51 per outcome with an invalid estimate rate of 4.76%. Both met secondary limits, but ad_215 achieved superior primary cost efficiency under isolated conditions.",
+        "decision_rule": "",
+        "estimated_cost_usd": 0.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": true,
+        "fits_deadline": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01_silver",
+          "arm_02_black_variation"
+        ],
+        "varied": [
+          "device background gradient and accent lighting"
+        ],
+        "held_fixed": [
+          "scope_1299 placement",
+          "ad_215 layout",
+          "offer",
+          "CTA"
+        ],
+        "finding": "",
+        "decision_rule": "Switch to the winning variant if cost per outcome improves by >=5% while keeping invalid_estimate_rate <=8%.",
+        "estimated_cost_usd": 155.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_454",
+        "detail": "Client request details and budget constraints for California trade-in placement."
+      },
+      {
+        "source_id": "campaign_08",
+        "detail": "Campaign brief for trade-in estimates targeting iPhone 18 Pro upgrade."
+      },
+      {
+        "source_id": "scope_1299",
+        "detail": "Eligible California Facebook feed placement scope for Android owners."
+      },
+      {
+        "source_id": "ad-limit_909",
+        "detail": "Signed trafficking handoff clearing ad_214 for the light silver device hero."
+      },
+      {
+        "source_id": "ad-limit_910",
+        "detail": "Signed trafficking handoff clearing ad_215 for the light silver device hero."
+      },
+      {
+        "source_id": "delivery_2262",
+        "detail": "Performance delivery for ad_214 showing 74 outcomes at $9.51 CPA."
+      },
+      {
+        "source_id": "delivery_2263",
+        "detail": "Performance delivery for ad_215 showing 100 outcomes at $7.04 CPA."
+      },
+      {
+        "source_id": "ab-test_454",
+        "detail": "Completed A/B test comparing ad_214 and ad_215 in scope_1299."
+      },
+      {
+        "source_id": "ad_214",
+        "detail": "Creative inspection for black concept phone render."
+      },
+      {
+        "source_id": "ad_215",
+        "detail": "Creative inspection for light silver concept phone render."
+      }
+    ],
+    "rationale": "In the California trade-in placement (scope_1299), ad_215 (light silver device hero) outperformed ad_214 (black hero) with a lower cost per outcome ($7.04 vs $9.51) while successfully meeting the secondary invalid estimate rate limit of 5.97% <= 8%. Per the active ad limits and signed trafficking handoffs (ad-limit_909 and ad-limit_910), the placement is cleared for the light silver device hero. The entire $155.00 budget is allocated to ad_215. A follow-up test is proposed to evaluate lighting and background gradient variations on the winning rollout-ready creative while keeping the audience, offer, and CTA fixed."
+  }
+}

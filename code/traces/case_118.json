@@ -1,0 +1,220 @@
+{
+  "case_id": "case_118",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-04",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_08"
+      },
+      "summary": "Apple · Get more shoppers to price a phone trade-in"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_118",
+        "as_of": "2026-11-04"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 1,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_118",
+        "as_of": "2026-11-04",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_118",
+        "as_of": "2026-11-04"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_08",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_118",
+        "ad_id": "ad_37"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_118",
+        "ad_id": "ad_38"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [
+        {
+          "model": "gemini-3.6-flash",
+          "api_key_index": 2,
+          "reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y",
+          "status_code": 429,
+          "action": "cooldown"
+        }
+      ],
+      "input_tokens": 6482,
+      "cached_input_tokens": 0,
+      "output_tokens": 1004,
+      "thinking_tokens": 0,
+      "latency_ms": 2993.38,
+      "estimated_standard_cost_usd": 0.0010498,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_118",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_376"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_376"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 97
+        },
+        "spend_usd": 103.95,
+        "qualifying_outcomes": null
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_376"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 91
+        },
+        "spend_usd": 103.95,
+        "qualifying_outcomes": 10
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_118",
+        "detail": "Client request to commit the remaining budget with an 8 confirmed outcomes requirement for unproven options."
+      },
+      {
+        "source_id": "campaign_08",
+        "detail": "Campaign brief for trade-in estimate campaign."
+      },
+      {
+        "source_id": "scope_376",
+        "detail": "Target scope for iPhone shoppers in California."
+      },
+      {
+        "source_id": "ad-limit_81",
+        "detail": "Active ad limit capping ad_38 at $77.00 maximum spend."
+      },
+      {
+        "source_id": "delivery_885",
+        "detail": "Delivery metrics for ad_37 with pending outcomes, making it an unproven option."
+      },
+      {
+        "source_id": "delivery_886",
+        "detail": "Delivery metrics for ad_38 showing 10 confirmed qualifying outcomes, satisfying the 8-outcome threshold."
+      },
+      {
+        "source_id": "secondary-report_954",
+        "detail": "Confirmed invalid estimate rate for ad_37."
+      },
+      {
+        "source_id": "secondary-report_955",
+        "detail": "Confirmed invalid estimate rate for ad_38 meeting the <=8% limit."
+      }
+    ],
+    "rationale": "We can commit $77.00 of the requested $155.00 today to ad_38, adhering strictly to its active ad limit of $77.00. Ad_38 is fully proven with 10 confirmed qualifying outcomes (exceeding the required 8 outcomes for unproven options) and a valid secondary metric of 5.49%. Ad_37 remains pending on primary outcomes and cannot be funded as an unproven option under the client's guardrail. The remaining $78.00 is left unallocated."
+  }
+}

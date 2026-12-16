@@ -1,0 +1,364 @@
+{
+  "case_id": "case_88",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_01"
+      },
+      "summary": "IKEA · Get the free wall-anchoring kit"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_88",
+        "as_of": "2026-01-27"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 2,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_88",
+        "as_of": "2026-01-27",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 3,
+        "scope_ad_pairs": 3,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_88",
+        "as_of": "2026-01-27"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_01",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 9
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_88",
+        "ad_id": "ad_01"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_88",
+        "ad_id": "ad_02"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_88",
+        "ad_id": "ad_03"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_88",
+        "ad_id": "ad_04"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_88",
+        "ad_id": "ad_05"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_88",
+        "ad_id": "ad_143"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_88",
+        "ad_id": "ad_144"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_88",
+        "ad_id": "ad_212"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_88",
+        "ad_id": "ad_213"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.5-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 10833,
+      "cached_input_tokens": 0,
+      "output_tokens": 1580,
+      "thinking_tokens": 0,
+      "latency_ms": 4614.84,
+      "estimated_standard_cost_usd": 0.0017153,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_88",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "allocation_usd": 81
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_290"
+        },
+        "allocation_usd": 68
+      }
+    ],
+    "unallocated_budget_usd": 17,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 48
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 21
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 56
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 28
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_290"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 45
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 15
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_01",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate model-check instruction explicitly into the headline copy to pre-qualify recipients.",
+        "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "reason": "Reduces rejection rate by ensuring users verify their dresser model upfront.",
+        "source_id": "ad_01"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "model-check opening copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "media spend"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to model-check opening copy if cost per eligible outcome decreases while keeping kit eligibility rejection rate <= 12%.",
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 17,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_88",
+        "detail": "NYC and Chicago IKEA bookings request with budget $166 and January 31 deadline."
+      },
+      {
+        "source_id": "scope_289",
+        "detail": "New York City scope with max spend USD 99."
+      },
+      {
+        "source_id": "scope_290",
+        "detail": "Chicago scope with max spend USD 68."
+      },
+      {
+        "source_id": "ad-limit_13",
+        "detail": "Signed placement clearance for ad_01 in scope_289 limiting max spend to USD 81."
+      },
+      {
+        "source_id": "delivery_753",
+        "detail": "ad_01 delivery in NYC meeting secondary limit with 8.33% rejection rate."
+      },
+      {
+        "source_id": "delivery_754",
+        "detail": "ad_05 delivery in Chicago meeting secondary limit with 8.89% rejection rate."
+      },
+      {
+        "source_id": "delivery_755",
+        "detail": "ad_05 delivery in NYC violating secondary limit with 14.29% rejection rate."
+      }
+    ],
+    "rationale": "We approved the next IKEA bookings for ad_01 in New York City (capped at $81 by ad-limit_13) and ad_05 in Chicago (capped at $68 by scope_290), totaling $149 in allocations and leaving $17 unallocated. Ad_05 in New York City was excluded due to failing the secondary kit eligibility rejection rate limit (14.29% vs 12% limit). The remaining $17 balance is insufficient to fully fund the model-check opening test in New York City, which requires $50 ($22 per each of the two arms plus $6 setup), meaning the test cannot be funded under the current budget."
+  }
+}

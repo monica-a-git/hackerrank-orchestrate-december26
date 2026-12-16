@@ -1,0 +1,228 @@
+{
+  "case_id": "case_392",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-18",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_05"
+      },
+      "summary": "Postman · Get more platform engineering guide downloads"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_392",
+        "as_of": "2026-02-18"
+      },
+      "summary": {
+        "scopes": 2,
+        "active_limits": 3,
+        "future_announced_limits": 1
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_392",
+        "as_of": "2026-02-18",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_392",
+        "as_of": "2026-02-18"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_05",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 8
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_392",
+        "ad_id": "ad_24"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_392",
+        "ad_id": "ad_25"
+      },
+      "summary": {
+        "media_type": "image",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-3.1-flash-lite",
+      "api_key_index": 0,
+      "fallback_attempts": [],
+      "input_tokens": 7542,
+      "cached_input_tokens": 2022,
+      "output_tokens": 1142,
+      "thinking_tokens": 0,
+      "latency_ms": 3521.07,
+      "estimated_standard_cost_usd": 0.00105935,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_392",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1421"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_1422"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1421"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 348
+        },
+        "spend_usd": 797.3,
+        "qualifying_outcomes": 140
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_1422"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 528
+        },
+        "spend_usd": 797.3,
+        "qualifying_outcomes": 98
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_25",
+        "element": "copy",
+        "proposed_change": "Incorporate explicit finance-specific terminology into the primary headline to test if it improves recognition of the FinServ guide edition.",
+        "reference": "Building APIs in financial services?",
+        "reason": "The current ad uses a generic headline 'A faster way to tame API sprawl' which may not sufficiently differentiate the specialized FinServ guide from the general platform engineering guide.",
+        "source_id": "ad_25"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "control_ad_25",
+          "test_ad_25_finance_headline"
+        ],
+        "varied": [
+          "primary headline copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "visual assets",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the finance-specific headline if the primary metric (cost_per_outcome) improves by >5% while maintaining a failed_guide_delivery_rate <= 8%.",
+        "estimated_cost_usd": 140,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "ad-limit_566",
+        "detail": "Current signed spend clearance for ad_24 is $80."
+      },
+      {
+        "source_id": "ad-limit_567",
+        "detail": "Current signed spend clearance for ad_25 is $60."
+      }
+    ],
+    "rationale": "The full $140 budget is allocated to the current active limits for ad_24 ($80) and ad_25 ($60), leaving $0 for additional testing. A test is proposed to evaluate if finance-specific headlines improve the performance of ad_25, but it cannot be funded within the current $140 budget. Future capacity for ad_24 increases to $140 on 2026-02-22, which may provide room for testing in the next cycle."
+  }
+}

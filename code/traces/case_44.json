@@ -1,0 +1,212 @@
+{
+  "case_id": "case_44",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "mode": "scored",
+  "status": "valid",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_11"
+      },
+      "summary": "Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble"
+    },
+    {
+      "tool": "get_case_eligibility",
+      "args": {
+        "case_id": "case_44",
+        "as_of": "2026-12-16"
+      },
+      "summary": {
+        "scopes": 1,
+        "active_limits": 0,
+        "future_announced_limits": 0
+      }
+    },
+    {
+      "tool": "get_performance_metrics",
+      "args": {
+        "case_id": "case_44",
+        "as_of": "2026-12-16",
+        "include_peers": true
+      },
+      "summary": {
+        "deliveries": 2,
+        "scope_ad_pairs": 2,
+        "peer_deliveries": 0
+      }
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "args": {
+        "case_id": "case_44",
+        "as_of": "2026-12-16"
+      },
+      "summary": {
+        "comparisons": 0
+      }
+    },
+    {
+      "tool": "get_ad_catalog",
+      "args": {
+        "campaign_id": "campaign_11",
+        "include_peers": true
+      },
+      "summary": {
+        "ads": 5
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_44",
+        "ad_id": "ad_50"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    },
+    {
+      "tool": "inspect_creative_media",
+      "args": {
+        "case_id": "case_44",
+        "ad_id": "ad_51"
+      },
+      "summary": {
+        "media_type": "video",
+        "cache_hit": true,
+        "vlm_called": false,
+        "segments": 0
+      }
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "phase": "synthesize",
+      "model_used": "gemini-4-hydrogen",
+      "api_key_index": 1,
+      "fallback_attempts": [],
+      "input_tokens": 7735,
+      "cached_input_tokens": 0,
+      "output_tokens": 1165,
+      "thinking_tokens": 1196,
+      "latency_ms": 8150.4,
+      "estimated_standard_cost_usd": 0.008223,
+      "actual_cost_usd": 0.0
+    }
+  ],
+  "validation_results": [
+    {
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "final_plan": {
+    "case_id": "case_44",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 420
+        },
+        "spend_usd": 775.1,
+        "qualifying_outcomes": 200
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 496
+        },
+        "spend_usd": 775.1,
+        "qualifying_outcomes": 160
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_44",
+        "detail": "Budget is $125 with signed contribution terms of $22/unit for ad_50 and $25/unit for ad_51 effective 2026-12-15, and a <=8% late_gift_delivery_rate limit."
+      },
+      {
+        "source_id": "scope_1380",
+        "detail": "Eligible US Northeast Instagram feed scope with max_spend_usd of $125."
+      },
+      {
+        "source_id": "delivery_2374",
+        "detail": "ad_50 spent $775.10 in scope_1380."
+      },
+      {
+        "source_id": "outcome-report_4984",
+        "detail": "ad_50 recorded 200 retained_eligible_playset_order outcomes."
+      },
+      {
+        "source_id": "secondary-report_2385",
+        "detail": "ad_50 confirmed late_gift_delivery_rate of 4.29% (18/420), meeting the <=8% limit."
+      },
+      {
+        "source_id": "delivery_2375",
+        "detail": "ad_51 spent $775.10 in scope_1380."
+      },
+      {
+        "source_id": "outcome-report_4986",
+        "detail": "ad_51 recorded 160 retained_eligible_playset_order outcomes."
+      },
+      {
+        "source_id": "secondary-report_2386",
+        "detail": "ad_51 confirmed late_gift_delivery_rate of 4.84% (24/496), meeting the <=8% limit."
+      }
+    ],
+    "rationale": "Allocate the full $125 block to ad_50 in scope_1380. Using the signed contribution terms effective 2026-12-15, ad_50 generated $3,624.90 net value (200 * $22 - $775.10, or $4.68 net value per dollar spent) compared to $3,224.90 for ad_51 (160 * $25 - $775.10, or $4.16 net value per dollar spent), while both ads pass the <=8% late_gift_delivery_rate limit (4.29% for ad_50 and 4.84% for ad_51)."
+  }
+}
